@@ -3656,10 +3656,6 @@
    1794394695,
    "bse: not a deal filing"
   ],
-  "bse:12536c9d-c15d-4d49-b17d-665a5998e785": [
-   1794167760,
-   "bse: not a deal filing"
-  ],
   "bse:125c21a6-0232-4405-97fc-7270749a5d1c": [
    1794723195,
    "bse: not a deal filing"
@@ -5920,10 +5916,6 @@
    1794230707,
    "bse: not a deal filing"
   ],
-  "bse:2f55d5d3-b5af-4842-8b83-ec44cd023089": [
-   1794161738,
-   "bse: not a deal filing"
-  ],
   "bse:2f5a4d39-955f-41b0-9a0c-1d40cee7945b": [
    1795164091,
    "bse: not a deal filing"
@@ -6886,10 +6878,6 @@
   ],
   "bse:3a82cc3e-0327-4ba3-843f-146516429645": [
    1795427234,
-   "bse: not a deal filing"
-  ],
-  "bse:3a8e696e-b917-404b-8968-1f81a47ca8c7": [
-   1794161738,
    "bse: not a deal filing"
   ],
   "bse:3aa4781b-991e-4685-b209-51916467df5c": [
@@ -17072,6 +17060,10 @@
    1794402113,
    "bse: not a deal filing"
   ],
+  "bse:b5ca4351-9852-4ac4-a6b4-e4c7823d83c1": [
+   1795998631,
+   "bse: not a deal filing"
+  ],
   "bse:b5cc472e-9cbd-4cf7-9137-dd8769a62794": [
    1794558527,
    "bse: not a deal filing"
@@ -21948,6 +21940,10 @@
    1794474471,
    "bse: not a deal filing"
   ],
+  "bse:f3263ce0-5ff2-48a2-8413-95fc76d77e1c": [
+   1795998631,
+   "bse: not a deal filing"
+  ],
   "bse:f33c55f2-e903-4240-a204-78bfeed4beca": [
    1794478458,
    "bse: not a deal filing"
@@ -22118,10 +22114,6 @@
   ],
   "bse:f4d95d53-81fa-4820-9543-47439bd2d7b7": [
    1795083038,
-   "bse: not a deal filing"
-  ],
-  "bse:f4e3ba30-f41f-4fa0-8afc-d62cd364ba0d": [
-   1794165001,
    "bse: not a deal filing"
   ],
   "bse:f4e69e50-377f-426a-9134-9f03e514f1a6": [
@@ -23316,6 +23308,10 @@
    1794971803,
    "filtered (none)"
   ],
+  "eqs:1d8e9cbc-cb5f-4274-82e5-cadcbe46b1cb": [
+   1795998617,
+   "filtered (none)"
+  ],
   "eqs:1dce7c8b-96e1-4d83-8f51-a55f4f380f98": [
    1794322454,
    "filtered (none)"
@@ -23470,6 +23466,10 @@
   ],
   "eqs:2802b5e0-b324-4c98-965d-736f0a9fdc95": [
    1794921103,
+   "filtered (none)"
+  ],
+  "eqs:281719d5-6cb6-4f34-a629-e637fb984709": [
+   1795998617,
    "filtered (none)"
   ],
   "eqs:285a0d32-a4ac-4271-a90a-23a5015cf273": [
@@ -23790,6 +23790,10 @@
   ],
   "eqs:43cf92dc-c2b4-4967-8094-81274b4b20c9": [
    1795815837,
+   "filtered (none)"
+  ],
+  "eqs:43f001e1-e01f-4356-a6cc-f9a71d4a4845": [
+   1795998617,
    "filtered (none)"
   ],
   "eqs:4420db73-8c97-4097-9e3e-1adb9d3b19d8": [
