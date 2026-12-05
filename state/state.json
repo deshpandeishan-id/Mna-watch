@@ -2941,10 +2941,6 @@
    1794828302,
    "bse: not a deal filing"
   ],
-  "bse:174c071a-aa1f-4ada-8af4-6c32f9a0f47d": [
-   1794621157,
-   "bse: not a deal filing"
-  ],
   "bse:177ba374-efa1-4297-978a-e1940cd4ffd5": [
    1794921119,
    "bse: not a deal filing"
@@ -3083,6 +3079,10 @@
   ],
   "bse:1c8f2919-9d6d-4933-8623-e38640ff9dab": [
    1796123293,
+   "bse: not a deal filing"
+  ],
+  "bse:1cc34a5d-412e-43a0-83fd-bdf41cdacdbe": [
+   1796445687,
    "bse: not a deal filing"
   ],
   "bse:1d4b7e51-a280-49d0-aa8d-9afdee6645f8": [
@@ -3335,10 +3335,6 @@
   ],
   "bse:2530af4c-a933-44a6-ba9d-5e64c2810823": [
    1796123293,
-   "bse: not a deal filing"
-  ],
-  "bse:257bd953-2b4e-4f73-9fab-8c9da2cebd9e": [
-   1794621157,
    "bse: not a deal filing"
   ],
   "bse:2589251f-c2d1-4432-bdf6-e0b41d036a09": [
@@ -4255,6 +4251,10 @@
   ],
   "bse:43bb1f38-a736-458b-9afc-526be30a1868": [
    1795164091,
+   "bse: not a deal filing"
+  ],
+  "bse:43d3e4f0-a940-48c6-9adf-507a9957e265": [
+   1796445687,
    "bse: not a deal filing"
   ],
   "bse:43d50f02-ecc5-4386-a77d-e38ad116f91d": [
@@ -5493,6 +5493,10 @@
    1795359272,
    "bse: not a deal filing"
   ],
+  "bse:6a25f513-20af-4c7d-8586-bf6d64136cf0": [
+   1796445687,
+   "bse: not a deal filing"
+  ],
   "bse:6a41e5ed-7c4d-4919-a457-95abc8f3061b": [
    1795003071,
    "bse: not a deal filing"
@@ -5651,10 +5655,6 @@
   ],
   "bse:6e7ee1a2-a821-48ba-b330-88c7a08a3d10": [
    1795692422,
-   "bse: not a deal filing"
-  ],
-  "bse:6ea4b3c4-c27c-4276-aa6a-9841889c7e51": [
-   1794621157,
    "bse: not a deal filing"
   ],
   "bse:6ee2840f-5487-4e32-aa0c-e8ea3d276424": [
@@ -6925,10 +6925,6 @@
    1796123301,
    "bse: not a deal filing"
   ],
-  "bse:98d46564-744b-4211-a87a-223bb2a07880": [
-   1794621157,
-   "bse: not a deal filing"
-  ],
   "bse:994c1cbd-121e-47cb-9294-547cd1747b4a": [
    1796401243,
    "bse: not a deal filing"
@@ -7135,6 +7131,10 @@
   ],
   "bse:9f18ec27-c2ea-4a9e-ae22-43d21ef17581": [
    1794671015,
+   "bse: not a deal filing"
+  ],
+  "bse:9f9fecc7-ebcf-416d-afcd-990789e5fe30": [
+   1796445687,
    "bse: not a deal filing"
   ],
   "bse:9fa7439f-6740-4d41-b7d0-e0f3f00e3afd": [
@@ -8051,6 +8051,10 @@
   ],
   "bse:c08899a0-2ac4-4141-b6da-ffb92ed89bcf": [
    1795600236,
+   "bse: not a deal filing"
+  ],
+  "bse:c0c95195-a24f-4cde-a706-fb99b991c9ba": [
+   1796445687,
    "bse: not a deal filing"
   ],
   "bse:c0d21846-4002-4e01-a144-2b26ec7c90c6": [
@@ -9265,6 +9269,10 @@
    1796369007,
    "bse: not a deal filing"
   ],
+  "bse:e7beae0f-56ab-4058-9a79-f6cdc64dfcd4": [
+   1796445687,
+   "bse: not a deal filing"
+  ],
   "bse:e7c24209-0020-41c9-9e83-847013fccd92": [
    1795692422,
    "bse: not a deal filing"
@@ -10049,6 +10057,10 @@
    1795083029,
    "filtered (none)"
   ],
+  "eqs:0d5c495b-befb-48ff-a28f-db0891c6976d": [
+   1796445679,
+   "filtered (none)"
+  ],
   "eqs:0daa7c23-cfbb-4d09-87ae-1374c5fada43": [
    1796297422,
    "filtered (none)"
@@ -10679,10 +10691,6 @@
   ],
   "eqs:62d617d7-f1a8-4ea5-9101-a73cb9a26c06": [
    1794921103,
-   "filtered (none)"
-  ],
-  "eqs:62ffa470-3261-4326-bc88-4ae940f81242": [
-   1794621148,
    "filtered (none)"
   ],
   "eqs:638334ac-8e2f-4e60-9661-6c5111d698fe": [
@@ -11387,10 +11395,6 @@
   ],
   "eqs:c0c420a7-5eef-4b36-a02b-abd3a8dfea1a": [
    1796123284,
-   "filtered (none)"
-  ],
-  "eqs:c141337d-4f89-40e5-9344-4735bab1c6e1": [
-   1794621148,
    "filtered (none)"
   ],
   "eqs:c185f826-5e6a-407f-a8bb-f18871798e37": [
@@ -13441,10 +13445,6 @@
    1795635765,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/chime-financial-set-to-join-sp-midcap-400-302939428.html": [
-   1794621154,
-   "filtered (none)"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/chord-energy-completes-divestiture-of-non-operated-marcellus-assets-302947350.html": [
    1795216666,
    "filtered (none)"
@@ -13540,10 +13540,6 @@
   "prnewswire:https://www.prnewswire.com/news-releases/energyre-sells-a-portfolio-of-south-carolina-solar-projects-totaling-317-mwdc-to-enel-green-power-north-america-302947038.html": [
    1795195369,
    "filtered (none)"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/enjay-converters-ltd-enjay-is-pleased-to-announce-the-acquisition-of-new-method-packaging-llc-new-method-302939376.html": [
-   1794621155,
-   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/eqt-healthcare-growth-to-acquire-majority-stake-in-specialty-european-pharmaceutical-business-kelso-pharma-302951594.html": [
    1795783702,
@@ -14553,22 +14549,6 @@
    1796202114,
    "filtered (none)"
   ],
-  "sec:0001104659-26-127163": [
-   1794621145,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-127202": [
-   1794621145,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-127223": [
-   1794621145,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-127233": [
-   1794621145,
-   "filtered (none)"
-  ],
   "sec:0001104659-26-127490": [
    1794828291,
    "filtered (none)"
@@ -15157,10 +15137,6 @@
    1796368985,
    "filtered (none)"
   ],
-  "sec:0001140361-26-043831": [
-   1794621145,
-   "filtered (none)"
-  ],
   "sec:0001140361-26-043922": [
    1794828291,
    "filtered (none)"
@@ -15407,26 +15383,6 @@
   ],
   "sec:0001185185-26-005796": [
    1796426887,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-460879": [
-   1794621145,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-460921": [
-   1794621145,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-460928": [
-   1794621145,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-461027": [
-   1794621145,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-461054": [
-   1794621145,
    "filtered (none)"
   ],
   "sec:0001193125-26-461412": [
@@ -16209,10 +16165,6 @@
    1796426887,
    "filtered (none)"
   ],
-  "sec:0001213900-26-119821": [
-   1794621145,
-   "filtered (none)"
-  ],
   "sec:0001213900-26-120018": [
    1794828291,
    "filtered (none)"
@@ -16869,10 +16821,6 @@
    1796401222,
    "filtered (none)"
   ],
-  "sec:0001437749-26-036955": [
-   1794621145,
-   "filtered (none)"
-  ],
   "sec:0001437749-26-037156": [
    1794888002,
    "filtered (none)"
@@ -16983,26 +16931,6 @@
   ],
   "sec:0001482541-26-000078": [
    1795137326,
-   "filtered (none)"
-  ],
-  "sec:0001493152-26-051809": [
-   1794621145,
-   "filtered (none)"
-  ],
-  "sec:0001493152-26-051834": [
-   1794621145,
-   "filtered (none)"
-  ],
-  "sec:0001493152-26-051839": [
-   1794621145,
-   "filtered (none)"
-  ],
-  "sec:0001493152-26-051841": [
-   1794621145,
-   "filtered (none)"
-  ],
-  "sec:0001493152-26-051849": [
-   1794621145,
    "filtered (none)"
   ],
   "sec:0001493152-26-051924": [
@@ -17643,10 +17571,6 @@
   ],
   "sec:0001828536-26-000123": [
    1795216658,
-   "filtered (none)"
-  ],
-  "sec:0001829126-26-012411": [
-   1794621145,
    "filtered (none)"
   ],
   "sec:0001829126-26-012430": [
