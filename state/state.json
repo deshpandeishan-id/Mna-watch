@@ -427,6 +427,13 @@
    "ts": 1795216665,
    "url": "https://www.globenewswire.com/news-release/2026/11/20/3407833/0/en/beeline-and-tytl-to-host-joint-stakeholder-update-call-on-merger-agreement-with-tytl-corp.html"
   },
+  "beezaasan explotech|firm": {
+   "acquirer": "",
+   "source": "bse",
+   "title": "Beezaasan Explotech Ltd: Beezaasan Explotech Ltd - 544369 - Board Meeting Outcome for Outcome Of The Meeting Of The Board Of Directors",
+   "ts": 1796478742,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/72d84d09-e174-4d83-a78f-fdf750041114.pdf"
+  },
   "belding india|possible_offer": {
    "acquirer": "",
    "source": "bse",
@@ -2269,12 +2276,12 @@
    1795003071,
    "bse: not a deal filing"
   ],
-  "bse:02a560c4-4434-4d19-941a-455d2d4caa15": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:02d64ea1-69fc-41aa-b7e8-318f204b8102": [
    1796401243,
+   "bse: not a deal filing"
+  ],
+  "bse:02d9a32d-baa0-4d11-b2f4-73e231a2babf": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:031158b9-c90a-4da7-92a7-b05deeb0d0a4": [
@@ -2293,16 +2300,8 @@
    1796369007,
    "bse: not a deal filing"
   ],
-  "bse:037a740e-3d9c-4bce-bbd3-e516ddaf3824": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:03976db4-07e0-4995-8342-6653081036b2": [
    1794921119,
-   "bse: not a deal filing"
-  ],
-  "bse:039dccfd-d013-43cf-b7be-e6041bf0af4f": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:03a0925a-1bf7-4d1c-bac6-7aec6744e6a6": [
@@ -2315,10 +2314,6 @@
   ],
   "bse:03e615ed-d6d7-4ec0-8912-5e9acc5d76ef": [
    1794671015,
-   "bse: not a deal filing"
-  ],
-  "bse:03f5c45e-a069-4da5-96fc-5220b9215dd8": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:0426b015-d2f8-47b2-b856-32277c5a87b8": [
@@ -2353,6 +2348,10 @@
    1794751784,
    "bse: not a deal filing"
   ],
+  "bse:04bd7331-9233-4c1e-8785-4c367a6b5e0a": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:050503c1-0b58-402b-8daf-fd0f10078072": [
    1795427234,
    "bse: not a deal filing"
@@ -2385,10 +2384,6 @@
    1795003071,
    "bse: not a deal filing"
   ],
-  "bse:06401736-7d88-4e93-8628-b7273b712b38": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:0648b305-2dfe-4085-8138-ea4f477c7ff1": [
    1795003071,
    "bse: not a deal filing"
@@ -2403,6 +2398,10 @@
   ],
   "bse:0665275b-1f9a-4fc6-b40e-76fb30d5abdb": [
    1795264655,
+   "bse: not a deal filing"
+  ],
+  "bse:0693d600-13e3-4114-801b-1bcc1a3b9271": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:06c5f8cf-a7f6-40d0-b4cc-539b880a66d8": [
@@ -2465,10 +2464,6 @@
    1795164091,
    "bse: not a deal filing"
   ],
-  "bse:08664cf6-d0db-4b49-acbe-d2f65a97bc32": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:086b57e3-5772-494f-a999-00dfb3eafaff": [
    1795003071,
    "bse: not a deal filing"
@@ -2525,6 +2520,10 @@
    1795164091,
    "bse: not a deal filing"
   ],
+  "bse:098c7634-ed3f-45ad-bb17-672976935126": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:098cbafb-ca02-4883-a324-2eebe771877f": [
    1795164091,
    "bse: not a deal filing"
@@ -2548,6 +2547,10 @@
   "bse:0a111176-89bc-4f25-aea9-75b9c420f58b": [
    1795083038,
    "bse update (not alerted)"
+  ],
+  "bse:0a1e351e-b20c-4ac4-bc88-4e45a1d5e7fe": [
+   1796478742,
+   "bse: not a deal filing"
   ],
   "bse:0a220d46-3b85-4a97-83a6-b324616fc241": [
    1795083038,
@@ -2693,10 +2696,6 @@
    1796202131,
    "bse: not a deal filing"
   ],
-  "bse:0e0c9591-b22b-45d3-b0a3-3fa51fd679f3": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:0e19ca74-6075-4700-b645-c30f2ebb7a74": [
    1794687050,
    "bse: not a deal filing"
@@ -2747,10 +2746,6 @@
   ],
   "bse:0fe81845-bc54-4758-b997-482cc3f8b816": [
    1796297438,
-   "bse: not a deal filing"
-  ],
-  "bse:0ff8036b-9c82-41cd-bab6-117c3b71959a": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:10529e46-a810-415e-ad0b-b672c502d56d": [
@@ -2807,6 +2802,10 @@
   ],
   "bse:120d7df5-a636-47e4-919b-9f87bec270ff": [
    1794921119,
+   "bse: not a deal filing"
+  ],
+  "bse:1215854d-6bc6-4b72-96f5-953ab64747ab": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:121beab8-b8ac-429f-b938-260217a9041e": [
@@ -2937,12 +2936,28 @@
    1794921119,
    "bse: not a deal filing"
   ],
+  "bse:16dbdb10-49a1-443b-8e50-f267b1cd2c12": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:16fd0d4d-2abf-4b22-b0b4-098a3c56c893": [
    1794828302,
    "bse: not a deal filing"
   ],
+  "bse:17133e3e-6bd1-4df6-bce0-e83e80b7ebee": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
+  "bse:172a7f08-e681-4b5e-b066-40ff071fd504": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:177ba374-efa1-4297-978a-e1940cd4ffd5": [
    1794921119,
+   "bse: not a deal filing"
+  ],
+  "bse:179476de-fc8e-4f1b-9b5b-9041d0367d5c": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:17a14adf-3425-4732-9bc8-c3abe9cbb26b": [
@@ -2965,10 +2980,6 @@
    1794723195,
    "bse: not a deal filing"
   ],
-  "bse:181ba47d-70df-4166-8425-446c9237cf49": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:18318183-29ee-4a2b-84b6-a4f4d46d77d9": [
    1796123301,
    "bse: not a deal filing"
@@ -2979,10 +2990,6 @@
   ],
   "bse:18924854-abe9-41a7-bc1c-e1385bf1695f": [
    1795600236,
-   "bse: not a deal filing"
-  ],
-  "bse:18a852d6-38ad-4fbc-ba8e-d41692a6bb19": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:18b2c5fc-6c37-4a53-81af-cb7f45be5867": [
@@ -2997,12 +3004,20 @@
    1795164091,
    "bse: not a deal filing"
   ],
+  "bse:19e9c876-73f2-4397-a41d-b412e93c1be4": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:19ea6e36-9a01-427d-af4d-fc4e3729bac4": [
    1795975961,
    "bse: not a deal filing"
   ],
   "bse:1a4e29e0-b9e9-4410-b34f-d44aa8cd2431": [
    1796029042,
+   "bse: not a deal filing"
+  ],
+  "bse:1a5d3695-9f47-4cee-9ed7-cd2e48775cec": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:1a65f314-6f23-41ef-8526-2014a9a4cf24": [
@@ -3035,10 +3050,6 @@
   ],
   "bse:1b3a6540-20ee-4631-9b79-cf091f4a3066": [
    1795692422,
-   "bse: not a deal filing"
-  ],
-  "bse:1b4391b0-11e3-4e94-b2d6-7367571c3ebe": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:1baa960f-ce45-431b-8711-4a3fd257583e": [
@@ -3097,10 +3108,6 @@
    1796029042,
    "bse: not a deal filing"
   ],
-  "bse:1d66ed75-68b8-47de-849e-311266807426": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:1d84428f-75fe-4d4a-bdb8-27821ad085d7": [
    1795537683,
    "bse: not a deal filing"
@@ -3111,10 +3118,6 @@
   ],
   "bse:1db6dd30-978d-4df5-9daa-afa64000a054": [
    1795195403,
-   "bse: not a deal filing"
-  ],
-  "bse:1dbe2752-e6b0-47e3-8bd9-5521a0958091": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:1dc90781-f76e-4de5-bb3b-62126f1f9355": [
@@ -3155,14 +3158,6 @@
   ],
   "bse:1f6d459c-884f-4078-b011-1c048efaa797": [
    1796123301,
-   "bse: not a deal filing"
-  ],
-  "bse:1f7e15a8-81a2-41a5-96d2-6bfa5ddcc864": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
-  "bse:1f81a15c-bc9e-4f0c-a29a-c86ea684c535": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:1f935a14-cd72-4500-bba3-425594d64fe9": [
@@ -3265,10 +3260,6 @@
    1794671015,
    "bse: not a deal filing"
   ],
-  "bse:239d5248-156e-49e9-97ee-d242a599c643": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:23c8ce91-924e-43d2-bc96-394d35c41700": [
    1796029042,
    "bse: not a deal filing"
@@ -3345,6 +3336,10 @@
    1794671015,
    "bse: not a deal filing"
   ],
+  "bse:25901ca7-b8c4-4ea3-92e5-559535feb33f": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:25a06e8c-be7e-427d-ba46-306236976624": [
    1796297438,
    "bse: not a deal filing"
@@ -3371,6 +3366,10 @@
   ],
   "bse:26b66ac2-4599-4a05-95ab-362054555e20": [
    1794828302,
+   "bse: not a deal filing"
+  ],
+  "bse:26d487a0-57d1-4560-9131-646140f0f385": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:26e84fa8-65a9-424c-81a3-a9e10ea44ad7": [
@@ -3403,10 +3402,6 @@
   ],
   "bse:28237fa8-b0af-4e4e-a27e-8a84cfcae094": [
    1796369007,
-   "bse: not a deal filing"
-  ],
-  "bse:2830e1fa-a641-434f-83ee-bd3ca7c6db1b": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:2845a56a-a6d3-40f7-9ca5-d72d0453785b": [
@@ -3451,6 +3446,14 @@
   ],
   "bse:292e81df-6dff-44b1-b1b3-ff6c4b81655f": [
    1794751784,
+   "bse: not a deal filing"
+  ],
+  "bse:29484a76-4a6f-47ae-8c3e-44fd5f9b3c11": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
+  "bse:294fb3d2-110e-49ef-aee2-d1ed852b82a0": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:294fed94-aa17-4805-b578-9a7bd2ba1944": [
@@ -3517,8 +3520,8 @@
    1795264655,
    "bse: not a deal filing"
   ],
-  "bse:2b611e3a-11ff-4883-af4e-93931090e495": [
-   1794646370,
+  "bse:2b434986-5f7f-46ca-a81b-893c2db66f0d": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:2b7fdd36-6ccf-4ce6-8f62-b80d79241b4a": [
@@ -3559,6 +3562,10 @@
   ],
   "bse:2cd67ecc-110d-498a-8291-8f60d3c7beeb": [
    1794671015,
+   "bse: not a deal filing"
+  ],
+  "bse:2cdcc0aa-8b81-4aba-a561-e334245334f8": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:2ceef2a0-89f3-49fe-a1ba-2a2f2f2561b2": [
@@ -3637,10 +3644,6 @@
    1796202131,
    "bse: not a deal filing"
   ],
-  "bse:2f888a38-6697-464d-a6bd-5af2809227dc": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:2fb8930b-17ca-474f-a16f-2cea9c36d897": [
    1796401243,
    "bse: not a deal filing"
@@ -3655,6 +3658,10 @@
   ],
   "bse:2fea992c-234b-435c-866a-8a4c56f328ec": [
    1795692422,
+   "bse: not a deal filing"
+  ],
+  "bse:30520c38-8e04-49b6-ae91-170a3d1af0ca": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:307a6838-f9bd-4ab0-845c-16f4945caa7e": [
@@ -3707,6 +3714,10 @@
   ],
   "bse:3208e08d-2ace-493f-adaa-2355396f1b78": [
    1795264655,
+   "bse: not a deal filing"
+  ],
+  "bse:321a75d6-86f5-4333-944a-5ebea80fca41": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:3229be2e-2fd2-4c9f-bd1f-e0f96557f83d": [
@@ -3817,14 +3828,6 @@
    1795083038,
    "bse: not a deal filing"
   ],
-  "bse:3595c673-0c89-46f5-b95d-5cbaa800234f": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
-  "bse:35a3dabf-94e3-4a0b-8a3f-a1017dbbb02a": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:35b46022-51ad-4a12-b68e-d61e72524c8d": [
    1796123301,
    "bse: not a deal filing"
@@ -3851,10 +3854,6 @@
   ],
   "bse:36220713-a063-4e03-aa02-d2721c651993": [
    1795537683,
-   "bse: not a deal filing"
-  ],
-  "bse:362d16e0-4ad2-4949-a64e-1c5036bd6dce": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:3651aa8e-f5f9-4d90-bd7a-90993c2402cc": [
@@ -3893,10 +3892,6 @@
    1794723195,
    "bse: not a deal filing"
   ],
-  "bse:37b52a82-7d09-4128-a1c9-585b132fbb77": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:37cfdb2d-70bc-4caa-99d1-9c182d9d3d01": [
    1795868550,
    "bse: not a deal filing"
@@ -3921,10 +3916,6 @@
    1796401243,
    "bse: not a deal filing"
   ],
-  "bse:38357ee1-81db-4406-858f-f4b3539793c7": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:384e5139-11a6-409b-94c9-26f5b7171430": [
    1796297438,
    "bse: not a deal filing"
@@ -3945,6 +3936,10 @@
    1795498648,
    "bse: not a deal filing"
   ],
+  "bse:392d1bf8-14ce-42b1-9778-8fe196f49ecd": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:393337dc-da9e-4147-903d-895a8167debc": [
    1795264655,
    "bse: not a deal filing"
@@ -3955,6 +3950,10 @@
   ],
   "bse:3980f9bc-c0b4-4f3f-ba98-4002af9ea53c": [
    1795083038,
+   "bse: not a deal filing"
+  ],
+  "bse:39bfb660-9a2a-4c5e-90ff-e15961639097": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:3a0369cb-87b8-4112-a060-c94eac806162": [
@@ -4049,8 +4048,8 @@
    1795083038,
    "bse: not a deal filing"
   ],
-  "bse:3cd03b5e-05d3-412a-8c9c-857934f5c724": [
-   1794646370,
+  "bse:3cf732e9-b4ea-4bed-abcc-05e5e0fb35eb": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:3d218267-982f-44a8-acb8-08e54cfa48b1": [
@@ -4097,16 +4096,16 @@
    1794687050,
    "bse: not a deal filing"
   ],
-  "bse:3e15d5e4-5025-4419-a845-7cb9c3a96edc": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:3e2bc34e-02e2-4d24-8220-859adf1720a2": [
    1794751784,
    "bse: not a deal filing"
   ],
   "bse:3e320ffe-f7b9-40b4-8b6c-053070df98f9": [
    1796401243,
+   "bse: not a deal filing"
+  ],
+  "bse:3e7bda02-5c37-4e56-b36c-5bd7da5ed79e": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:3e8a5cea-afc9-4d31-be80-94049be355cb": [
@@ -4161,10 +4160,6 @@
    1795944441,
    "bse: not a deal filing"
   ],
-  "bse:40f2e068-7569-406c-bfd5-55ed0f10d62c": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:411d3e8b-3286-4eed-a78d-2e4968d750cb": [
    1795783709,
    "bse: not a deal filing"
@@ -4205,16 +4200,8 @@
    1796401243,
    "bse: not a deal filing"
   ],
-  "bse:42241fff-d609-4c15-9603-6871fa9e2021": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:422d988e-0b59-47be-8229-b6f4aa86d33d": [
    1796297438,
-   "bse: not a deal filing"
-  ],
-  "bse:4252f696-d228-4616-8fca-08bbc6dc9859": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:4271dc04-268f-4862-b925-43dea91da0e6": [
@@ -4269,6 +4256,10 @@
    1796297438,
    "bse: not a deal filing"
   ],
+  "bse:442f581a-92b2-4d72-9492-a1144cbc7c9b": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:444807cc-da19-40f3-ad3f-21e2acbaa047": [
    1795137341,
    "bse: not a deal filing"
@@ -4307,10 +4298,6 @@
   ],
   "bse:456a3939-a28a-4574-b4d8-d68647919d1e": [
    1795692422,
-   "bse: not a deal filing"
-  ],
-  "bse:45813d05-4e0e-4794-b2ad-2ee2a622b9e7": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:458e47d8-deb6-4d80-800e-0c52f17eca15": [
@@ -4377,10 +4364,6 @@
    1796123301,
    "bse: not a deal filing"
   ],
-  "bse:46b03405-9127-4323-9856-9560db637ad6": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:46bdaed2-2ac5-4d50-9136-4b8304cf60a9": [
    1796029042,
    "bse: not a deal filing"
@@ -4407,10 +4390,6 @@
   ],
   "bse:473d82b7-c9ba-4b18-94c8-c2767d20d554": [
    1795083038,
-   "bse: not a deal filing"
-  ],
-  "bse:476cd3cb-93c6-4821-b499-ca6089267efe": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:47775023-b5ee-4963-80fa-a3024b484e75": [
@@ -4609,10 +4588,6 @@
    1796029042,
    "bse: not a deal filing"
   ],
-  "bse:4e8d9d26-0c0d-4436-8a9e-44de49c3bb20": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:4ea94318-2da7-4e0b-b761-868fb63afd23": [
    1795692422,
    "bse: not a deal filing"
@@ -4631,6 +4606,10 @@
   ],
   "bse:4effa3df-5950-4698-94a5-a870c3ab0135": [
    1795083038,
+   "bse: not a deal filing"
+  ],
+  "bse:4f030e7c-8d3d-41c0-8f80-7b93eb103f3a": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:4f47be34-0d5b-44fc-b3c0-0b887420cfa1": [
@@ -4677,6 +4656,10 @@
    1794971812,
    "bse: not a deal filing"
   ],
+  "bse:50543701-74bb-4e14-a100-26f6444e69e2": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:5065e0af-e4f9-48d2-8e40-6c3a2c972a08": [
    1794751784,
    "bse: not a deal filing"
@@ -4705,6 +4688,10 @@
    1795975961,
    "bse: not a deal filing"
   ],
+  "bse:5123bc3b-88f5-4ad2-b803-f6150ae263ac": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:512a6d2f-e40e-473d-b195-3e45ba96479c": [
    1795537683,
    "bse: not a deal filing"
@@ -4721,16 +4708,8 @@
    1795868550,
    "bse: not a deal filing"
   ],
-  "bse:51af55a0-7c03-4ebb-8d9d-6d7ea1ddbf3f": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:51bca540-a540-4255-afad-de33184623ac": [
    1796297438,
-   "bse: not a deal filing"
-  ],
-  "bse:51c4c1d9-e837-4df0-beff-841078a56c2b": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:51ce3474-bd14-4506-86ba-53f02deb0666": [
@@ -4751,10 +4730,6 @@
   ],
   "bse:52006be6-8d55-4b96-bc70-e55025bb9179": [
    1795083038,
-   "bse: not a deal filing"
-  ],
-  "bse:523768d9-ba9f-4b81-a928-0c0bcb8e5e42": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:52824bdb-6fff-4067-acc5-738c72c463c5": [
@@ -4793,10 +4768,6 @@
    1796401243,
    "bse: not a deal filing"
   ],
-  "bse:53d48362-160f-40d3-ac3b-93b876c05731": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:53f2af38-d0f2-495e-a44f-7e3a890f4a5f": [
    1795264655,
    "bse: not a deal filing"
@@ -4811,6 +4782,10 @@
   ],
   "bse:54541d94-6010-4b91-98d6-1cf11660b057": [
    1796369007,
+   "bse: not a deal filing"
+  ],
+  "bse:545945a2-42d5-4992-9dfd-be5b1dece8a4": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:545e4e3b-6963-4298-b8ca-561480b967e0": [
@@ -4905,10 +4880,6 @@
    1795083038,
    "bse: not a deal filing"
   ],
-  "bse:57a2e931-c20a-498f-971a-6862484e7abc": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:57ca5863-fd3d-4a32-8559-04ae8d72153b": [
    1794864114,
    "bse: not a deal filing"
@@ -4935,10 +4906,6 @@
   ],
   "bse:58398d5d-7c65-4c1b-9a0d-861947a101b5": [
    1796123301,
-   "bse: not a deal filing"
-  ],
-  "bse:5845c5ee-258d-4ee9-92cf-dd3192c8f34b": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:584d24ff-1760-451f-b009-c383c83028c4": [
@@ -4969,10 +4936,6 @@
    1795164091,
    "bse: not a deal filing"
   ],
-  "bse:59028dec-e796-4467-b6e6-baaf3246fea3": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:59285f97-fa28-4d2d-9aaa-f4d627f1d467": [
    1795537683,
    "bse: not a deal filing"
@@ -4995,6 +4958,10 @@
   ],
   "bse:59a66637-b9f3-41d5-9bcc-addcf7e15c9b": [
    1794828302,
+   "bse: not a deal filing"
+  ],
+  "bse:59d0498b-873c-4582-b3e4-7d637d78ef49": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:59d82068-8803-4def-8672-f03dc584aa97": [
@@ -5035,10 +5002,6 @@
   ],
   "bse:5b3fe071-cd43-48b0-a46e-b3b9cd84335b": [
    1796401243,
-   "bse: not a deal filing"
-  ],
-  "bse:5b704686-8526-4db5-bd54-b8da6b90918e": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:5c318d4a-78b8-42b3-804a-4dd5756e9545": [
@@ -5109,10 +5072,6 @@
    1795164091,
    "bse: not a deal filing"
   ],
-  "bse:5df7f629-0427-43c3-8544-4d485c1d4fe3": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:5e010f85-1756-47ca-9c9c-f1bbdd954ea7": [
    1796401243,
    "bse: not a deal filing"
@@ -5123,6 +5082,10 @@
   ],
   "bse:5e2be57f-b55f-4e60-b81d-9c79b935047e": [
    1795195403,
+   "bse: not a deal filing"
+  ],
+  "bse:5e3982aa-bf7c-4cd8-936f-f1fde961ce38": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:5e52ab1a-56b0-4803-aa87-25e5e229cb96": [
@@ -5137,12 +5100,12 @@
    1795195403,
    "bse: not a deal filing"
   ],
-  "bse:5e88c8b8-5d5c-4686-a808-92af979a028e": [
-   1795164091,
+  "bse:5e88c1e4-ea9b-4ad8-a1e5-577e23a03e10": [
+   1796478741,
    "bse: not a deal filing"
   ],
-  "bse:5e8c1840-8595-4da9-9436-e052cf7d4a62": [
-   1794646370,
+  "bse:5e88c8b8-5d5c-4686-a808-92af979a028e": [
+   1795164091,
    "bse: not a deal filing"
   ],
   "bse:5e91102a-74b7-4f9b-bf67-d4d68965588c": [
@@ -5169,16 +5132,16 @@
    1796401243,
    "bse: not a deal filing"
   ],
-  "bse:5ef3cb87-8fe2-4069-9a1a-6f39533fdf15": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:5f0c3a07-4a8d-4bb1-8987-ad79d8c9c839": [
    1796029042,
    "bse: not a deal filing"
   ],
   "bse:5f14b9d4-33b3-4762-ad65-56e6bbf377b9": [
    1796123293,
+   "bse: not a deal filing"
+  ],
+  "bse:5f155be9-9afe-4e74-9e45-66037eb9bb3d": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:5f2232a4-9122-4963-9e2d-debf1165dd29": [
@@ -5197,10 +5160,6 @@
    1794921119,
    "bse: not a deal filing"
   ],
-  "bse:5f8c9116-61c5-46fb-98f9-1cd8df2cc4d5": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:5fac3130-4525-4c66-bf62-b2601b1a5b87": [
    1795600236,
    "bse: not a deal filing"
@@ -5211,6 +5170,10 @@
   ],
   "bse:5fdab6eb-46c1-411d-b235-b70d3108b151": [
    1794828302,
+   "bse: not a deal filing"
+  ],
+  "bse:5fdd826e-b1f9-4bdb-be8a-610379ea567d": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:5fe12177-bdb1-48fd-9a00-b640e037c7c3": [
@@ -5257,6 +5220,10 @@
    1795537683,
    "bse: not a deal filing"
   ],
+  "bse:614abc17-1a34-440a-bed1-be11f233dc7e": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:617372b2-153e-4689-acc6-cdb54c5af3de": [
    1795003071,
    "bse: not a deal filing"
@@ -5277,6 +5244,10 @@
    1796029042,
    "bse: not a deal filing"
   ],
+  "bse:62382712-36bf-4b8e-bfa9-96f51a1c2be6": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:6253dd7e-fe85-424c-83f0-435de6ed52e1": [
    1794921119,
    "bse: not a deal filing"
@@ -5291,6 +5262,14 @@
   ],
   "bse:630d3c22-5820-4a90-a9a1-e5b19cd2c628": [
    1795003071,
+   "bse: not a deal filing"
+  ],
+  "bse:630d46ef-2cb8-4e53-97fe-c3088e4c3c0c": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
+  "bse:631c9a73-7ef8-4ed3-97b3-52bcaa2075f5": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:632c5c87-fe1a-4bfb-85e1-4fb85afb48e6": [
@@ -5365,10 +5344,6 @@
    1796297438,
    "bse: not a deal filing"
   ],
-  "bse:66157729-e8a2-4887-99d2-218ccc665a68": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:6616936f-4193-4cbe-a6c6-c8cb5d528d33": [
    1796369007,
    "bse: not a deal filing"
@@ -5417,20 +5392,12 @@
    1795329246,
    "bse: not a deal filing"
   ],
-  "bse:67d29290-f832-4f87-8d1c-0e90e0ba51cd": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:67de2f70-c17f-47e9-a9cc-7901921233e9": [
    1796202131,
    "bse: not a deal filing"
   ],
   "bse:67ef97dc-be7c-4c33-b388-69b13f6fae65": [
    1795003071,
-   "bse: not a deal filing"
-  ],
-  "bse:6854e609-53fa-4730-908c-a3a3b20d6409": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:6860a80b-a6ec-44f6-936f-9bc69cf4fb56": [
@@ -5483,6 +5450,10 @@
   ],
   "bse:6957da3d-b785-4218-b185-6a50b85c5269": [
    1795427234,
+   "bse: not a deal filing"
+  ],
+  "bse:69c26422-79de-445a-801b-d44838b9e7a8": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:69ee3ac4-75db-4288-b43f-ef19d9b31a98": [
@@ -5549,6 +5520,10 @@
    1795195403,
    "bse: not a deal filing"
   ],
+  "bse:6b657e82-5f19-4efd-8d89-8e8d2fb90dac": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:6bce2ac4-0e2a-40a0-8395-f786ed851929": [
    1795083038,
    "bse: not a deal filing"
@@ -5577,10 +5552,6 @@
    1796029042,
    "bse: not a deal filing"
   ],
-  "bse:6c03f42c-19d8-47bc-af11-9d86271f61e8": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:6c1cceaa-a85c-42b7-9ba3-c42d8aed113d": [
    1795195403,
    "bse: not a deal filing"
@@ -5603,6 +5574,10 @@
   ],
   "bse:6d2ec858-9748-4d64-9d1a-a6bdf0e97af1": [
    1796401243,
+   "bse: not a deal filing"
+  ],
+  "bse:6d427767-7020-4bf3-a741-44bef9e58971": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:6d640a52-fc18-4440-8fcb-6bb3ccddf41d": [
@@ -5689,16 +5664,16 @@
    1795003071,
    "bse: not a deal filing"
   ],
-  "bse:7001e921-5d24-4d4b-a74b-3e23a89c795d": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:702a29c4-4293-4d1c-b631-14479cefb5fa": [
    1794828302,
    "bse: not a deal filing"
   ],
   "bse:70581c1f-d2f3-42c9-ae1f-218eea92e71c": [
    1796369007,
+   "bse: not a deal filing"
+  ],
+  "bse:70742e4b-23ec-4433-8beb-603a4d7f3fec": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:70aa92cf-c6b2-49bf-8fa1-c74d36461bdb": [
@@ -5781,16 +5756,16 @@
    1795868550,
    "bse: not a deal filing"
   ],
+  "bse:733aeb83-6cf7-4a7c-8c43-5373805cc29a": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:7373fadc-e0d9-49f4-af0c-2473cc13211e": [
    1795003071,
    "bse: not a deal filing"
   ],
   "bse:73792a0e-be7d-43e4-a6bd-f7e4d4196007": [
    1796123301,
-   "bse: not a deal filing"
-  ],
-  "bse:73855c9b-c372-4178-983d-35775b720d2e": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:73beddaf-9f6e-4f3a-80ab-d253b4569c50": [
@@ -5803,10 +5778,6 @@
   ],
   "bse:7414d1d7-e74d-4fde-8953-954fc20ba9d9": [
    1794671015,
-   "bse: not a deal filing"
-  ],
-  "bse:74168e61-0d3f-4e40-80dd-50e9cfbdf738": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:74397658-d45b-412c-9815-04a2066446a9": [
@@ -5841,8 +5812,8 @@
    1796401243,
    "bse update (not alerted)"
   ],
-  "bse:75573a5d-5879-48d9-8d25-aff9c2dbd76b": [
-   1794646370,
+  "bse:7554e093-9531-4f16-8024-e0a7f7176455": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:7584e596-83eb-441c-8386-02cae7b08090": [
@@ -5851,10 +5822,6 @@
   ],
   "bse:75936f11-b400-4837-8297-bd694b294456": [
    1796029042,
-   "bse: not a deal filing"
-  ],
-  "bse:75a41df4-674f-40b6-8e07-36b2b0190c32": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:75a75901-9ea2-48b1-90a2-505d45c1ac33": [
@@ -5869,12 +5836,8 @@
    1796401243,
    "bse: not a deal filing"
   ],
-  "bse:76107e03-aabf-4138-ae03-fe5d56811544": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
-  "bse:76e0f54c-a65b-425a-a365-c2c1155a0390": [
-   1794646370,
+  "bse:75ea0874-cfaa-4381-96b4-88df6255acfd": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:76e655d6-20c8-4493-a535-9660ce0f7f2b": [
@@ -5905,6 +5868,10 @@
    1795537683,
    "bse: not a deal filing"
   ],
+  "bse:7786cb38-e3fa-4bed-8723-bbb0fefbdc29": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:77c13d19-d512-4bdc-a241-fc40dd903cde": [
    1795003071,
    "bse: not a deal filing"
@@ -5931,10 +5898,6 @@
   ],
   "bse:787afbd3-efc8-4104-b971-e8502e65aedd": [
    1796297438,
-   "bse: not a deal filing"
-  ],
-  "bse:7882e2b9-3907-4df9-8ab7-6a5f9e6423ef": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:788770fe-b347-4bf4-b2f1-eef1596f64df": [
@@ -5969,10 +5932,6 @@
    1794828302,
    "bse: not a deal filing"
   ],
-  "bse:78ef3ed7-a297-4be0-898c-fc4a69c958a4": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:78f2ba8e-867e-4389-871b-08f97843dafc": [
    1795783709,
    "bse: not a deal filing"
@@ -5983,6 +5942,10 @@
   ],
   "bse:79107999-1b19-4f6e-9786-17856351c0f9": [
    1794921119,
+   "bse: not a deal filing"
+  ],
+  "bse:796442a6-2c22-46de-a4be-99b063495b41": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:796abff1-7881-467f-94de-d67aa85f6dff": [
@@ -6041,6 +6004,10 @@
    1795164091,
    "bse: not a deal filing"
   ],
+  "bse:7b5d1261-1c09-4897-a13a-f598d7a75454": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:7b6d086f-71aa-42e2-ae28-a2d2afad258d": [
    1795083038,
    "bse: not a deal filing"
@@ -6081,8 +6048,8 @@
    1794751784,
    "bse: not a deal filing"
   ],
-  "bse:7c61816d-860f-4b78-bdd5-03ef3875686a": [
-   1794646370,
+  "bse:7c712af7-9fa2-482e-bb1f-955d94968544": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:7c83c4ed-bfc5-4b6e-b8b9-65eb6efc7696": [
@@ -6109,12 +6076,16 @@
    1796401243,
    "bse: not a deal filing"
   ],
-  "bse:7d4a3fd4-b168-4364-8fde-3a7f6071b1b6": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:7d8cb657-f65d-4b7e-b0f8-fe09167a16e1": [
    1796123293,
+   "bse: not a deal filing"
+  ],
+  "bse:7da7579b-5222-4967-99e4-edcb67feada1": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
+  "bse:7db1074d-39d3-4efa-9f21-7aa915d0f9b0": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:7e170b01-54a9-4bb5-9cb1-df02945d7062": [
@@ -6131,10 +6102,6 @@
   ],
   "bse:7e2ed094-882d-463b-bb3c-b3309b2bd468": [
    1794828302,
-   "bse: not a deal filing"
-  ],
-  "bse:7e327c55-0f25-4114-a42f-391c0451377b": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:7e32cca5-9a3d-4897-935c-81972c890624": [
@@ -6159,10 +6126,6 @@
   ],
   "bse:7e9c704c-fcab-4d34-a648-008ce93f48b8": [
    1794828302,
-   "bse: not a deal filing"
-  ],
-  "bse:7eb2d11d-61f6-4e41-ad5d-c3564bb6c04a": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:7ecddc86-0b8b-42c4-a7d5-e669e4ae18fc": [
@@ -6221,8 +6184,8 @@
    1795003071,
    "bse: not a deal filing"
   ],
-  "bse:80727415-dd45-4894-ac2a-8373c9c009aa": [
-   1794646370,
+  "bse:80cbbf9b-317b-4a11-8fea-519e9125afed": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:80eaeee0-0232-44e3-b2bc-1b80d79fca22": [
@@ -6301,6 +6264,10 @@
    1794828302,
    "bse: not a deal filing"
   ],
+  "bse:82fe95da-edbd-4b6e-b8f1-1bece0c597d1": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:830c6922-6b36-47df-9666-4e5e4a8ec445": [
    1795427234,
    "bse: not a deal filing"
@@ -6373,16 +6340,16 @@
    1796297438,
    "bse: not a deal filing"
   ],
+  "bse:860e5c35-e69e-4420-b401-1c281da208cf": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:862e1f88-d222-4246-b574-b63f08e91052": [
    1794671015,
    "bse: not a deal filing"
   ],
   "bse:8647eaaf-1f7e-4b56-9b06-f24622bf894f": [
    1794723195,
-   "bse: not a deal filing"
-  ],
-  "bse:864f3570-ddaf-4e7e-b775-f5135c656007": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:866eb461-bbad-4ef0-ac64-0081f6045368": [
@@ -6505,6 +6472,10 @@
    1796297438,
    "bse: not a deal filing"
   ],
+  "bse:8975d577-58b6-4fd3-9f26-bfa6f6939b62": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:89821609-4e7c-4c71-80c4-c223f10ac3b6": [
    1794828302,
    "bse: not a deal filing"
@@ -6581,6 +6552,10 @@
    1794751784,
    "bse: not a deal filing"
   ],
+  "bse:8c73043d-e06c-4008-9cff-97c369074793": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:8c82410e-733c-437a-b7b9-b4781491ec6b": [
    1796123293,
    "bse: not a deal filing"
@@ -6603,6 +6578,10 @@
   ],
   "bse:8d6a3ac8-a52e-4f4a-a58f-70bd22384730": [
    1796297438,
+   "bse: not a deal filing"
+  ],
+  "bse:8d91a5a0-8c99-4b36-93b5-189883f98e6c": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:8deae319-9fe8-4d28-9699-38188a6f35ce": [
@@ -6643,10 +6622,6 @@
   ],
   "bse:8f70623a-d95f-4420-aab4-dffa3d346125": [
    1794687050,
-   "bse: not a deal filing"
-  ],
-  "bse:8f70b4b4-38e3-4678-9525-f1b644a9eed5": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:8f834314-3612-456e-9fa7-b4573a559ba1": [
@@ -6721,6 +6696,10 @@
    1794971812,
    "bse: not a deal filing"
   ],
+  "bse:91ee73ec-a639-4cf1-8870-1a0caaa35aff": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:922560f8-74ab-4510-bddc-e8a0d72b7537": [
    1795003071,
    "bse: not a deal filing"
@@ -6741,6 +6720,14 @@
    1795975961,
    "bse: not a deal filing"
   ],
+  "bse:931f5b1a-578c-4d44-916e-56a354c6d9b3": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
+  "bse:935220e5-7ab9-48d5-887c-87d023ba9dd9": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:938f1132-b0dd-483f-bebd-4b54d3510497": [
    1796123293,
    "bse: not a deal filing"
@@ -6755,6 +6742,10 @@
   ],
   "bse:93e468a5-c3ba-4c11-b3bd-66772aa93b01": [
    1794751784,
+   "bse: not a deal filing"
+  ],
+  "bse:93fd6789-662a-419e-be2e-67dab308dd8a": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:941c9025-9da1-4990-8bc9-8d29e68246ee": [
@@ -6773,10 +6764,6 @@
    1795264655,
    "bse: not a deal filing"
   ],
-  "bse:948c2456-a843-4ca9-aca0-18552d1bbdc2": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:948fb686-9e9e-4b70-995b-38a875e4dd16": [
    1795600236,
    "bse: not a deal filing"
@@ -6791,10 +6778,6 @@
   ],
   "bse:94edcb29-9449-4fb8-b263-b8a5f32d8fee": [
    1795692422,
-   "bse: not a deal filing"
-  ],
-  "bse:94f37c32-fa9a-4619-9190-a8d7c9b3695e": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:95305be0-7366-4f7c-9314-1776c294e3c9": [
@@ -6845,6 +6828,10 @@
    1795164091,
    "bse: not a deal filing"
   ],
+  "bse:968dcef7-698f-4236-97c7-dfa1a6c710b5": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:96ae5bb4-a3df-4056-9302-39d6060ebf3b": [
    1794921119,
    "bse: not a deal filing"
@@ -6853,17 +6840,9 @@
    1794751784,
    "bse: not a deal filing"
   ],
-  "bse:96dde27b-897c-496c-b1b5-3920f83093b2": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:96e4a358-2d23-4e46-8c26-f85b1a01560b": [
    1794828302,
    "bse update (not alerted)"
-  ],
-  "bse:9708cf92-0400-490c-b09a-d54cd71d8246": [
-   1794646370,
-   "bse: not a deal filing"
   ],
   "bse:9728dddd-12be-4333-aa02-fc53f70700bd": [
    1796401243,
@@ -6953,10 +6932,6 @@
    1795003071,
    "bse: not a deal filing"
   ],
-  "bse:9a374fb5-ad8a-4379-b05e-21c4a86e5846": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:9a47b8cc-febc-4326-a240-9307ad8128f4": [
    1794828302,
    "bse: not a deal filing"
@@ -6987,6 +6962,10 @@
   ],
   "bse:9aca9086-0f9a-4a9f-8165-af86564877ce": [
    1796029042,
+   "bse: not a deal filing"
+  ],
+  "bse:9ae1465d-e312-4bc8-b127-cb2237245565": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:9afbe995-7857-42b8-9207-daf8808948e4": [
@@ -7035,10 +7014,6 @@
   ],
   "bse:9c0c2734-4f32-42f3-b153-0729fd484f45": [
    1794751784,
-   "bse: not a deal filing"
-  ],
-  "bse:9c2421a4-de2e-4292-8870-2c54f7f55a63": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:9c3615fa-8558-450f-9bc8-6e94dc07cf54": [
@@ -7109,10 +7084,6 @@
    1794921119,
    "bse: not a deal filing"
   ],
-  "bse:9e6665c8-b6a5-4695-bde0-c8d0c41d0a61": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:9e7daa5e-532a-4b3e-96e5-bf7d76b18f34": [
    1795600236,
    "bse: not a deal filing"
@@ -7159,10 +7130,6 @@
   ],
   "bse:a04a5835-28c4-4a5a-b66c-6655f5c32e98": [
    1795427234,
-   "bse: not a deal filing"
-  ],
-  "bse:a061d947-ae0c-49c4-8a6c-dee040b35423": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:a0abb62d-5e70-4717-aefe-7d87943e82bf": [
@@ -7265,12 +7232,24 @@
    1794921119,
    "bse: not a deal filing"
   ],
+  "bse:a3d35f62-49e9-4abd-bb1b-b938b1c83feb": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:a3e5e596-4a12-4e8a-a9f7-ac1245d25c16": [
    1796401243,
    "bse: not a deal filing"
   ],
+  "bse:a41dfdae-27b9-4027-a3ba-003f234e058f": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:a45bb156-3e44-416a-ba99-9d7960047084": [
    1794864114,
+   "bse: not a deal filing"
+  ],
+  "bse:a48ea2b3-5d4f-43a3-ab56-211788d84602": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:a4b7b382-8f31-4e3b-a163-f7a1f945f7f4": [
@@ -7287,10 +7266,6 @@
   ],
   "bse:a4fe9b2d-b8b3-48f2-8fd7-0787046ff712": [
    1795164091,
-   "bse: not a deal filing"
-  ],
-  "bse:a5407918-26ad-4317-9476-bfd1c861fde3": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:a5442ced-39fc-49fe-893a-bbfa73cdf0f2": [
@@ -7409,6 +7384,10 @@
    1795537683,
    "bse: not a deal filing"
   ],
+  "bse:a96bef4b-a89a-4f88-b117-80071c235b7e": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:a971cb09-9630-4a7e-bc34-6b629407c9c9": [
    1795537683,
    "bse: not a deal filing"
@@ -7457,10 +7436,6 @@
    1796202131,
    "bse: not a deal filing"
   ],
-  "bse:aaed442c-de92-4955-960a-a55ca084cda8": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:aafdbaed-cbd4-43f6-8a9b-b78ba55535c9": [
    1795692422,
    "bse: not a deal filing"
@@ -7503,6 +7478,10 @@
   ],
   "bse:ac434299-5d97-4625-8053-04c78eb29b99": [
    1795195403,
+   "bse: not a deal filing"
+  ],
+  "bse:ac8eefc6-bd7d-4fed-bda9-7ba950073084": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:ac911711-584e-47a5-a98a-31179924e2ca": [
@@ -7693,10 +7672,6 @@
    1795003071,
    "bse: not a deal filing"
   ],
-  "bse:b31031c5-5cd5-4b9e-b52b-42655b4e2d17": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:b311d308-0449-43af-9962-bc46eb5b9508": [
    1794751784,
    "bse: not a deal filing"
@@ -7711,10 +7686,6 @@
   ],
   "bse:b32e1a56-227b-48d4-abea-8a901f7c24b9": [
    1796123301,
-   "bse: not a deal filing"
-  ],
-  "bse:b364e98e-12c7-4218-9496-a015b3ffa090": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:b3b28ed6-04a5-47a9-a6d2-91cae3bae3a1": [
@@ -7813,8 +7784,8 @@
    1796123301,
    "bse: not a deal filing"
   ],
-  "bse:b67bba46-d462-477b-9f4d-ae05da2707ad": [
-   1794646370,
+  "bse:b64c5378-4f1e-4008-9a22-cca1df26d05e": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:b68edf4b-e8c5-4313-be4a-bcf2533e1c89": [
@@ -7843,10 +7814,6 @@
   ],
   "bse:b741b8e9-88ea-44f2-bf61-32b42200caaa": [
    1795498648,
-   "bse: not a deal filing"
-  ],
-  "bse:b7f21f70-dc82-4fe5-b4b5-ca6d453f7f78": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:b82c9118-a558-4350-89ca-2c153e2ddef6": [
@@ -7903,6 +7870,10 @@
   ],
   "bse:b9f976b2-81f6-4009-8a54-ea4598b536e2": [
    1795427234,
+   "bse: not a deal filing"
+  ],
+  "bse:ba04ecb5-90b5-4810-8f25-a329954b3bcc": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:ba0821ff-e111-4387-854c-bbf9b6480d02": [
@@ -8009,6 +7980,10 @@
    1795264655,
    "bse: not a deal filing"
   ],
+  "bse:bf641f72-c780-4543-8bd5-574d951b1001": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:bf679401-1094-46b9-a5a9-5317ddb7a690": [
    1796029042,
    "bse: not a deal filing"
@@ -8107,10 +8082,6 @@
   ],
   "bse:c25994fc-2836-4cc2-b441-e4bac89dbf79": [
    1795083038,
-   "bse: not a deal filing"
-  ],
-  "bse:c276775c-7e29-46e7-87b3-7e0f265774f3": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:c27955a4-a1c4-467d-a617-c1abb4ab31e7": [
@@ -8221,6 +8192,10 @@
    1794828302,
    "bse: not a deal filing"
   ],
+  "bse:c617020a-ae27-4373-be57-43185c08a82e": [
+   1796478742,
+   "classified:definitive_agreement"
+  ],
   "bse:c61b816a-7689-4b34-818d-ddc0452ba0ef": [
    1794921119,
    "bse: not a deal filing"
@@ -8239,6 +8214,10 @@
   ],
   "bse:c670c3f9-23e2-4b15-a0e9-489064e062e0": [
    1796123293,
+   "bse: not a deal filing"
+  ],
+  "bse:c6b2c5b5-1971-4fde-afe8-e3c12327eba7": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:c6b54785-6fe6-4ef2-9b02-dedbacd0d040": [
@@ -8317,6 +8296,10 @@
    1794828302,
    "bse: not a deal filing"
   ],
+  "bse:c885f720-0b6f-40de-8c9a-d48ea3941de7": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:c88b4cfa-08fa-4e94-b681-6ad80b14a6d9": [
    1794723195,
    "bse: not a deal filing"
@@ -8353,6 +8336,10 @@
    1794828302,
    "bse: not a deal filing"
   ],
+  "bse:c98a187d-bbe6-4256-b58f-39281fe9d3aa": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:ca19ef8c-b013-43b8-b4fe-a884eaf98ac9": [
    1795164091,
    "bse: not a deal filing"
@@ -8363,10 +8350,6 @@
   ],
   "bse:ca7c1811-4df4-4d67-8e16-c56678e26cb8": [
    1794888014,
-   "bse: not a deal filing"
-  ],
-  "bse:ca990194-c051-42e2-87f2-b2ed07da563d": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:cad9f1dc-7b15-4588-a46d-a6bfb8a59694": [
@@ -8393,10 +8376,6 @@
    1794921119,
    "bse: not a deal filing"
   ],
-  "bse:cb6002f3-5520-4276-91fe-4095c219f091": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:cb6d41ff-ed16-4a23-b17d-e1de83d5b453": [
    1795083037,
    "bse: not a deal filing"
@@ -8413,8 +8392,8 @@
    1794751784,
    "bse: not a deal filing"
   ],
-  "bse:cba04aee-afb5-4713-b5ac-e36774d9ca96": [
-   1794646370,
+  "bse:cb9ff2bb-ecaf-4b88-b9b5-d63267c5c9a6": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:cbcf850c-5ad3-4109-933e-00f52287806a": [
@@ -8427,10 +8406,6 @@
   ],
   "bse:cbe94edc-0d70-4efb-80c1-0d7bbae52790": [
    1795195403,
-   "bse: not a deal filing"
-  ],
-  "bse:cc03ec54-7a86-4b28-a143-bd03d539ce68": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:cc09e25e-7bfa-4b1d-9d77-cdaf7e9ace40": [
@@ -8545,6 +8520,10 @@
    1794828302,
    "bse: not a deal filing"
   ],
+  "bse:cea0185e-82d2-4a12-9170-d382697155cf": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:cef7407b-f8d3-4882-8a43-c1babcf92959": [
    1794828302,
    "bse: not a deal filing"
@@ -8567,10 +8546,6 @@
   ],
   "bse:cfbf1aa7-4bd0-42cb-a617-0d43a88aee50": [
    1795868550,
-   "bse: not a deal filing"
-  ],
-  "bse:cfde7ae2-c781-441b-ad68-5df68879629f": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:d00e0989-1117-4819-aa73-d790d1842165": [
@@ -8647,10 +8622,6 @@
   ],
   "bse:d1a0c5c0-80d9-4875-b048-01f388b5fed5": [
    1795692422,
-   "bse: not a deal filing"
-  ],
-  "bse:d1b15a7d-94d6-4887-90f1-0f76fe94741b": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:d1b4312f-6139-46d7-b700-5b79f4c937eb": [
@@ -8753,10 +8724,6 @@
    1795083038,
    "bse: not a deal filing"
   ],
-  "bse:d4e7cd8d-2b05-42dd-a7a7-64841e3f6a92": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:d4ecdf98-9733-476a-b05f-e1a107526db8": [
    1795164091,
    "bse: not a deal filing"
@@ -8769,12 +8736,20 @@
    1795783709,
    "bse: not a deal filing"
   ],
+  "bse:d505792c-39c5-4e37-ad4e-011a5832f790": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:d51e2342-b3ad-4c53-ad84-cec0aea6a5d3": [
    1794723195,
    "bse: not a deal filing"
   ],
   "bse:d52c52dd-3358-43e5-a734-3e43102e94a9": [
    1795003071,
+   "bse: not a deal filing"
+  ],
+  "bse:d543e03a-d2fd-4bc3-b176-6b4de023ddd3": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:d5508135-8d93-4f1b-9029-f70f7a1913ad": [
@@ -8785,16 +8760,16 @@
    1796029042,
    "bse: not a deal filing"
   ],
+  "bse:d5e5d342-d7f0-41bb-a8f2-7eeca726843f": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:d5e6f034-0482-4cad-8538-96e74332a61f": [
    1796202131,
    "bse: not a deal filing"
   ],
   "bse:d5e8eafd-8bc1-4b3f-aa75-bc63f33221cd": [
    1794971812,
-   "bse: not a deal filing"
-  ],
-  "bse:d61e32c0-78b0-44e7-87fc-5c2cd9ef0057": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:d6bbd7a5-7372-4548-95cf-bd8d32170651": [
@@ -8809,8 +8784,16 @@
    1795868550,
    "bse: not a deal filing"
   ],
+  "bse:d735b26d-7e08-46a9-a204-19b2225d6146": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:d755fdd7-3c4e-4c51-9617-b06f8b9c5755": [
    1796401243,
+   "bse: not a deal filing"
+  ],
+  "bse:d79ee2f1-a559-42f9-9b41-b9fc24400f3b": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:d7bb1d91-1cfc-4991-8e1d-8a89264ac2b2": [
@@ -8833,8 +8816,8 @@
    1795083037,
    "bse: not a deal filing"
   ],
-  "bse:d7ef53eb-a9ba-4ef8-9da6-637bda326f95": [
-   1794646370,
+  "bse:d7e5e4f4-4fd5-4328-8c08-64db19bb4434": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:d7f46106-f6a7-45ed-b6e3-6d903fd1daad": [
@@ -8847,6 +8830,10 @@
   ],
   "bse:d81e5cb5-8ec4-48cd-bb49-8d41df63a065": [
    1796202131,
+   "bse: not a deal filing"
+  ],
+  "bse:d84de92d-cc95-499e-8472-ee728702ca71": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:d85df34f-1c93-4817-9240-afa32b87e7de": [
@@ -8953,10 +8940,6 @@
    1796029042,
    "bse: not a deal filing"
   ],
-  "bse:db402b06-dac1-4e2d-846f-5cb1196cb67a": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:db67630b-44a7-4490-aed1-6129b0409ac7": [
    1794921119,
    "bse: not a deal filing"
@@ -8985,10 +8968,6 @@
    1796202131,
    "bse: not a deal filing"
   ],
-  "bse:dd1406a0-8a92-4be6-ba96-dd2898aaedb5": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:dd2fbd49-f784-4f1a-9a18-6f5651af2380": [
    1795164091,
    "bse: not a deal filing"
@@ -9007,6 +8986,10 @@
   ],
   "bse:dd6090b5-c52b-4312-b4d7-b277cf474435": [
    1796401243,
+   "bse: not a deal filing"
+  ],
+  "bse:dd8eb095-5b5d-41ea-9ea3-0a9f6f85c020": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:dd983449-c796-4d14-9dd1-8dc005000daf": [
@@ -9049,6 +9032,10 @@
    1795692422,
    "bse: not a deal filing"
   ],
+  "bse:deecedde-1a1d-4954-9b72-1571bc76a7f1": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:defde0d4-092a-4a6d-91c5-21a09e24b752": [
    1795003071,
    "bse: not a deal filing"
@@ -9071,6 +9058,10 @@
   ],
   "bse:dfc30f54-a8af-4569-8817-dfadfe7652e5": [
    1795003071,
+   "bse: not a deal filing"
+  ],
+  "bse:e01c2d7d-2298-4e73-a9df-bd8aba94d159": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:e01f6690-efa3-4539-ab7a-e4636deda1fd": [
@@ -9097,12 +9088,12 @@
    1795290540,
    "bse: not a deal filing"
   ],
-  "bse:e101866d-b059-4d60-9294-e96e05648c18": [
-   1795115253,
+  "bse:e0fb3f6f-a68e-4e98-9002-5a99171b9221": [
+   1796478742,
    "bse: not a deal filing"
   ],
-  "bse:e12f5792-b04e-42c4-b094-e042f5a46551": [
-   1794646370,
+  "bse:e101866d-b059-4d60-9294-e96e05648c18": [
+   1795115253,
    "bse: not a deal filing"
   ],
   "bse:e16c45be-e317-4d0a-9d19-0a058753b34f": [
@@ -9157,6 +9148,10 @@
    1794671015,
    "bse: not a deal filing"
   ],
+  "bse:e3f31d64-2a44-4b1b-9a8b-79c106d27d6d": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:e40025dd-958b-4f83-b3d5-9b9d404f0b1f": [
    1795427234,
    "bse: not a deal filing"
@@ -9197,6 +9192,10 @@
    1796029042,
    "bse: not a deal filing"
   ],
+  "bse:e5010bd8-7f0a-427a-9b85-4c3d69d0890f": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:e537bf6a-2e2d-4405-81a3-79af7b60f6a4": [
    1795600236,
    "bse: not a deal filing"
@@ -9207,6 +9206,10 @@
   ],
   "bse:e5892848-6ac1-42dd-aba0-ba79964916bc": [
    1794828302,
+   "bse: not a deal filing"
+  ],
+  "bse:e58d5281-3b72-49b3-893f-ae6ab08d9ec9": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:e5900f3d-f5a3-41f9-9d98-77183296481f": [
@@ -9265,6 +9268,10 @@
    1796202131,
    "bse: not a deal filing"
   ],
+  "bse:e79cee98-f57a-4739-a22c-59441e41016b": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:e7b3b01f-1644-4c6c-8e25-6f715962b922": [
    1796369007,
    "bse: not a deal filing"
@@ -9321,10 +9328,6 @@
    1795003071,
    "bse: not a deal filing"
   ],
-  "bse:ea0c52ab-4a1c-43d1-991d-9b70e2ed5892": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:ea4c446e-ffe8-42cc-8af4-3549293f6459": [
    1794671015,
    "bse: not a deal filing"
@@ -9353,10 +9356,6 @@
    1795264655,
    "bse: not a deal filing"
   ],
-  "bse:eb2d2202-e5d0-496d-9a9c-77e8baf55355": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:eb42a61a-13f8-463b-b308-6913e21c6fe6": [
    1795164091,
    "bse: not a deal filing"
@@ -9367,6 +9366,14 @@
   ],
   "bse:eb5053ec-a394-418d-9e22-c2cb958135db": [
    1796202131,
+   "bse: not a deal filing"
+  ],
+  "bse:eb5dde75-26ee-45fd-8275-80b5767f399a": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
+  "bse:eb62e6dc-c600-4375-aecd-7dc7dbeed085": [
+   1796478741,
    "bse: not a deal filing"
   ],
   "bse:eb7e9234-fbbb-4415-a129-f287871270d9": [
@@ -9405,16 +9412,16 @@
    1795537683,
    "bse: not a deal filing"
   ],
-  "bse:eccb3436-6ef7-4ac7-90dd-526ad90faacd": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:ecefeaa2-43dc-4247-90dd-e42bd7204415": [
    1796401243,
    "bse: not a deal filing"
   ],
   "bse:ecf3ddd1-c8c4-47bc-ae70-9dc4cffc72e0": [
    1795427234,
+   "bse: not a deal filing"
+  ],
+  "bse:ed18e585-6024-47f0-8cfd-476ffbc29314": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:ed57482f-e44c-48f0-845f-de20bf69bc5e": [
@@ -9489,12 +9496,20 @@
    1795783709,
    "bse: not a deal filing"
   ],
+  "bse:f010532e-58c8-442e-a1e3-83149fded227": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:f0559238-239c-43ee-acc3-c7dd35319aad": [
    1794828302,
    "bse: not a deal filing"
   ],
   "bse:f06fa989-2c35-4106-a73b-3e625d90f016": [
    1794671015,
+   "bse: not a deal filing"
+  ],
+  "bse:f09c5759-a363-4a35-83a0-52b828fe7536": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:f0e21761-3046-4b1c-97bb-a638ebab3c33": [
@@ -9531,14 +9546,6 @@
   ],
   "bse:f1daa119-ba54-40e7-a6b9-3f5b63e1d813": [
    1796029042,
-   "bse: not a deal filing"
-  ],
-  "bse:f210a9b0-6e82-4f09-8b09-237e4c8b6690": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
-  "bse:f228dc7d-b9ac-43d9-b8e1-2908449b280b": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:f2539abf-1f9b-4cbd-ac30-a595201dbf21": [
@@ -9601,8 +9608,16 @@
    1796401243,
    "bse: not a deal filing"
   ],
+  "bse:f401b24e-2999-4097-b98d-793f52e977f1": [
+   1796478741,
+   "bse: not a deal filing"
+  ],
   "bse:f40ce128-606a-494a-a715-fa9eac054627": [
    1795083038,
+   "bse: not a deal filing"
+  ],
+  "bse:f4399239-94fd-4dd4-8368-29ade4b18dbe": [
+   1796478742,
    "bse: not a deal filing"
   ],
   "bse:f464a0f4-ac78-4d13-a64f-3d22c07a8c83": [
@@ -9753,6 +9768,10 @@
    1796029042,
    "bse: not a deal filing"
   ],
+  "bse:f907d337-a9ba-468f-a96f-a99343366b76": [
+   1796478742,
+   "bse: not a deal filing"
+  ],
   "bse:f918333f-8bbd-45c2-b798-0df7b0a913dc": [
    1794921119,
    "bse: not a deal filing"
@@ -9785,24 +9804,12 @@
    1796369007,
    "bse: not a deal filing"
   ],
-  "bse:fa6af87e-d785-4a42-bbec-7e1ff4cc94b8": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
-  "bse:fa781f0e-f35c-467d-8750-483f2ff97f2b": [
-   1794646370,
-   "bse: not a deal filing"
-  ],
   "bse:fa7f3df0-9b4e-476c-ab02-dc6abc4f3ae7": [
    1796297438,
    "bse: not a deal filing"
   ],
   "bse:fa8d15df-52a4-4901-aca7-35459aa88ce9": [
    1796123301,
-   "bse: not a deal filing"
-  ],
-  "bse:fa8f1288-90e5-43b2-a842-ad0005983b25": [
-   1794646370,
    "bse: not a deal filing"
   ],
   "bse:faa3731b-a7ca-45ef-ac1c-f133fd1f2c39": [
@@ -11299,10 +11306,6 @@
   ],
   "eqs:b1ef6679-b5af-4e26-a165-28aa5e38a474": [
    1796368989,
-   "filtered (none)"
-  ],
-  "eqs:b223d10e-deeb-4b67-97ad-7619e1f85bf2": [
-   1794646362,
    "filtered (none)"
   ],
   "eqs:b32a5401-472f-44fe-8a52-219e89b545fe": [
