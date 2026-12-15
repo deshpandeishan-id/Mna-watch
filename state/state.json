@@ -2400,10 +2400,6 @@
    1796897899,
    "bse: not a deal filing"
   ],
-  "bse:04319196-f26a-4b40-bfb8-a5572b1e869b": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:0437872b-8698-4f51-8efb-5ef652bb5a5a": [
    1795600236,
    "bse: not a deal filing"
@@ -2426,18 +2422,6 @@
   ],
   "bse:04bd7331-9233-4c1e-8785-4c367a6b5e0a": [
    1796478742,
-   "bse: not a deal filing"
-  ],
-  "bse:050503c1-0b58-402b-8daf-fd0f10078072": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
-  "bse:05409183-2215-408b-b302-554cabbcdeb6": [
-   1795427234,
-   "bse update (not alerted)"
-  ],
-  "bse:055a07cf-9860-4653-a53e-e52b7d07be2f": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:0569613b-a229-4b80-b1a1-5ffdd79a4532": [
@@ -2490,10 +2474,6 @@
   ],
   "bse:07f617d1-393b-42ed-8777-0d2b55c5567a": [
    1795868550,
-   "bse: not a deal filing"
-  ],
-  "bse:080453bf-50c2-401f-bbfc-c07b9e25984d": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:080fcf8f-fdeb-4402-8474-4bfb391419c1": [
@@ -2638,10 +2618,6 @@
   ],
   "bse:0ba2da7b-f8fb-4e9b-8bb2-4ae6766cd06d": [
    1796639358,
-   "bse: not a deal filing"
-  ],
-  "bse:0bd0ee43-5b4d-4bec-ad3e-835928f40fdc": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:0bd75f7c-7805-4195-ac7b-fcc4965bb0fc": [
@@ -2898,10 +2874,6 @@
   ],
   "bse:1534a41c-cb33-4fa8-8bdf-7466ebfb0043": [
    1797071649,
-   "bse: not a deal filing"
-  ],
-  "bse:1554573e-0ffe-4efc-87ee-deaa897c2fa7": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:15713f55-2c91-46fd-b487-0f654f91f7ef": [
@@ -3264,10 +3236,6 @@
    1795783709,
    "bse: not a deal filing"
   ],
-  "bse:24f8cbfa-f9a2-4bb6-a5ca-1f55054108fb": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:250981c1-7d87-427c-8b3e-f5af7e1b6c5d": [
    1796123301,
    "bse: not a deal filing"
@@ -3356,10 +3324,6 @@
    1796798887,
    "bse: not a deal filing"
   ],
-  "bse:27d8f717-7921-4074-8b9d-8af9aa1b654f": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:27fec5b9-bacf-47cf-b009-7fd80ae41938": [
    1796726964,
    "bse: not a deal filing"
@@ -3440,10 +3404,6 @@
    1797230479,
    "bse: not a deal filing"
   ],
-  "bse:2af97d30-8849-4698-a20f-025afff7800c": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:2b434986-5f7f-46ca-a81b-893c2db66f0d": [
    1796478741,
    "bse: not a deal filing"
@@ -3502,10 +3462,6 @@
   ],
   "bse:2e94aa28-2fc4-4a16-b1a9-febb8d6edd4d": [
    1796297438,
-   "bse: not a deal filing"
-  ],
-  "bse:2f28032f-6f97-4114-833d-bbbec9f5e0dd": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:2f6c0f63-6820-4b8f-a595-dfe0ed8ea86c": [
@@ -3784,16 +3740,8 @@
    1797071649,
    "bse: not a deal filing"
   ],
-  "bse:3a82cc3e-0327-4ba3-843f-146516429645": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:3ab335a2-04ff-495e-96dc-fd7a80065d3a": [
    1796639358,
-   "bse: not a deal filing"
-  ],
-  "bse:3abb0611-95b0-4e1d-bcb9-37150fa4410b": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:3aca8610-9c95-4bcc-9ce6-8139551fc4a5": [
@@ -3806,6 +3754,10 @@
   ],
   "bse:3b969c66-8235-4f0b-82d2-8c381c47ea0a": [
    1797071649,
+   "bse: not a deal filing"
+  ],
+  "bse:3bbb27f6-030f-48e3-b4b4-4806a5c3a463": [
+   1797303207,
    "bse: not a deal filing"
   ],
   "bse:3bd1c2c5-2c10-4461-902d-30df9564c15f": [
@@ -3900,10 +3852,6 @@
    1796726964,
    "bse: not a deal filing"
   ],
-  "bse:3dbe5891-7f97-4a35-b1e8-40fdddd5191d": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:3dd59a6d-1c9f-4fe7-937b-949ca608fbce": [
    1796202131,
    "bse: not a deal filing"
@@ -3934,10 +3882,6 @@
   ],
   "bse:3ed1b679-7399-443b-980a-035cd1defaa9": [
    1797071649,
-   "bse: not a deal filing"
-  ],
-  "bse:3ed9bd8a-0a2c-41b1-b5b2-afb340f741bb": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:3ee85977-d57c-4753-bcb7-9094ba5037e0": [
@@ -4316,10 +4260,6 @@
    1796297438,
    "bse: not a deal filing"
   ],
-  "bse:4cfe647e-4f2a-4a20-872e-47e40781845b": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:4d0de8bb-fd47-4168-8df4-1833cd82364e": [
    1796726964,
    "bse: not a deal filing"
@@ -4428,10 +4368,6 @@
    1796297438,
    "bse: not a deal filing"
   ],
-  "bse:51f3c0e5-5f86-4d64-bca6-45e4523fa7c4": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:5239af1b-f4d1-4a42-a364-fe6ee975845b": [
    1797230479,
    "bse: not a deal filing"
@@ -4528,10 +4464,6 @@
    1797230479,
    "bse: not a deal filing"
   ],
-  "bse:56fda867-a4b3-4180-8d8e-6a4570d7fdf0": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:5712837d-d642-4c69-9705-fbe8a128429b": [
    1795498648,
    "bse: not a deal filing"
@@ -4610,10 +4542,6 @@
   ],
   "bse:5adb35a6-5f50-451a-a0f1-2057d6b56247": [
    1796401243,
-   "bse: not a deal filing"
-  ],
-  "bse:5b3871f6-cd2b-405e-923f-abcf352f8868": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:5b3fe071-cd43-48b0-a46e-b3b9cd84335b": [
@@ -4828,10 +4756,6 @@
    1796401243,
    "bse: not a deal filing"
   ],
-  "bse:61ad1234-7ab5-493e-be66-b9d94b2b6d59": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:61b0324b-dc99-4a5d-ad0a-4401d2b62064": [
    1796123301,
    "bse: not a deal filing"
@@ -5000,14 +4924,6 @@
    1796798887,
    "bse: not a deal filing"
   ],
-  "bse:6912ced5-66d9-4557-888e-f776eaf5c0ec": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
-  "bse:6957da3d-b785-4218-b185-6a50b85c5269": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:69c26422-79de-445a-801b-d44838b9e7a8": [
    1796478741,
    "bse: not a deal filing"
@@ -5110,10 +5026,6 @@
   ],
   "bse:6d427767-7020-4bf3-a741-44bef9e58971": [
    1796478741,
-   "bse: not a deal filing"
-  ],
-  "bse:6d640a52-fc18-4440-8fcb-6bb3ccddf41d": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:6d660032-2afc-44fb-beb9-50b66fe33a58": [
@@ -5496,10 +5408,6 @@
    1796726964,
    "bse: not a deal filing"
   ],
-  "bse:7a19e89e-81e3-47f4-844d-5f1456e7b1bc": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:7a3627f9-8cbb-4117-ab0b-73a15b8f5039": [
    1795537683,
    "bse: not a deal filing"
@@ -5571,10 +5479,6 @@
   "bse:7cc757db-b45a-4caa-a3c8-74ce0f02cd15": [
    1795537683,
    "bse: not a deal filing"
-  ],
-  "bse:7ccb6a70-0ff2-42a4-8045-3e05d7fadadf": [
-   1795427234,
-   "bse update (not alerted)"
   ],
   "bse:7cdcd642-a641-4acd-ae86-35ecbfd3c97f": [
    1797178896,
@@ -5650,6 +5554,10 @@
   ],
   "bse:7f6c202a-b778-4dce-847c-1c8c19eeacb8": [
    1796369007,
+   "bse: not a deal filing"
+  ],
+  "bse:7f6fa2d1-1394-4ae0-ab7e-1bb6f40b83fd": [
+   1797303207,
    "bse: not a deal filing"
   ],
   "bse:7f7ba2df-0764-4aab-bebc-278de7c7c3e0": [
@@ -5762,10 +5670,6 @@
   ],
   "bse:82ff63f4-f2c6-4c13-a450-07b74dc241a0": [
    1796798887,
-   "bse: not a deal filing"
-  ],
-  "bse:830c6922-6b36-47df-9666-4e5e4a8ec445": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:831dec89-416d-49ae-b506-7e86b9ae79a7": [
@@ -6232,10 +6136,6 @@
    1797230480,
    "bse: not a deal filing"
   ],
-  "bse:98079e0d-05bb-4a1f-a5ed-7cb03c7c93bc": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:9837c5ea-4e1a-4d38-b002-f022635af5f9": [
    1796639358,
    "bse: not a deal filing"
@@ -6276,10 +6176,6 @@
    1796639358,
    "bse: not a deal filing"
   ],
-  "bse:9a8a6f84-a41b-469d-80b2-a0dba63caad3": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:9aaab4ac-5d19-487c-a47a-c966ef3840e6": [
    1796297438,
    "bse: not a deal filing"
@@ -6316,10 +6212,6 @@
    1796897899,
    "bse: not a deal filing"
   ],
-  "bse:9b82fbc7-9b8f-47b9-8232-a4a04556b1c8": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:9b99099b-8d80-4a17-8273-1869b90a319d": [
    1795868550,
    "bse: not a deal filing"
@@ -6342,6 +6234,10 @@
   ],
   "bse:9c3615fa-8558-450f-9bc8-6e94dc07cf54": [
    1796401243,
+   "bse: not a deal filing"
+  ],
+  "bse:9ca5f552-fb75-472f-8054-d2d999b8d3a4": [
+   1797303207,
    "bse: not a deal filing"
   ],
   "bse:9d0cabd1-5a7d-4e8a-9ba2-44593ade8cc7": [
@@ -6386,10 +6282,6 @@
   ],
   "bse:9e1e360f-0bc2-453e-a489-ec46f91e6d89": [
    1796897899,
-   "bse: not a deal filing"
-  ],
-  "bse:9e1e53b4-3da6-450c-beaa-ce4624a99f5e": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:9e4ff0be-6007-4d0a-a1e3-23bd8c572ce9": [
@@ -6452,10 +6344,6 @@
    1795537683,
    "bse: not a deal filing"
   ],
-  "bse:a04a5835-28c4-4a5a-b66c-6655f5c32e98": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:a0abb62d-5e70-4717-aefe-7d87943e82bf": [
    1795692422,
    "bse: not a deal filing"
@@ -6494,10 +6382,6 @@
   ],
   "bse:a2f02057-e2a5-445e-b641-d5d28f586b6c": [
    1796401243,
-   "bse: not a deal filing"
-  ],
-  "bse:a30b6654-c957-4496-959b-1a81ef5e4086": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:a329ab7e-1080-46a2-a1fe-d3581b676adc": [
@@ -6572,10 +6456,6 @@
    1796960480,
    "bse: not a deal filing"
   ],
-  "bse:a5738307-9aba-4404-9734-16b6ed3022af": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:a5bacd92-ecd9-45af-90b1-1e3f047341f9": [
    1797230479,
    "bse: not a deal filing"
@@ -6606,10 +6486,6 @@
   ],
   "bse:a6a60de6-f096-4496-bff1-4f52927c724e": [
    1796639358,
-   "bse: not a deal filing"
-  ],
-  "bse:a6cded47-19fe-45fa-9826-2c00476a66cb": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:a6d34fc0-5dca-4c55-9446-dea144aae82d": [
@@ -6824,10 +6700,6 @@
    1796401243,
    "bse: not a deal filing"
   ],
-  "bse:aec1a0d3-479e-4912-89db-56b4a74e66b7": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:aede1cd8-ccf3-4b49-8ca2-f056b6eec637": [
    1796426900,
    "bse: not a deal filing"
@@ -6980,10 +6852,6 @@
    1795783709,
    "bse: not a deal filing"
   ],
-  "bse:b4ecb61d-5dc3-4bdb-9b74-98b8427038e1": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:b517b497-8fe1-4745-a600-fff706aa5cba": [
    1796029042,
    "bse: not a deal filing"
@@ -7126,10 +6994,6 @@
   ],
   "bse:b99d42ae-accf-4631-8406-b4958e8c1394": [
    1796798887,
-   "bse: not a deal filing"
-  ],
-  "bse:b9f976b2-81f6-4009-8a54-ea4598b536e2": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:ba04ecb5-90b5-4810-8f25-a329954b3bcc": [
@@ -7304,10 +7168,6 @@
    1796369007,
    "bse: not a deal filing"
   ],
-  "bse:c226cba8-cc52-4a29-95cf-0fa04d1e7595": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:c23d8949-bf06-4d85-bde0-7157d8cba869": [
    1795600236,
    "bse: not a deal filing"
@@ -7346,10 +7206,6 @@
   ],
   "bse:c3b492fd-293d-43e3-b38a-6f9fe1b6ec39": [
    1797230480,
-   "bse: not a deal filing"
-  ],
-  "bse:c3bfbbfc-ff5b-41ac-b4ba-0080a60dd3b7": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:c3ea389f-63bd-4246-a136-6c1cecd3611e": [
@@ -7458,10 +7314,6 @@
   ],
   "bse:c760a3c2-e02a-4be7-9202-8dbfcf8e8a10": [
    1796369007,
-   "bse: not a deal filing"
-  ],
-  "bse:c7678842-8393-49f8-9159-8accbbb508be": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:c7a03807-fc51-4386-b19d-fc1405d72f16": [
@@ -7680,10 +7532,6 @@
    1795868550,
    "bse: not a deal filing"
   ],
-  "bse:d1045218-743e-4f2a-9592-f5ccccb0bb6e": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:d126ef62-93e4-46a8-824b-a5649a90127c": [
    1796123293,
    "bse: not a deal filing"
@@ -7722,10 +7570,6 @@
   ],
   "bse:d2ace70f-a5e9-4ad4-ba0f-3f512ff87d8a": [
    1796297438,
-   "bse: not a deal filing"
-  ],
-  "bse:d3124570-51f4-43c1-a958-1d48d19baef2": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:d329e7ab-ad17-423f-b1c8-17e19a240eda": [
@@ -7884,10 +7728,6 @@
    1796798887,
    "bse update (not alerted)"
   ],
-  "bse:d90ac1a9-5ccd-41c3-ab01-18eb77b60a2b": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:d919b880-876e-45ca-bea3-d387292c4fb3": [
    1796639358,
    "bse: not a deal filing"
@@ -8040,10 +7880,6 @@
    1795537683,
    "bse: not a deal filing"
   ],
-  "bse:e09bef92-f685-41da-93fa-5d007cec9b9d": [
-   1795470363,
-   "bse: not a deal filing"
-  ],
   "bse:e09d74ac-d264-4717-a8b1-e1aaabaee479": [
    1796960480,
    "bse: not a deal filing"
@@ -8136,10 +7972,6 @@
    1796478741,
    "bse: not a deal filing"
   ],
-  "bse:e40025dd-958b-4f83-b3d5-9b9d404f0b1f": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:e405e676-0425-4786-8454-37f28b56e146": [
    1796639358,
    "bse: not a deal filing"
@@ -8202,10 +8034,6 @@
   ],
   "bse:e6435dc5-cfbc-4450-9518-165a477f2a47": [
    1796401243,
-   "bse: not a deal filing"
-  ],
-  "bse:e64657e2-9447-42a5-a00c-472d3c5ec70b": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:e65494f0-f5b4-4190-be3e-cb6b1b82459c": [
@@ -8274,14 +8102,6 @@
   ],
   "bse:e7cd189b-7593-47cf-b582-4e0d2ab075e6": [
    1796202131,
-   "bse: not a deal filing"
-  ],
-  "bse:e822cc27-06f8-4eaf-9c62-989c77ef896d": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
-  "bse:e82e9313-8d42-49ce-9a0f-ad5e27a6a766": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:e83bdf73-800d-45fd-aead-16191efe58d4": [
@@ -8404,10 +8224,6 @@
    1796401243,
    "bse: not a deal filing"
   ],
-  "bse:ecf3ddd1-c8c4-47bc-ae70-9dc4cffc72e0": [
-   1795427234,
-   "bse: not a deal filing"
-  ],
   "bse:ecf5c332-6476-4bc8-ba81-1fbc36d78619": [
    1796726964,
    "bse: not a deal filing"
@@ -8430,10 +8246,6 @@
   ],
   "bse:ed8da370-f311-47b5-999f-1e6170cd70c6": [
    1795600236,
-   "bse: not a deal filing"
-  ],
-  "bse:edf1d4c0-fb90-487b-862d-e96e0eb162f9": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:ee0b95dd-3ba2-4bde-b61e-2e6ba57dde17": [
@@ -8548,6 +8360,10 @@
    1796202131,
    "bse: not a deal filing"
   ],
+  "bse:f2bed055-95f0-4ef1-8b13-0ab08b8e5002": [
+   1797303207,
+   "bse: not a deal filing"
+  ],
   "bse:f2cefcca-6e97-4ff7-97a7-2a0c59ae0fc1": [
    1795783709,
    "bse: not a deal filing"
@@ -8658,10 +8474,6 @@
   ],
   "bse:f5dd89da-8824-4695-afb7-32927495edb9": [
    1795600236,
-   "bse: not a deal filing"
-  ],
-  "bse:f6022542-775c-4c13-ba21-3ce21a97b43b": [
-   1795427234,
    "bse: not a deal filing"
   ],
   "bse:f60844b4-70a0-4434-bb27-d33ea0aea3d5": [
@@ -8924,10 +8736,6 @@
    1796401231,
    "filtered (none)"
   ],
-  "eqs:09b32a0c-c00e-4fbb-83c8-f7b012477d53": [
-   1795427219,
-   "filtered (none)"
-  ],
   "eqs:09d0d1c5-e6ad-4f2d-9f41-b9a726b82e27": [
    1795635755,
    "filtered (none)"
@@ -9016,24 +8824,16 @@
    1796687980,
    "filtered (none)"
   ],
-  "eqs:1992b7c3-1ea3-4700-b5c4-60d6de8f54a8": [
-   1795470344,
-   "filtered (none)"
-  ],
   "eqs:1a9be713-a05b-4e1d-a70b-3fa939e52b73": [
    1795692408,
    "filtered (none)"
   ],
-  "eqs:1bd9c3bf-eb13-40aa-a1a6-8d0d2c7f0c3e": [
-   1795470344,
+  "eqs:1b6fda9d-46ab-4eb8-8999-2325719c6cf4": [
+   1797303194,
    "filtered (none)"
   ],
   "eqs:1bf5d550-31d9-4a30-b5cf-5661302808d8": [
    1796726956,
-   "filtered (none)"
-  ],
-  "eqs:1c01b20a-020a-43c5-94bc-1bd123422570": [
-   1795427219,
    "filtered (none)"
   ],
   "eqs:1d8e9cbc-cb5f-4274-82e5-cadcbe46b1cb": [
@@ -9152,10 +8952,6 @@
    1796507416,
    "filtered (none)"
   ],
-  "eqs:2ac1d6e8-67d7-47cc-b515-462ccccff29f": [
-   1795470344,
-   "filtered (none)"
-  ],
   "eqs:2b057df7-4427-49b5-84fa-5a01edc9b277": [
    1796202117,
    "filtered (none)"
@@ -9188,10 +8984,6 @@
    1796123284,
    "filtered (none)"
   ],
-  "eqs:30ddac9e-ce0b-450f-b243-7dcb045ad45b": [
-   1795427219,
-   "filtered (none)"
-  ],
   "eqs:30f58680-914a-4668-8558-5af072dd2c5a": [
    1796853090,
    "filtered (none)"
@@ -9216,10 +9008,6 @@
    1796897889,
    "filtered (none)"
   ],
-  "eqs:341517d7-d33e-4426-b4db-fc7044b581d2": [
-   1795427219,
-   "filtered (none)"
-  ],
   "eqs:34816300-ce55-44df-a449-47d22f617f99": [
    1796401231,
    "filtered (none)"
@@ -9234,10 +9022,6 @@
   ],
   "eqs:3592be2e-f5b5-46c3-a1e6-f6651bd94ec4": [
    1796401231,
-   "filtered (none)"
-  ],
-  "eqs:361fbdcb-d22c-4861-a2c6-b6e69e63bd57": [
-   1795427219,
    "filtered (none)"
   ],
   "eqs:37536636-003b-405c-9077-cb6fff25dbd9": [
@@ -9316,10 +9100,6 @@
    1796426889,
    "filtered (none)"
   ],
-  "eqs:42f6804e-53be-4c57-abc9-ad1b512356e9": [
-   1795470344,
-   "filtered (none)"
-  ],
   "eqs:43cf92dc-c2b4-4967-8094-81274b4b20c9": [
    1795815837,
    "filtered (none)"
@@ -9334,10 +9114,6 @@
   ],
   "eqs:46136370-7f23-4340-88b0-d0233a78b8d1": [
    1795568507,
-   "filtered (none)"
-  ],
-  "eqs:46906e2a-a8d5-4bb3-a39e-94873ad13348": [
-   1795427219,
    "filtered (none)"
   ],
   "eqs:46a351b6-9808-4463-96b6-5837ea3c41a6": [
@@ -9412,8 +9188,8 @@
    1795537665,
    "filtered (none)"
   ],
-  "eqs:51e1edd0-fbc2-46a2-90b5-d8dfa61fc8f5": [
-   1795470344,
+  "eqs:53dc9b46-0b14-427a-908a-3561b664b553": [
+   1797303194,
    "filtered (none)"
   ],
   "eqs:54e9a528-12b2-4a59-aae6-8e02ef196520": [
@@ -9484,12 +9260,16 @@
    1796297422,
    "filtered (none)"
   ],
-  "eqs:62c86cb1-8491-4d01-9f11-f86e4bfeba5b": [
-   1795427219,
+  "eqs:627a43ff-27cb-46ca-b876-23abf1f5cda7": [
+   1797303194,
    "filtered (none)"
   ],
   "eqs:638334ac-8e2f-4e60-9661-6c5111d698fe": [
    1796368989,
+   "filtered (none)"
+  ],
+  "eqs:6399af00-f147-4731-b6e0-2eb9215a1b9a": [
+   1797303194,
    "filtered (none)"
   ],
   "eqs:63c92a04-88fa-4b2a-9004-88afa63c2d04": [
@@ -9506,10 +9286,6 @@
   ],
   "eqs:662f4499-2677-41fc-b5a4-3be8a1e1af6d": [
    1795660183,
-   "filtered (none)"
-  ],
-  "eqs:666aaeba-ac4a-4b37-a75c-3a14f022037f": [
-   1795470344,
    "filtered (none)"
   ],
   "eqs:685c27a1-bd43-456f-9176-5d743631f980": [
@@ -9570,10 +9346,6 @@
   ],
   "eqs:71fcd745-f7c3-4be7-823e-d2773fb01b1d": [
    1795815837,
-   "filtered (none)"
-  ],
-  "eqs:727f075b-6e90-4c69-80c0-0dfa53f435bc": [
-   1795427219,
    "filtered (none)"
   ],
   "eqs:729891c5-7a8f-468b-8326-bed2cfc9855f": [
@@ -9784,8 +9556,16 @@
    1796639350,
    "filtered (none)"
   ],
+  "eqs:8d3ef3e3-472b-4757-9fec-8b30c7a12d4b": [
+   1797303194,
+   "filtered (none)"
+  ],
   "eqs:8d5f2a26-9157-4246-82a2-ced1537ef5d7": [
    1796726956,
+   "filtered (none)"
+  ],
+  "eqs:8d7340ef-1c8d-46d8-b855-72cc7f176fe2": [
+   1797303194,
    "filtered (none)"
   ],
   "eqs:8dd36371-565d-41ac-b6fd-428eaf019ac1": [
@@ -9802,10 +9582,6 @@
   ],
   "eqs:905196eb-1a89-41c5-b35a-f159863ccc2c": [
    1796077306,
-   "filtered (none)"
-  ],
-  "eqs:907b84d3-4dff-453e-ac10-0cf7efc59386": [
-   1795427219,
    "filtered (none)"
   ],
   "eqs:919bbb61-e3d4-4100-9aa0-76dc0f2b76b5": [
@@ -9840,6 +9616,10 @@
    1796897889,
    "filtered (none)"
   ],
+  "eqs:9584b78d-d528-4e45-8e3c-df34fb3447a5": [
+   1797303194,
+   "filtered (none)"
+  ],
   "eqs:958512e6-725f-4900-9df4-33315e5eeecc": [
    1796687980,
    "filtered (none)"
@@ -9868,12 +9648,12 @@
    1796798879,
    "filtered (none)"
   ],
-  "eqs:9cff08c1-bccf-43ba-bbc5-bfabc4bfc61b": [
-   1795470344,
-   "filtered (none)"
-  ],
   "eqs:9d5e6055-63be-4986-9de4-971c1e32262f": [
    1795783694,
+   "filtered (none)"
+  ],
+  "eqs:9e442c73-776e-497b-bee0-fa205cb1c9d0": [
+   1797303194,
    "filtered (none)"
   ],
   "eqs:9ee7cd03-18cf-4a76-83ae-9ed8d7b4a3a3": [
@@ -9882,10 +9662,6 @@
   ],
   "eqs:9f7f85a3-f8e2-4a17-8e69-33058dc7d90e": [
    1795815837,
-   "filtered (none)"
-  ],
-  "eqs:9fd783a8-afc4-4eaf-a07e-a83484450f80": [
-   1795427219,
    "filtered (none)"
   ],
   "eqs:a047b4e9-d7a8-4db3-b584-de9ae8dbdaeb": [
@@ -9996,10 +9772,6 @@
    1795635755,
    "filtered (none)"
   ],
-  "eqs:aed7edce-50df-42cb-bcc8-3644a4a2a07d": [
-   1795427219,
-   "filtered (none)"
-  ],
   "eqs:aedf96af-fccd-45c1-a565-b6033d68ed98": [
    1796897889,
    "filtered (medium)"
@@ -10044,12 +9816,12 @@
    1796368989,
    "filtered (none)"
   ],
-  "eqs:b32a5401-472f-44fe-8a52-219e89b545fe": [
-   1796077306,
+  "eqs:b2b8de39-67e2-4d0e-a7ca-fec0947d3463": [
+   1797303194,
    "filtered (none)"
   ],
-  "eqs:b39b2791-a74d-4ed5-bb4f-140f7c8aca30": [
-   1795470344,
+  "eqs:b32a5401-472f-44fe-8a52-219e89b545fe": [
+   1796077306,
    "filtered (none)"
   ],
   "eqs:b3f11254-ad99-4787-8a13-d8c2531dec1b": [
@@ -10108,6 +9880,10 @@
    1796960397,
    "filtered (none)"
   ],
+  "eqs:bf3fbd3a-b9cb-4cc7-9b9b-e46405e329dc": [
+   1797303194,
+   "filtered (none)"
+  ],
   "eqs:c0ba3260-c73f-43f8-a92d-623dae2aefcc": [
    1796368989,
    "filtered (none)"
@@ -10118,14 +9894,6 @@
   ],
   "eqs:c185f826-5e6a-407f-a8bb-f18871798e37": [
    1795568508,
-   "filtered (none)"
-  ],
-  "eqs:c2bc207b-bedf-4e57-a9c0-70dcf004a695": [
-   1795427219,
-   "filtered (none)"
-  ],
-  "eqs:c52539b3-3b1a-430f-a338-15d9610847f2": [
-   1795427219,
    "filtered (none)"
   ],
   "eqs:c53d9cbf-b5cf-4445-b5fb-a2c9d6735807": [
@@ -10148,10 +9916,6 @@
    1796077306,
    "filtered (none)"
   ],
-  "eqs:c77be22a-a1f4-4344-8d46-656dd9c5abdf": [
-   1795427219,
-   "filtered (none)"
-  ],
   "eqs:c7955823-e88b-4424-ad35-53598056802a": [
    1796202117,
    "filtered (none)"
@@ -10170,6 +9934,10 @@
   ],
   "eqs:ca01a3b9-e1fd-419e-83ac-24ed65ca0d9c": [
    1795749215,
+   "filtered (none)"
+  ],
+  "eqs:cb050d23-b6c4-4cb2-ab65-d3b28ac757fd": [
+   1797303194,
    "filtered (none)"
   ],
   "eqs:cbcc5084-29be-437d-bd56-49515c2c6a9d": [
@@ -10408,6 +10176,14 @@
    1796202117,
    "filtered (none)"
   ],
+  "eqs:f1583a4d-e7cb-4bb1-b81b-b9ea2898d2da": [
+   1797303194,
+   "filtered (none)"
+  ],
+  "eqs:f1d8906e-4eb0-4af8-a56a-98165fc77030": [
+   1797303194,
+   "filtered (none)"
+  ],
   "eqs:f1f89a6f-09db-495e-b0b0-965f603b440d": [
    1796853090,
    "filtered (none)"
@@ -10432,6 +10208,10 @@
    1795749215,
    "filtered (none)"
   ],
+  "eqs:f56970de-7f4d-496e-81c5-0c2e8ab19fc3": [
+   1797303194,
+   "filtered (none)"
+  ],
   "eqs:f58e04ea-18d2-405b-9dd7-20fc5e711719": [
    1796897889,
    "filtered (none)"
@@ -10446,6 +10226,10 @@
   ],
   "eqs:f72db920-a7fa-4fd0-8a99-bd96c805c2c2": [
    1796639350,
+   "filtered (none)"
+  ],
+  "eqs:f74f3565-fe73-42a9-be22-7ffeb1286315": [
+   1797303194,
    "filtered (none)"
   ],
   "eqs:f76974a2-e4dd-41a2-a306-a33968d35d5e": [
@@ -10480,10 +10264,6 @@
    1796202117,
    "filtered (none)"
   ],
-  "eqs:fd0b825b-f6aa-4ff5-82d7-30cbf72514ec": [
-   1795427219,
-   "filtered (none)"
-  ],
   "eqs:fd0e10dd-045d-49de-8235-3cd8eac5620a": [
    1796368989,
    "filtered (none)"
@@ -10498,10 +10278,6 @@
   ],
   "eqs:fe494db3-f81b-48c9-8d30-b13de128173b": [
    1796426889,
-   "filtered (none)"
-  ],
-  "eqs:fec800a9-1f9b-4e50-a15f-33958e3b9679": [
-   1795427219,
    "filtered (none)"
   ],
   "eqs:fedafad7-e365-42e8-a611-66c1442fc204": [
@@ -11244,6 +11020,46 @@
    1797019823,
    "filtered (none)"
   ],
+  "euronext:12930420 at https://live.euronext.com": [
+   1797303192,
+   "filtered (none)"
+  ],
+  "euronext:12930423 at https://live.euronext.com": [
+   1797303192,
+   "filtered (none)"
+  ],
+  "euronext:12930424 at https://live.euronext.com": [
+   1797303192,
+   "filtered (none)"
+  ],
+  "euronext:12930427 at https://live.euronext.com": [
+   1797303192,
+   "filtered (none)"
+  ],
+  "euronext:12930439 at https://live.euronext.com": [
+   1797303192,
+   "filtered (none)"
+  ],
+  "euronext:12930440 at https://live.euronext.com": [
+   1797303192,
+   "filtered (none)"
+  ],
+  "euronext:12930441 at https://live.euronext.com": [
+   1797303192,
+   "filtered (none)"
+  ],
+  "euronext:12930444 at https://live.euronext.com": [
+   1797303192,
+   "filtered (none)"
+  ],
+  "euronext:12930445 at https://live.euronext.com": [
+   1797303192,
+   "filtered (none)"
+  ],
+  "euronext:12930446 at https://live.euronext.com": [
+   1797303192,
+   "filtered (none)"
+  ],
   "globenewswire:https://www.globenewswire.com/news-release/2026/11/26/3410688/0/en/form-8-5-ept-ri-cab-payments-holdings-plc.html": [
    1795749218,
    "filtered (none)"
@@ -11736,6 +11552,10 @@
    1796202127,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/aceable-begins-next-chapter-in-growth-story-following-acquisition-by-mill-point-capital-302966720.html": [
+   1797303201,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/acquisition-opportunity-agwest-entities-302950747.html": [
    1795724949,
    "filtered (none)"
@@ -11782,6 +11602,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/aline-accounting-partners-welcomes-atlas-cpas--advisors-expanding-its-national-presence-and-capabilities-302957230.html": [
    1796368998,
+   "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/applerouth-education-and-summit-educational-group-unite-to-set-a-new-standard-for-personalized-learning-302966083.html": [
+   1797303203,
    "filtered (none)"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/aprio-acquires-firley-moran-freer--eassa-expanding-industry-capabilities-and-entering-energy-market-302957074.html": [
@@ -11868,10 +11692,6 @@
    1795568516,
    "classified:possible_offer"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/authentic-acquires-oneill-expanding-global-action-and-outdoor-portfolio-302948389.html": [
-   1795470352,
-   "classified:none"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/automation-anywhere-completes-boostai-acquisition-challenges-saas-giants-in-the-race-for-autonomous-customer-service-operations-302949013.html": [
    1795537673,
    "filtered (none)"
@@ -11907,6 +11727,10 @@
   "prnewswire:https://www.prnewswire.com/news-releases/bell-canada-announces-sale-of-minority-ownership-stake-in-northwestel-to-sixty-north-unity-financed-in-partnership-with-canada-growth-fund-876080822.html": [
    1796960446,
    "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-middleby-outdoor-by-turnspire-capital-partners-302966703.html": [
+   1797303202,
+   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/bgl-announces-the-sale-of-wittenbach-to-convergint-technologies-302959303.html": [
    1796687990,
@@ -11948,12 +11772,20 @@
    1795537672,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/cfra-to-acquire-ned-davis-research-302966643.html": [
+   1797303203,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/cheche-group-signs-definitive-agreement-to-acquire-20-interest-in-residential-solar-plus-storage-company-long-way-fortune-with-option-to-increase-stake-to-51-302950548.html": [
    1795635765,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/citrine-investment-group-affiliate-acquires-chandler-hall-senior-living-community-in-newtown-pennsylvania-302962979.html": [
    1796960446,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/civista-bancshares-inc-and-farmers-financial-corporation-announce-agreement-for-civista-to-acquire-the-farmers-bank-of-milton-302966650.html": [
+   1797303204,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/clear-investment-group-acquires-398-unit-multifamily-portfolio-in-cincinnati-302955794.html": [
@@ -11964,17 +11796,9 @@
    1796687992,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/clywedog-therapeutics-completes-combination-with-barinthus-bio-creating-a-nasdaq-listed-company-advancing-balomenib-a-potential-disease-modifying-oral-therapy-for-diabetes-302948022.html": [
-   1795470355,
-   "filtered (none)"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/cms-energy-announces-launch-of-tender-offer-for-any-and-all-of-its-outstanding-3-45-senior-notes-due-2027--302959290.html": [
    1796687991,
    "classified:possible_offer"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/cogent-communications-announces-definitive-agreement-to-sell-three-data-center-facilities-302947462.html": [
-   1795470354,
-   "filtered (none)"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/cognizant-fait-lacquisition-dillumifin-et-etend-sa-strategie-de-developpement-de-lia-aux-operations-automatisees-pour-les-soins-de-longue-duree-et-ladministration-des-assurances-302955746.html": [
    1796297430,
@@ -12016,6 +11840,14 @@
    1796687989,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/data-chimp-labs-and-ecomindustries-merge-to-form-kanzios-a-governed-healthcare-operations-platform-302966735.html": [
+   1797303202,
+   "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/dataspring-acquires-baton-health-uniting-the-nations-largest-clinician-dataset-with-continuous-primary-source-verification-302966066.html": [
+   1797303205,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/dotwork-acquires-launchnotes-to-make-enterprise-decisions-stick-302961107.html": [
    1796767819,
    "classified:none"
@@ -12035,6 +11867,10 @@
   "prnewswire:https://www.prnewswire.com/news-releases/edge-acquires-hansaloy-expanding-its-food-processing-offering-and-us-manufacturing-capabilities-302956144.html": [
    1796369001,
    "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/edgewater-capital-partners-announces-partnership-with-cobalt-enterprises-302966795.html": [
+   1797303201,
+   "filtered (none)"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/egis-capital-announces-sale-of-mission-critical-partners-302955819.html": [
    1796297430,
@@ -12116,6 +11952,10 @@
    1796123290,
    "filtered (none)"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/form-technologies-to-acquire-castingpar-group-expanding-global-aerospace--defense-investment-casting-capabilities-302966786.html": [
+   1797303201,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/franco-nevada-announces-2-75-billion-silver-stream-with-rio-tinto-302961145.html": [
    1796798886,
    "filtered (none)"
@@ -12176,6 +12016,10 @@
    1796297434,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/greenpointe-celebrates-groundbreaking-at-treasure-cay-302967039.html": [
+   1797303200,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/greenpointe-holdings-completes-acquisition-of-treasure-cay-302954578.html": [
    1796202127,
    "classified:none"
@@ -12188,10 +12032,6 @@
    1795635764,
    "filtered (none)"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/gulbrandsen-acquires-imacas-glass-coating-business-302947996.html": [
-   1795427226,
-   "classified:none"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/hape-acquiert-la-marque-francaise-de-jouets-retro-baghera-302954882.html": [
    1796202126,
    "filtered (none)"
@@ -12203,10 +12043,6 @@
   "prnewswire:https://www.prnewswire.com/news-releases/hape-akquiriert-franzosische-retro-spielwaren-marke-baghera-302953466.html": [
    1796123291,
    "filtered (none)"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/harvest-group-acquires-good-peeps-accelerating-growth-toward-10-billion-in-retail-sales-and-2-billion-in-media-under-management-302948447.html": [
-   1795470351,
-   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/harvest-partners-completes-acquisition-of-parallel-advisors-302954440.html": [
    1796202130,
@@ -12222,6 +12058,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html": [
    1796401238,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/hk-power-expands-pennsylvania-footprint-with-acquisition-of-27-mwdc-net-energy-metering-solar-portfolio-from-prospect14-302966644.html": [
+   1797303206,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader--cahill-gordon--reindel-----302964934.html": [
@@ -12267,6 +12107,14 @@
   "prnewswire:https://www.prnewswire.com/news-releases/iwi-life-and-medella-springs-merge-to-form-richwood-life-sciences-bringing-clinically-studied-natural-products-to-doctors-pharmacists-and-consumers-302955814.html": [
    1796297430,
    "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/jf-lehman--company-completes-acquisition-of-bnl-industries-302964944.html": [
+   1797303205,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/jf-lehman--company-completes-acquisition-of-bnl-industries-302965977.html": [
+   1797303204,
+   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/jmt-consulting-appoints-dr-john-davidoff-ceo-acquires-davidoff-strategy-and-promotes-dr-stephanie-rose-belcher-to-president-302956335.html": [
    1796369005,
@@ -12320,10 +12168,6 @@
    1796297432,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/lifesecure-launches-starscape-administrators-an-end-to-end-tpa-solution-for-the-insurance-industry-302947359.html": [
-   1795470352,
-   "filtered (none)"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/lindblad-expeditions-announces-agreement-to-be-acquired-by-advance-302952474.html": [
    1796077319,
    "classified:possible_offer"
@@ -12360,14 +12204,6 @@
    1796077318,
    "filtered (none)"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/madison-dearborn-partners-to-acquire-peli-biothermal-a-trusted-cold-chain-solutions-provider-from-pelican-products-and-platinum-equity-302948213.html": [
-   1795470352,
-   "classified:none"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/madison-dearborn-partners-to-acquire-peli-biothermal-a-trusted-cold-chain-solutions-provider-from-pelican-products-and-platinum-equity-302948222.html": [
-   1795470351,
-   "classified:none"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/madison-street-capital-llc-acts-as-exclusive-advisor-to-devine-hydraulics-inc-dhi-on-its-sale-to-mitten-fluidpower-corporation-mfc-302957410.html": [
    1796401238,
    "filtered (none)"
@@ -12378,10 +12214,6 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/marquez-brothers-international-inc-acquires-bar-m-and-charlies-pride-brands-from-serv-rite-meat-company-inc-302951914.html": [
    1796077315,
-   "classified:none"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/mars-announces-final-results-of-offers-to-purchase-for-cash-certain-of-its-senior-notes-302948116.html": [
-   1795470356,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/matholding-signs-agreement-with-orbia-to-acquire-netafim-the-global-precision-irrigation-leader-302958155.html": [
@@ -12416,10 +12248,6 @@
    1796960478,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/mill-steel-company-acquires-assets-of-chicago-steel-and-lexington-steel-302947516.html": [
-   1795470354,
-   "classified:none"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html": [
    1796798886,
    "classified:possible_offer"
@@ -12443,10 +12271,6 @@
   "prnewswire:https://www.prnewswire.com/news-releases/nationwide-to-enter-lloyds-of-london-marketplace-through-acquisition-adding-to-its-broad-diversification-302956949.html": [
    1796369002,
    "filtered (none)"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/nauticus-robotics-signs-letter-of-intent-to-acquire-ocean-power-technologies-wam-v-business-assets-302948257.html": [
-   1795470354,
-   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/new-america-acquisition-i-corp-files-definitive-proxy-statement-for-2026-annual-meeting-of-shareholders-302955880.html": [
    1796297430,
@@ -12544,6 +12368,10 @@
    1796687990,
    "filtered (none)"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-oregons-largest-volume-buickgmc-and-kia-dealerships-302966961.html": [
+   1797303200,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-twin-cities-performance-ferrari-in-minnesota-302960111.html": [
    1796767838,
    "filtered (none)"
@@ -12562,10 +12390,6 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/quantum-sky-acquires-sprezzatura-to-strengthen-ai-and-devsecops-capabilities-for-va-customers-302955004.html": [
    1796297436,
-   "classified:none"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/quantum-space-announces-completion-of-business-combination-with-inflection-point-acquisition-corp-vi-302948270.html": [
-   1795470353,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/quest-global-acquires-torino-design-an-italy-based-mobility-design-and-engineering-company-302961864.html": [
@@ -12592,14 +12416,6 @@
    1796687991,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/redhill-biopharma-strengthens-long-term-commercial-value-of-rebyota-with-16-month-us-patent-extension-through-november-2036-302948162.html": [
-   1795470354,
-   "filtered (none)"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/research-solutions-to-join-knowledgeworks-global-ltd-a-cjk-group-company-in-all-cash-acquisition-302947935.html": [
-   1795470355,
-   "classified:none"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/resonance-consultancy---jll--------------------302961560.html": [
    1796798885,
    "filtered (none)"
@@ -12622,6 +12438,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/royer-labs-acquires-mojave-audio-expanding-its-portfolio-of-premium-microphones-and-recording-equipment-302960182.html": [
    1796767878,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/sakar-international-expands-global-brand-portfolio-with-acquisition-of-homedics-house-of-marley-motordayz-revamp-and-more-302966741.html": [
+   1797303202,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/sanofi-to-acquire-insmed-in-strategic-step-that-strengthens-long-term-future-302949056.html": [
@@ -12680,6 +12500,18 @@
    1796123292,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-neemt-lithium-ijzerfosfaatbatterijactiviteiten-van-expion-energy-nasdaq-xpon-over-in-een-volledig-in-contanten-betaalde-transactie-302966825.html": [
+   1797303201,
+   "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-ubernimmt-das-lithium-eisenphosphat-batteriegeschaft-von-expion-energy-nasdaq-xpon-im-rahmen-einer-reinen-bartransaktion-302966929.html": [
+   1797303201,
+   "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/soundcore-welcomes-dan-strong-as-senior-managing-director-302966194.html": [
+   1797303206,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/stanley-black--decker-completes-sale-of-excel-industries-to-bad-boy-mowers-302959535.html": [
    1796687989,
    "filtered (none)"
@@ -12720,10 +12552,6 @@
    1796853099,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/the-art-of-shaving-celebrates-30-years-of-elevating-the-daily-shave-302948333.html": [
-   1795470352,
-   "filtered (none)"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/the-j-m-smucker-company-announces-expiration-and-results-of-cash-tender-offers-for-its-senior-notes-302961977.html": [
    1796853101,
    "classified:possible_offer"
@@ -12735,10 +12563,6 @@
   "prnewswire:https://www.prnewswire.com/news-releases/thunes-to-acquire-januar-in-landmark-move-to-redefine-global-payments-interoperability-across-digital-asset-and-fiat-infrastructure-302955672.html": [
    1796297430,
    "classified:none"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/transperfect-expands-corporate-development-team-with-appointment-of-luise-kremer-302948512.html": [
-   1795470350,
-   "filtered (none)"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/tree-care-partners-announces-three-strategic-acquisitions-and-successful-refinancing-to-support-continued-growth-302963826.html": [
    1796960426,
@@ -12764,8 +12588,8 @@
    1795498640,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/usfm-signs-term-sheet-to-acquire-up-to-85-of-hook-lake-a-fully-permitted-gold-and-copper-project-in-nunavut-canada-302947895.html": [
-   1795470355,
+  "prnewswire:https://www.prnewswire.com/news-releases/unlikely-collaborators-acquires-siy-global-expanding-perception-box-leadership-development-302966946.html": [
+   1797303201,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/vanguard-completes-acquisition-of-altruist-302954525.html": [
@@ -12812,10 +12636,6 @@
    1796297429,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/vsmpo-tirus-us-announces-completed-ownership-transition-302947768.html": [
-   1795470353,
-   "filtered (none)"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/wellable-acquires-givheros-employee-well-being-business-302948841.html": [
    1795537673,
    "classified:none"
@@ -12836,9 +12656,9 @@
    1795568516,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/workday-completes-acquisition-of-c1ai-302947290.html": [
-   1795470353,
-   "classified:none"
+  "prnewswire:https://www.prnewswire.com/news-releases/yatra-to-sell-controlling-stake-to-ixigo-302967010.html": [
+   1797303200,
+   "filtered (none)"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/yellowai-and-bluerock-acquisition-corp-advance-proposed-business-combination-with-public-filing-of-registration-statement-on-form-s-4-302958001.html": [
    1796401240,
@@ -12936,8 +12756,8 @@
    1796960394,
    "filtered (none)"
   ],
-  "sec:0000950142-26-003142": [
-   1795470333,
+  "sec:0000950103-26-019227": [
+   1797303190,
    "filtered (none)"
   ],
   "sec:0000950142-26-003242": [
@@ -12984,6 +12804,10 @@
    1796687978,
    "filtered (none)"
   ],
+  "sec:0001062993-26-006516": [
+   1797303190,
+   "filtered (none)"
+  ],
   "sec:0001079973-26-001586": [
    1796401222,
    "filtered (none)"
@@ -12991,10 +12815,6 @@
   "sec:0001079973-26-001594": [
    1796687978,
    "filtered (medium)"
-  ],
-  "sec:0001089819-26-000021": [
-   1795470333,
-   "filtered (none)"
   ],
   "sec:0001096906-26-001898": [
    1795635746,
@@ -13006,50 +12826,6 @@
   ],
   "sec:0001104631-26-000035": [
    1796767789,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-130711": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-130801": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-130872": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-131045": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-131058": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-131065": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-131071": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-131073": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-131079": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-131104": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-131110": [
-   1795470333,
    "filtered (none)"
   ],
   "sec:0001104659-26-131123": [
@@ -13508,6 +13284,38 @@
    1797019821,
    "filtered (none)"
   ],
+  "sec:0001104659-26-136758": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-136770": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-136832": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-136989": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-136993": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-137021": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-137027": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-137028": [
+   1797303190,
+   "filtered (none)"
+  ],
   "sec:0001133228-26-014822": [
    1796368985,
    "filtered (none)"
@@ -13550,10 +13358,6 @@
   ],
   "sec:0001133228-26-015107": [
    1796960394,
-   "filtered (none)"
-  ],
-  "sec:0001140361-26-045129": [
-   1795470332,
    "filtered (none)"
   ],
   "sec:0001140361-26-045308": [
@@ -13740,6 +13544,18 @@
    1796960394,
    "filtered (none)"
   ],
+  "sec:0001140361-26-048030": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001140361-26-048034": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001140361-26-048043": [
+   1797303190,
+   "filtered (none)"
+  ],
   "sec:0001144215-26-000067": [
    1796960394,
    "filtered (none)"
@@ -13770,10 +13586,6 @@
   ],
   "sec:0001173514-26-000269": [
    1795568505,
-   "filtered (none)"
-  ],
-  "sec:0001185185-26-005578": [
-   1795470333,
    "filtered (none)"
   ],
   "sec:0001185185-26-005596": [
@@ -13812,64 +13624,12 @@
    1797071631,
    "filtered (none)"
   ],
-  "sec:0001193125-26-470749": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-470867": [
-   1795470333,
-   "classified:possible_offer"
-  ],
-  "sec:0001193125-26-470904": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-470946": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-471000": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-471217": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-471767": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-471868": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-472333": [
-   1795470333,
-   "filtered (none)"
-  ],
   "sec:0001193125-26-472336": [
    1795498621,
    "filtered (none)"
   ],
   "sec:0001193125-26-472345": [
    1795498621,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-472366": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-472368": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-472405": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-472518": [
-   1795470333,
    "filtered (none)"
   ],
   "sec:0001193125-26-472532": [
@@ -14536,16 +14296,44 @@
    1797071631,
    "filtered (none)"
   ],
-  "sec:0001213900-26-122907": [
-   1795470333,
+  "sec:0001193125-26-495932": [
+   1797303190,
    "filtered (none)"
   ],
-  "sec:0001213900-26-122923": [
-   1795470333,
+  "sec:0001193125-26-496043": [
+   1797303190,
    "filtered (none)"
   ],
-  "sec:0001213900-26-123185": [
-   1795470333,
+  "sec:0001193125-26-496066": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-496157": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-496160": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-496166": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-496175": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-496224": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-496229": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001210708-26-000124": [
+   1797303190,
    "filtered (none)"
   ],
   "sec:0001213900-26-123307": [
@@ -15016,6 +14804,38 @@
    1797071631,
    "filtered (none)"
   ],
+  "sec:0001213900-26-129025": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-129034": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-129300": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-129306": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-129322": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-129328": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-129363": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-129386": [
+   1797303190,
+   "filtered (none)"
+  ],
   "sec:0001277902-26-000107": [
    1796077296,
    "filtered (none)"
@@ -15092,10 +14912,6 @@
    1795660180,
    "filtered (none)"
   ],
-  "sec:0001379785-26-000044": [
-   1795470333,
-   "filtered (none)"
-  ],
   "sec:0001398344-26-020615": [
    1795660180,
    "filtered (none)"
@@ -15110,6 +14926,10 @@
   ],
   "sec:0001398344-26-020628": [
    1795660180,
+   "filtered (none)"
+  ],
+  "sec:0001398344-26-021757": [
+   1797303190,
    "filtered (none)"
   ],
   "sec:0001405495-26-000082": [
@@ -15200,8 +15020,28 @@
    1797071631,
    "filtered (none)"
   ],
+  "sec:0001437749-26-039566": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001437749-26-039568": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001437749-26-039569": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001437749-26-039702": [
+   1797303190,
+   "filtered (none)"
+  ],
   "sec:0001476765-26-000096": [
    1796960394,
+   "filtered (none)"
+  ],
+  "sec:0001477333-26-000063": [
+   1797303190,
    "filtered (none)"
   ],
   "sec:0001477932-26-007260": [
@@ -15228,24 +15068,16 @@
    1796897879,
    "filtered (none)"
   ],
+  "sec:0001477932-26-007545": [
+   1797303190,
+   "filtered (none)"
+  ],
   "sec:0001492298-26-000035": [
    1796853087,
    "filtered (none)"
   ],
-  "sec:0001493152-26-053678": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001493152-26-053742": [
-   1795470333,
-   "filtered (none)"
-  ],
   "sec:0001493152-26-053752": [
    1795498621,
-   "filtered (none)"
-  ],
-  "sec:0001493152-26-053780": [
-   1795470333,
    "filtered (none)"
   ],
   "sec:0001493152-26-053790": [
@@ -15496,6 +15328,30 @@
    1797071631,
    "filtered (none)"
   ],
+  "sec:0001493152-26-056531": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-056562": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-056602": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-056674": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-056718": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-056719": [
+   1797303190,
+   "filtered (none)"
+  ],
   "sec:0001493712-26-000016": [
    1796202114,
    "filtered (none)"
@@ -15510,6 +15366,10 @@
   ],
   "sec:0001520138-26-000541": [
    1796368985,
+   "filtered (none)"
+  ],
+  "sec:0001530950-26-000118": [
+   1797303190,
    "filtered (none)"
   ],
   "sec:0001539497-26-003100": [
@@ -15560,20 +15420,8 @@
    1795568505,
    "filtered (none)"
   ],
-  "sec:0001628280-26-075482": [
-   1795470333,
-   "filtered (none)"
-  ],
   "sec:0001628280-26-075502": [
    1795498621,
-   "filtered (none)"
-  ],
-  "sec:0001628280-26-075503": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001628280-26-075513": [
-   1795470333,
    "filtered (none)"
   ],
   "sec:0001628280-26-075607": [
@@ -15664,12 +15512,12 @@
    1797071631,
    "filtered (none)"
   ],
-  "sec:0001632790-26-000128": [
-   1797019821,
+  "sec:0001628280-26-078963": [
+   1797303190,
    "filtered (none)"
   ],
-  "sec:0001639825-26-000052": [
-   1795470333,
+  "sec:0001632790-26-000128": [
+   1797019821,
    "filtered (none)"
   ],
   "sec:0001654954-26-010443": [
@@ -15780,14 +15628,6 @@
    1796297418,
    "filtered (none)"
   ],
-  "sec:0001731122-26-001480": [
-   1795470333,
-   "filtered (none)"
-  ],
-  "sec:0001731122-26-001481": [
-   1795470333,
-   "filtered (none)"
-  ],
   "sec:0001731122-26-001493": [
    1795815834,
    "filtered (none)"
@@ -15894,6 +15734,18 @@
   ],
   "sec:0001837671-26-000095": [
    1796401222,
+   "filtered (none)"
+  ],
+  "sec:0001868878-26-000047": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001901606-26-000038": [
+   1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001901612-26-000057": [
+   1797303190,
    "filtered (none)"
   ],
   "sec:0001911066-26-000129": [
