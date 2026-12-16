@@ -1771,6 +1771,13 @@
    "ts": 1793344064,
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0425757D_3436_4C4D_B097_C67E36A81ACA_120445.pdf"
   },
+  "reservoir media to be acquired by wesbild and richmond hill for 1 2 billion|possible_offer": {
+   "acquirer": "",
+   "source": "prnewswire",
+   "title": "RESERVOIR MEDIA TO BE ACQUIRED BY WESBILD AND RICHMOND HILL FOR $1.2 BILLION",
+   "ts": 1797450995,
+   "url": "https://www.prnewswire.com/news-releases/reservoir-media-to-be-acquired-by-wesbild-and-richmond-hill-for-1-2-billion-302968719.html"
+  },
   "responsive industries|possible_offer": {
    "acquirer": "",
    "source": "bse",
@@ -8489,6 +8496,10 @@
    1796297438,
    "bse: not a deal filing"
   ],
+  "bse:f7c2fb2d-bd4e-47ac-8674-f5ad747f67b4": [
+   1797450997,
+   "bse: not a deal filing"
+  ],
   "bse:f7d1634e-d936-4bb8-8074-494b204c36ab": [
    1796123293,
    "bse: not a deal filing"
@@ -8689,10 +8700,6 @@
    1796798879,
    "filtered (none)"
   ],
-  "eqs:086d0d41-67a0-4358-9561-bad52ca021cf": [
-   1795635755,
-   "filtered (none)"
-  ],
   "eqs:089e4c29-b357-4eff-b0d0-e8e95460f3ad": [
    1796960397,
    "filtered (none)"
@@ -8701,8 +8708,8 @@
    1796401231,
    "filtered (none)"
   ],
-  "eqs:09d0d1c5-e6ad-4f2d-9f41-b9a726b82e27": [
-   1795635755,
+  "eqs:09b5913a-b8a5-44a2-839b-3b80c499de78": [
+   1797450982,
    "filtered (none)"
   ],
   "eqs:0a920e91-5b9e-4394-aa58-ff16984fda0f": [
@@ -8809,6 +8816,10 @@
    1795998617,
    "filtered (none)"
   ],
+  "eqs:1ded8455-0167-470a-baee-18e47ed5ca64": [
+   1797450982,
+   "filtered (none)"
+  ],
   "eqs:20959739-8063-47f1-b3e6-c09e948b82dd": [
    1796368989,
    "filtered (none)"
@@ -8831,10 +8842,6 @@
   ],
   "eqs:2208ea4e-878d-4c9a-9691-0fc39868e27a": [
    1796639350,
-   "filtered (none)"
-  ],
-  "eqs:223bfe1a-b97f-4b18-8174-2379479a3221": [
-   1795635755,
    "filtered (none)"
   ],
   "eqs:238744df-60bc-473e-b84a-b5eae6ed6e9b": [
@@ -8881,16 +8888,16 @@
    1796687981,
    "filtered (none)"
   ],
-  "eqs:28024241-08ba-41b5-a85a-8985b8398221": [
-   1795635755,
-   "filtered (none)"
-  ],
   "eqs:281719d5-6cb6-4f34-a629-e637fb984709": [
    1795998617,
    "filtered (none)"
   ],
   "eqs:28c9500f-c45e-41e6-a440-ac46ba2a08ca": [
    1796798879,
+   "filtered (none)"
+  ],
+  "eqs:28fe50ec-8360-441b-b08e-2d14cb298777": [
+   1797450982,
    "filtered (none)"
   ],
   "eqs:29c5c249-65a9-49a4-8457-d95aa9ecca0b": [
@@ -9009,10 +9016,6 @@
    1795724943,
    "filtered (none)"
   ],
-  "eqs:3e279566-21b4-44c3-9ce2-84c05dace911": [
-   1795635755,
-   "filtered (medium)"
-  ],
   "eqs:3e75fa56-c03d-466a-a0c2-43687eb2b6ab": [
    1795692408,
    "filtered (none)"
@@ -9051,10 +9054,6 @@
   ],
   "eqs:43f001e1-e01f-4356-a6cc-f9a71d4a4845": [
    1795998617,
-   "filtered (none)"
-  ],
-  "eqs:44c6fd7a-f739-4487-b496-41e28d229812": [
-   1795635755,
    "filtered (none)"
   ],
   "eqs:46a351b6-9808-4463-96b6-5837ea3c41a6": [
@@ -9111,6 +9110,10 @@
   ],
   "eqs:4da3742b-c9c0-4a57-a5af-7372c29b4612": [
    1796077306,
+   "filtered (none)"
+  ],
+  "eqs:4dc18c03-d72e-4d49-8cfe-3594e4afe9f0": [
+   1797450982,
    "filtered (none)"
   ],
   "eqs:4fb24b2f-a7bd-4768-8e9f-5f70034330ec": [
@@ -9227,6 +9230,10 @@
   ],
   "eqs:6a34ee2b-b4f0-44de-8457-2750557e5148": [
    1796960397,
+   "filtered (none)"
+  ],
+  "eqs:6ab2c00d-c678-4c66-a4f9-8197b847a414": [
+   1797450982,
    "filtered (none)"
   ],
   "eqs:6c543d01-9453-48c9-a0c8-fffdd09dbda3": [
@@ -9517,6 +9524,10 @@
    1796123284,
    "filtered (none)"
   ],
+  "eqs:94c57d90-3060-48eb-ae6c-3362aae51783": [
+   1797450982,
+   "filtered (none)"
+  ],
   "eqs:94d82eb3-c7a5-4e40-9325-4de36825aa6b": [
    1796202117,
    "filtered (none)"
@@ -9601,10 +9612,6 @@
    1796960397,
    "filtered (none)"
   ],
-  "eqs:a1e97ca5-a1be-4e54-a6c0-ffbe1007c558": [
-   1795635755,
-   "filtered (none)"
-  ],
   "eqs:a1f43c10-8cf7-4ff5-8622-a0b5cca873ce": [
    1796687980,
    "filtered (none)"
@@ -9653,12 +9660,12 @@
    1796368990,
    "filtered (none)"
   ],
-  "eqs:a9b6232f-f75e-4117-aa64-bec537320907": [
-   1797375301,
+  "eqs:a956d711-0285-4560-aead-eb462088c454": [
+   1797450982,
    "filtered (none)"
   ],
-  "eqs:ab4e7464-a029-42e7-806a-bdd53b4d533a": [
-   1795635755,
+  "eqs:a9b6232f-f75e-4117-aa64-bec537320907": [
+   1797375301,
    "filtered (none)"
   ],
   "eqs:ab550808-0edb-4419-9505-f1f4b37daf2c": [
@@ -9671,10 +9678,6 @@
   ],
   "eqs:acdcf2d0-8b4d-4ec3-834c-fac6f4fb8ca7": [
    1796123284,
-   "filtered (none)"
-  ],
-  "eqs:ad7a5419-bf13-4581-a0b8-96b8e75c1318": [
-   1795635755,
    "filtered (none)"
   ],
   "eqs:aedf96af-fccd-45c1-a565-b6033d68ed98": [
@@ -9749,6 +9752,10 @@
    1796426889,
    "filtered (none)"
   ],
+  "eqs:b97abb43-59ec-45a4-b643-af7f4a397df6": [
+   1797450982,
+   "filtered (none)"
+  ],
   "eqs:ba772033-eb29-4ff9-88d9-f5872c9af4bb": [
    1796767793,
    "filtered (none)"
@@ -9771,6 +9778,10 @@
   ],
   "eqs:bce887a2-ad04-45b2-b5cc-a94f209288c5": [
    1796960397,
+   "filtered (none)"
+  ],
+  "eqs:bd030133-9ccf-424c-8722-2049919dfa89": [
+   1797450982,
    "filtered (none)"
   ],
   "eqs:bd1b6888-7956-4dbf-949b-718b5d23388c": [
@@ -9857,6 +9868,10 @@
    1795724943,
    "filtered (none)"
   ],
+  "eqs:cf477f12-cd3e-481b-8ca4-2220a448c1a2": [
+   1797450982,
+   "filtered (none)"
+  ],
   "eqs:d002eb3c-a0b5-4b74-8bfe-ea51fdf5a57b": [
    1796368989,
    "filtered (none)"
@@ -9879,6 +9894,10 @@
   ],
   "eqs:d16ddc2d-2b19-4427-b97b-90377e75fe57": [
    1796123284,
+   "filtered (none)"
+  ],
+  "eqs:d1834955-8e9b-48ca-8e4d-0943117df55a": [
+   1797450982,
    "filtered (none)"
   ],
   "eqs:d1a69a9a-acbb-4817-8cab-aac2b1cfa01f": [
@@ -9923,6 +9942,10 @@
   ],
   "eqs:d82b0310-5e49-4448-8e41-c9b7c263f74e": [
    1797415783,
+   "filtered (none)"
+  ],
+  "eqs:d956588f-d14d-488e-98f5-442a08f5a3ae": [
+   1797450982,
    "filtered (none)"
   ],
   "eqs:da2c263f-a532-48f2-97b9-5f1121a52e2c": [
@@ -10029,6 +10052,10 @@
    1796368989,
    "filtered (none)"
   ],
+  "eqs:e7bf180f-88c8-4d41-8e21-149153a50fb2": [
+   1797450982,
+   "filtered (none)"
+  ],
   "eqs:e7d85507-24d1-4294-ac87-45d412097266": [
    1797178888,
    "filtered (none)"
@@ -10051,10 +10078,6 @@
   ],
   "eqs:eb8d30c9-e971-4ec5-a28e-14a5ee32cee5": [
    1796853090,
-   "filtered (none)"
-  ],
-  "eqs:ec03cc78-e764-44ed-89a1-a4cfbf846cd0": [
-   1795635755,
    "filtered (none)"
   ],
   "eqs:edec3585-1ef3-47c6-98c3-27eb40be5a95": [
@@ -10913,6 +10936,46 @@
    1797375299,
    "filtered (none)"
   ],
+  "euronext:12931123 at https://live.euronext.com": [
+   1797450980,
+   "filtered (none)"
+  ],
+  "euronext:12931124 at https://live.euronext.com": [
+   1797450980,
+   "filtered (none)"
+  ],
+  "euronext:12931125 at https://live.euronext.com": [
+   1797450980,
+   "filtered (none)"
+  ],
+  "euronext:12931127 at https://live.euronext.com": [
+   1797450980,
+   "filtered (none)"
+  ],
+  "euronext:12931130 at https://live.euronext.com": [
+   1797450980,
+   "filtered (none)"
+  ],
+  "euronext:12931132 at https://live.euronext.com": [
+   1797450980,
+   "filtered (none)"
+  ],
+  "euronext:12931133 at https://live.euronext.com": [
+   1797450980,
+   "filtered (none)"
+  ],
+  "euronext:12931134 at https://live.euronext.com": [
+   1797450980,
+   "filtered (none)"
+  ],
+  "euronext:12931135 at https://live.euronext.com": [
+   1797450980,
+   "filtered (none)"
+  ],
+  "euronext:12931138 at https://live.euronext.com": [
+   1797450980,
+   "filtered (none)"
+  ],
   "globenewswire:https://www.globenewswire.com/news-release/2026/11/26/3410688/0/en/form-8-5-ept-ri-cab-payments-holdings-plc.html": [
    1795749218,
    "filtered (none)"
@@ -11381,12 +11444,12 @@
    1797019825,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/26health-acquires-florida-infectious-disease-specialists-expanding-hiv-and-infectious-disease-care-in-central-florida-302950596.html": [
-   1795635765,
-   "classified:none"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/abode-parent-llc-announces-consent-solicitations-relating-to-the-adt-security-corporations-4-125-first-priority-senior-secured-notes-due-2029--4-875-first-priority-senior-secured-notes-due-2032--5-875-first-priority-senior-se-302952978.html": [
    1796077313,
+   "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/accel-kkr-announces-investment-in-reconex-and-strategic-combination-with-shiphawk-302969047.html": [
+   1797450989,
    "filtered (none)"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/accor-completes-the-disposal-of-its-stake-in-essendi-302960430.html": [
@@ -11412,6 +11475,10 @@
   "prnewswire:https://www.prnewswire.com/news-releases/acquisition-opportunity-agwest-entities-302950747.html": [
    1795724949,
    "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/act-acquires-creare-and-thermavant-302968850.html": [
+   1797450992,
+   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/active-waste-solutions-acquires-suburban-sanitation-expanding-residential-trash-and-recycling-service-in-the-charlotte-region-302952843.html": [
    1796077316,
@@ -11613,16 +11680,20 @@
    1796368998,
    "filtered (none)"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html": [
+   1797450995,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/cellebrite-adquiere-vetric-empresa-lider-en-inteligencia-web-302969590.html": [
+   1797450989,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/century-casinos-inc-closes-previously-announced-sale-of-century-mile-and-century-downs-racetracks-in-alberta-canada-302953045.html": [
    1796077313,
    "filtered (none)"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/cfra-to-acquire-ned-davis-research-302966643.html": [
    1797303203,
-   "classified:none"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/cheche-group-signs-definitive-agreement-to-acquire-20-interest-in-residential-solar-plus-storage-company-long-way-fortune-with-option-to-increase-stake-to-51-302950548.html": [
-   1795635765,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/citrine-investment-group-affiliate-acquires-chandler-hall-senior-living-community-in-newtown-pennsylvania-302962979.html": [
@@ -11661,6 +11732,10 @@
    1797415792,
    "filtered (none)"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/cognizant-lanceert-ai-ondersteunde-mortgage-utility-voor-europese-financiele-instellingen-302969564.html": [
+   1797450989,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/composition-wealth-acquires-snider-financial-group-and-evexia-wealth-adding-1-billion-in-client-assets-302952951.html": [
    1796077314,
    "classified:none"
@@ -11680,6 +11755,10 @@
   "prnewswire:https://www.prnewswire.com/news-releases/copper-run-surpasses-300-closed-deals-milestone-following-latest-acquisition-302960724.html": [
    1796767838,
    "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/creative-planning-acquires-san-jose-based-potentia-wealth-expanding-integrated-wealth-management-for-bay-area-families-302969394.html": [
+   1797450991,
+   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/curaleaf-acquires-option-to-purchase-treevana-remedys-medical-cannabis-license-in-georgia-302963775.html": [
    1796960432,
@@ -11813,6 +11892,10 @@
    1797375313,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/form-agrees-to-acquire-france-based-easypicky-to-advance-mobile-retail-execution-capabilities-globally-302969311.html": [
+   1797450993,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/form-technologies-to-acquire-castingpar-group-expanding-global-aerospace--defense-investment-casting-capabilities-302966786.html": [
    1797303201,
    "classified:none"
@@ -11831,6 +11914,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/future-standard-announces-proposed-merger-of-fs-credit-opportunities-corp-and-fs-specialty-lending-fund-302963912.html": [
    1796960426,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/ga-group-announces-acquisition-of-nardella--taylor-field-examinations-302968834.html": [
+   1797450992,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/ga-telesis-solidifies-its-position-as-leader-in-next-generation-inventory-with-acquisition-of-airbus-a220-300-for-disassembly-302956386.html": [
@@ -11885,13 +11972,13 @@
    1796202127,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html": [
+   1797450992,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/grupo-ilao-acquires-seven-leading-insurance-brokers-in-mexico-becoming-a-top-10-broker-in-the-country-302963982.html": [
    1797019848,
    "classified:none"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/gse-worldwide-expands-strategic-partnership-with-bc-partners-credit-302949978.html": [
-   1795635764,
-   "filtered (none)"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/guidewire-completes-acquisition-of-hyperexponential-302968948.html": [
    1797415790,
@@ -11961,6 +12048,10 @@
    1797019855,
    "filtered (none)"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/honey-badger-acquires-fior-data-to-bring-uk-identity-data-directly-into-its-risk-platform-302968727.html": [
+   1797450994,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/hufriedygroup-completes-acquisition-of-mectrons-dental-business-powering-forward-in-preventive-care-and-surgery-302953296.html": [
    1796123291,
    "classified:none"
@@ -12025,10 +12116,6 @@
    1796297435,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/kopp-development-announces-acquisition-302950011.html": [
-   1795635764,
-   "filtered (none)"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/landmark-structures-to-combine-with-global-storage-solutions-provider-cst-industries-via-acquisition-302956859.html": [
    1796369000,
    "filtered (none)"
@@ -12041,6 +12128,10 @@
    1796077319,
    "classified:possible_offer"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/lockmasters-announces-acquisition-of-mayflower-302968654.html": [
+   1797450994,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/ls-power-completes-acquisition-of-4-4-gw-natural-gas-generation-assets-from-constellation-302950859.html": [
    1795660190,
    "classified:none"
@@ -12049,20 +12140,12 @@
    1795724950,
    "classified:possible_offer"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/lseg-finance-plc-announces-pricing-of-its-tender-offer-302950693.html": [
-   1795635764,
-   "classified:possible_offer"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/luca-mining-reports-q3-2026-results-and-advances-acquisitions-of-cozamin-and-el-barqueno-302952394.html": [
    1796077318,
    "filtered (none)"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/luminate-bank-acquires-sammamish-mortgage-in-strategic-asset-purchase-302952918.html": [
    1796077314,
-   "classified:none"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/luminate-bank-acquires-select-assets-of-real-genius-expanding-consumer-direct-mortgage-capabilities-302950008.html": [
-   1795635764,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/mace-consult-strengthens-data-center-and-digital-infrastructure-capability-through-strategic-investment-in-grucon-302952562.html": [
@@ -12076,6 +12159,10 @@
   "prnewswire:https://www.prnewswire.com/news-releases/madison-street-capital-llc-acts-as-exclusive-advisor-to-devine-hydraulics-inc-dhi-on-its-sale-to-mitten-fluidpower-corporation-mfc-302957410.html": [
    1796401238,
    "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/majors-management-announces-the-acquisition-of-summit-distributings-convenience-stores-and-wholesale-fuel-business-in-new-england-302968897.html": [
+   1797450989,
+   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/maroone-usa-acquires-freeway-ford-302962566.html": [
    1796897897,
@@ -12124,6 +12211,10 @@
   "prnewswire:https://www.prnewswire.com/news-releases/mvp-health-care-completes-affiliation-with-independent-health-marking-new-chapter-for-community-based-health-care-302960576.html": [
    1796767865,
    "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/my-possibilities-reports-on-successful-merger-with-ability-connection-supported-by-better-together-fund-grant-302969749.html": [
+   1797450989,
+   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/mysize-nasdaq-mysz-signs-definitive-agreement-to-acquire-guardian-autonomy-solutions-entering-autonomous-and-unmanned-systems-market-302963372.html": [
    1796960465,
@@ -12205,6 +12296,10 @@
    1796853103,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/peak-seven-unites-three-agency-brands-to-deliver-integrated-marketing-and-ai-solutions-302969604.html": [
+   1797450989,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/pennsylvania-american-water-acquires-rock-spring-water-company-302954562.html": [
    1796202128,
    "classified:none"
@@ -12261,6 +12356,10 @@
    1796687991,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/reservoir-media-to-be-acquired-by-wesbild-and-richmond-hill-for-1-2-billion-302968719.html": [
+   1797450995,
+   "classified:possible_offer"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/resonance-consultancy---jll--------------------302961560.html": [
    1796798885,
    "filtered (none)"
@@ -12309,10 +12408,6 @@
    1797019835,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/schoolwise-partners-advises-kids-campus-on-sale-of-two-new-york-schools-302950774.html": [
-   1795635763,
-   "filtered (none)"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/seal-shield-acquires-uv360-and-steribin-establishing-the-most-comprehensive-uv-c-disinfection-patent-portfolio-302958326.html": [
    1796767852,
    "classified:none"
@@ -12351,6 +12446,14 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/sje-acquires-piedmont-automation-and-industrial-control-panels-inc-expanding-southeast-automation-capabilities-302953192.html": [
    1796123292,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/skf-to-acquire-dynamox-accelerating-growth-in-services-and-ai-driven-predictive-maintenance-302969476.html": [
+   1797450990,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/skf-to-acquire-dynamox-accelerating-growth-in-services-and-ai-driven-predictive-maintenance-302969482.html": [
+   1797450990,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-neemt-lithium-ijzerfosfaatbatterijactiviteiten-van-expion-energy-nasdaq-xpon-over-in-een-volledig-in-contanten-betaalde-transactie-302966825.html": [
@@ -12421,6 +12524,10 @@
    1796297430,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/tidal-cyber-acquires-detecteam-to-advance-threat-led-defense-through-ai-assisted-detection-engineering-302968774.html": [
+   1797450993,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/tree-care-partners-announces-three-strategic-acquisitions-and-successful-refinancing-to-support-continued-growth-302963826.html": [
    1796960426,
    "filtered (none)"
@@ -12445,6 +12552,10 @@
    1797303201,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/usa-home-improvement-joins-all-glass--windows-302968566.html": [
+   1797450994,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/vanguard-completes-acquisition-of-altruist-302954525.html": [
    1796202129,
    "classified:none"
@@ -12457,10 +12568,6 @@
    1796202126,
    "filtered (none)"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/village-gourmet-acquired-by-terramar-capital-marking-an-exciting-new-chapter-of-growth-for-iconic-french-charcuterie-brands-302950006.html": [
-   1795635766,
-   "classified:none"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/vinfast-announces-acquisition-of-manufacturing-facility-in-mexico-from-mercedes-benz-and-nissan-302952828.html": [
    1796077317,
    "classified:none"
@@ -12472,14 +12579,6 @@
   "prnewswire:https://www.prnewswire.com/news-releases/virbac-adquirira-axiota-animal-health-inc-302951050.html": [
    1795692415,
    "filtered (none)"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/virbac-to-acquire-axiota-animal-health-inc---creating-a-leading-global-platform-for-innovative-cattle-health-solutions-302950797.html": [
-   1795635763,
-   "classified:none"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/virbac-to-acquire-axiota-animal-health-inc---creating-a-leading-global-platform-for-innovative-cattle-health-solutions-302950804.html": [
-   1795635763,
-   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/virbac-ubernimmt-axiota-animal-health-inc--dadurch-entsteht-eine-weltweit-fuhrende-plattform-fur-innovative-losungen-im-bereich-der-rindergesundheit-302950836.html": [
    1795692415,
@@ -12495,6 +12594,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/volvo-trucks-acquires-french-retail-partner-302956494.html": [
    1796297429,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/washington-harbour-partners-acquires-foxtrot-to-scale-mission-critical-ai-302968426.html": [
+   1797450991,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/westside-neighborhood-school-transforms-former-playa-vista-office-building-into-132-000-square-foot-educational-campus-302958252.html": [
@@ -12541,10 +12644,6 @@
    1796297418,
    "filtered (none)"
   ],
-  "sec:0000896878-26-000055": [
-   1795635746,
-   "filtered (none)"
-  ],
   "sec:0000909832-26-000177": [
    1796853087,
    "filtered (none)"
@@ -12569,8 +12668,8 @@
    1796960394,
    "filtered (none)"
   ],
-  "sec:0000950103-26-018173": [
-   1795635746,
+  "sec:0000929638-26-004701": [
+   1797450979,
    "filtered (none)"
   ],
   "sec:0000950103-26-018483": [
@@ -12607,6 +12706,10 @@
   ],
   "sec:0000950103-26-019294": [
    1797375298,
+   "filtered (none)"
+  ],
+  "sec:0000950103-26-019316": [
+   1797450979,
    "filtered (none)"
   ],
   "sec:0000950142-26-003242": [
@@ -12669,40 +12772,12 @@
    1797375298,
    "filtered (none)"
   ],
-  "sec:0001096906-26-001898": [
-   1795635746,
-   "filtered (none)"
-  ],
   "sec:0001104631-26-000033": [
    1796202114,
    "filtered (none)"
   ],
   "sec:0001104631-26-000035": [
    1796767789,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-131732": [
-   1795635746,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-131733": [
-   1795635746,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-131745": [
-   1795635746,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-131889": [
-   1795635745,
-   "classified:possible_offer"
-  ],
-  "sec:0001104659-26-131975": [
-   1795635746,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-132024": [
-   1795635746,
    "filtered (none)"
   ],
   "sec:0001104659-26-132078": [
@@ -13141,6 +13216,30 @@
    1797375298,
    "filtered (none)"
   ],
+  "sec:0001104659-26-137508": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-137591": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-137625": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-137629": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-137633": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-137729": [
+   1797450979,
+   "filtered (none)"
+  ],
   "sec:0001133228-26-014822": [
    1796368985,
    "filtered (none)"
@@ -13199,10 +13298,6 @@
   ],
   "sec:0001133228-26-015163": [
    1797375298,
-   "filtered (none)"
-  ],
-  "sec:0001140361-26-045592": [
-   1795635746,
    "filtered (none)"
   ],
   "sec:0001140361-26-045743": [
@@ -13385,6 +13480,18 @@
    1797375298,
    "filtered (none)"
   ],
+  "sec:0001140361-26-048192": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001140361-26-048221": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001140361-26-048244": [
+   1797450979,
+   "filtered (none)"
+  ],
   "sec:0001144215-26-000067": [
    1796960394,
    "filtered (none)"
@@ -13407,6 +13514,10 @@
   ],
   "sec:0001171843-26-008013": [
    1797071631,
+   "filtered (none)"
+  ],
+  "sec:0001171843-26-008090": [
+   1797450979,
    "filtered (none)"
   ],
   "sec:0001185185-26-005796": [
@@ -13439,18 +13550,6 @@
   ],
   "sec:0001185185-26-005981": [
    1797071631,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-476850": [
-   1795635746,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-477712": [
-   1795635746,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-477727": [
-   1795635746,
    "filtered (none)"
   ],
   "sec:0001193125-26-478423": [
@@ -14089,28 +14188,56 @@
    1797375298,
    "filtered (none)"
   ],
+  "sec:0001193125-26-498451": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-498526": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-498535": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-498538": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-498548": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-498554": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-498570": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-498574": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-498580": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-498582": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-498602": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-498628": [
+   1797450979,
+   "filtered (none)"
+  ],
   "sec:0001210708-26-000124": [
    1797303190,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-123862": [
-   1795635746,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-123863": [
-   1795635746,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-123932": [
-   1795635746,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-123933": [
-   1795635746,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-124079": [
-   1795635746,
    "filtered (none)"
   ],
   "sec:0001213900-26-124167": [
@@ -14597,6 +14724,34 @@
    1797375298,
    "filtered (none)"
   ],
+  "sec:0001213900-26-129817": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-129877": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-129879": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-129881": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-129883": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-129889": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-129893": [
+   1797450979,
+   "filtered (none)"
+  ],
   "sec:0001277902-26-000107": [
    1796077296,
    "filtered (none)"
@@ -14631,10 +14786,6 @@
   ],
   "sec:0001334036-26-000061": [
    1796853087,
-   "filtered (none)"
-  ],
-  "sec:0001341004-26-000113": [
-   1795635746,
    "filtered (none)"
   ],
   "sec:0001341004-26-000119": [
@@ -14704,10 +14855,6 @@
   "sec:0001413447-26-000066": [
    1797019821,
    "filtered (none)"
-  ],
-  "sec:0001437749-26-038257": [
-   1795635746,
-   "classified:possible_offer"
   ],
   "sec:0001437749-26-038289": [
    1795660180,
@@ -14799,6 +14946,10 @@
   ],
   "sec:0001437749-26-039702": [
    1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001437749-26-039961": [
+   1797450979,
    "filtered (none)"
   ],
   "sec:0001476765-26-000096": [
@@ -15085,12 +15236,24 @@
    1797375298,
    "filtered (none)"
   ],
-  "sec:0001493712-26-000016": [
-   1796202114,
+  "sec:0001493152-26-056913": [
+   1797450979,
    "filtered (none)"
   ],
-  "sec:0001498547-26-000089": [
-   1795635746,
+  "sec:0001493152-26-056965": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-056968": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-057001": [
+   1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001493712-26-000016": [
+   1796202114,
    "filtered (none)"
   ],
   "sec:0001511737-26-000082": [
@@ -15101,16 +15264,12 @@
    1796368985,
    "filtered (none)"
   ],
+  "sec:0001528396-26-000086": [
+   1797450979,
+   "filtered (none)"
+  ],
   "sec:0001530950-26-000118": [
    1797303190,
-   "filtered (none)"
-  ],
-  "sec:0001539497-26-003100": [
-   1795635746,
-   "filtered (none)"
-  ],
-  "sec:0001539497-26-003102": [
-   1795635746,
    "filtered (none)"
   ],
   "sec:0001570585-26-000167": [
@@ -15265,6 +15424,10 @@
    1796960394,
    "filtered (none)"
   ],
+  "sec:0001683168-26-009567": [
+   1797450979,
+   "filtered (none)"
+  ],
   "sec:0001692951-26-000238": [
    1796853087,
    "filtered (none)"
@@ -15339,10 +15502,6 @@
   ],
   "sec:0001753926-26-002347": [
    1796687978,
-   "filtered (none)"
-  ],
-  "sec:0001770373-26-000065": [
-   1795635746,
    "filtered (none)"
   ],
   "sec:0001784254-26-000059": [
@@ -15427,10 +15586,6 @@
   ],
   "sec:0001911066-26-000129": [
    1796077296,
-   "filtered (none)"
-  ],
-  "sec:0001999371-26-026305": [
-   1795635746,
    "filtered (none)"
   ],
   "sec:0001999371-26-026911": [
