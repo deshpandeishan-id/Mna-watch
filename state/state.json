@@ -9040,6 +9040,10 @@
    1796401231,
    "filtered (none)"
   ],
+  "eqs:416e1578-8bba-4d35-8e0f-55aed7c07c18": [
+   1797470551,
+   "filtered (none)"
+  ],
   "eqs:4181c778-253a-4ab6-85ce-d2580b25d54b": [
    1796767793,
    "filtered (none)"
@@ -9560,6 +9564,10 @@
    1796297422,
    "filtered (none)"
   ],
+  "eqs:98eeac19-6ea3-4738-a8d2-bdea64143528": [
+   1797470551,
+   "filtered (none)"
+  ],
   "eqs:99737b2b-032a-46b0-b573-1c98ad8c3d90": [
    1796853090,
    "filtered (none)"
@@ -9994,6 +10002,10 @@
   ],
   "eqs:def22075-0d05-4ca1-b0cd-e179ba9e0c3c": [
    1797375301,
+   "filtered (none)"
+  ],
+  "eqs:dfa1ec64-0e05-4039-8334-87bddf8f866f": [
+   1797470551,
    "filtered (none)"
   ],
   "eqs:dfb5e9b1-452a-4ef7-9f3a-b713ce59ba3a": [
@@ -10976,6 +10988,18 @@
    1797450980,
    "filtered (none)"
   ],
+  "euronext:12931139 at https://live.euronext.com": [
+   1797470549,
+   "filtered (none)"
+  ],
+  "euronext:12931140 at https://live.euronext.com": [
+   1797470549,
+   "filtered (none)"
+  ],
+  "euronext:12931141 at https://live.euronext.com": [
+   1797470549,
+   "filtered (none)"
+  ],
   "globenewswire:https://www.globenewswire.com/news-release/2026/11/26/3410688/0/en/form-8-5-ept-ri-cab-payments-holdings-plc.html": [
    1795749218,
    "filtered (none)"
@@ -11528,6 +11552,10 @@
    1796368998,
    "filtered (none)"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-nj-board-of-public-utilities-302969791.html": [
+   1797470559,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/applerouth-education-and-summit-educational-group-unite-to-set-a-new-standard-for-personalized-learning-302966083.html": [
    1797303203,
    "filtered (none)"
@@ -11748,6 +11776,10 @@
    1796687987,
    "filtered (none)"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/conectiv-expands-licensing-and-manufacturing-on-demand-capabilities-through-acquisition-of-allied-vaughn-302969905.html": [
+   1797470558,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/construction-partners-inc-completes-north-carolina-acquisition-302959515.html": [
    1796687988,
    "filtered (none)"
@@ -11810,6 +11842,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/eigs-midocean-energy-acquires-strategic-shareholding-in-santos-expanding-long-term-australian-lng-position-302954604.html": [
    1796202126,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/energy-services-of-america-announces-agreement-to-acquire-pritchard-electric-302969839.html": [
+   1797470559,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/eqt-healthcare-growth-to-acquire-majority-stake-in-specialty-european-pharmaceutical-business-kelso-pharma-302951594.html": [
@@ -12504,6 +12540,10 @@
    1796853099,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/the-andersons-inc-completes-acquisition-of-harvestone-low-carbon-partners-302969813.html": [
+   1797470560,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/the-j-m-smucker-company-announces-expiration-and-results-of-cash-tender-offers-for-its-senior-notes-302961977.html": [
    1796853101,
    "classified:possible_offer"
@@ -12644,6 +12684,18 @@
    1796297418,
    "filtered (none)"
   ],
+  "sec:0000084748-26-000062": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0000100493-26-000092": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0000821026-26-000163": [
+   1797470547,
+   "filtered (none)"
+  ],
   "sec:0000909832-26-000177": [
    1796853087,
    "filtered (none)"
@@ -12770,6 +12822,10 @@
   ],
   "sec:0001079973-26-001626": [
    1797375298,
+   "filtered (none)"
+  ],
+  "sec:0001096906-26-002004": [
+   1797470547,
    "filtered (none)"
   ],
   "sec:0001104631-26-000033": [
@@ -13240,6 +13296,14 @@
    1797450979,
    "filtered (none)"
   ],
+  "sec:0001104659-26-137862": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-137877": [
+   1797470547,
+   "filtered (none)"
+  ],
   "sec:0001133228-26-014822": [
    1796368985,
    "filtered (none)"
@@ -13298,6 +13362,18 @@
   ],
   "sec:0001133228-26-015163": [
    1797375298,
+   "filtered (none)"
+  ],
+  "sec:0001133228-26-015212": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001133228-26-015217": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001133228-26-015224": [
+   1797470547,
    "filtered (none)"
   ],
   "sec:0001140361-26-045743": [
@@ -13490,6 +13566,10 @@
   ],
   "sec:0001140361-26-048244": [
    1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001140361-26-048331": [
+   1797470547,
    "filtered (none)"
   ],
   "sec:0001144215-26-000067": [
@@ -14236,6 +14316,22 @@
    1797450979,
    "filtered (none)"
   ],
+  "sec:0001193125-26-499379": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-499486": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-499562": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-499598": [
+   1797470547,
+   "filtered (none)"
+  ],
   "sec:0001210708-26-000124": [
    1797303190,
    "filtered (none)"
@@ -14752,6 +14848,18 @@
    1797450979,
    "filtered (none)"
   ],
+  "sec:0001213900-26-130149": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-130163": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-130177": [
+   1797470547,
+   "filtered (none)"
+  ],
   "sec:0001277902-26-000107": [
    1796077296,
    "filtered (none)"
@@ -14950,6 +15058,14 @@
   ],
   "sec:0001437749-26-039961": [
    1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001437749-26-040058": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001437749-26-040059": [
+   1797470547,
    "filtered (none)"
   ],
   "sec:0001476765-26-000096": [
@@ -15252,6 +15368,14 @@
    1797450979,
    "filtered (none)"
   ],
+  "sec:0001493152-26-057042": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-057073": [
+   1797470547,
+   "filtered (none)"
+  ],
   "sec:0001493712-26-000016": [
    1796202114,
    "filtered (none)"
@@ -15286,6 +15410,10 @@
   ],
   "sec:0001580642-26-008005": [
    1796202114,
+   "filtered (none)"
+  ],
+  "sec:0001580642-26-008415": [
+   1797470547,
    "filtered (none)"
   ],
   "sec:0001581760-26-000200": [
@@ -15388,6 +15516,22 @@
    1797375298,
    "filtered (none)"
   ],
+  "sec:0001628280-26-079722": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001628280-26-079746": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001628280-26-079767": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001628280-26-079781": [
+   1797470547,
+   "filtered (none)"
+  ],
   "sec:0001632790-26-000128": [
    1797019821,
    "filtered (none)"
@@ -15402,6 +15546,10 @@
   ],
   "sec:0001663577-26-000363": [
    1795660180,
+   "filtered (none)"
+  ],
+  "sec:0001670076-26-000110": [
+   1797470547,
    "filtered (none)"
   ],
   "sec:0001674335-26-000146": [
@@ -15426,6 +15574,14 @@
   ],
   "sec:0001683168-26-009567": [
    1797450979,
+   "filtered (none)"
+  ],
+  "sec:0001683168-26-009588": [
+   1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001683168-26-009590": [
+   1797470547,
    "filtered (none)"
   ],
   "sec:0001692951-26-000238": [
@@ -15564,6 +15720,10 @@
    1797071631,
    "filtered (none)"
   ],
+  "sec:0001829126-26-013505": [
+   1797470547,
+   "filtered (none)"
+  ],
   "sec:0001836875-26-000100": [
    1796897879,
    "filtered (none)"
@@ -15576,6 +15736,10 @@
    1797303190,
    "filtered (none)"
   ],
+  "sec:0001898795-26-000148": [
+   1797470547,
+   "filtered (none)"
+  ],
   "sec:0001901606-26-000038": [
    1797303190,
    "filtered (none)"
@@ -15586,6 +15750,10 @@
   ],
   "sec:0001911066-26-000129": [
    1796077296,
+   "filtered (none)"
+  ],
+  "sec:0001967649-26-000010": [
+   1797470547,
    "filtered (none)"
   ],
   "sec:0001999371-26-026911": [
@@ -15642,6 +15810,10 @@
   ],
   "sec:0002136853-26-000005": [
    1796202114,
+   "filtered (none)"
+  ],
+  "sec:0002150214-26-000003": [
+   1797470547,
    "filtered (none)"
   ],
   "uk_panel:case:1558": [
