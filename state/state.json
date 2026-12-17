@@ -6548,6 +6548,10 @@
    1796639358,
    "bse: not a deal filing"
   ],
+  "bse:9a549a6b-d2d5-44d4-b567-3b7e19fb357e": [
+   1797535545,
+   "bse: not a deal filing"
+  ],
   "bse:9aaab4ac-5d19-487c-a47a-c966ef3840e6": [
    1796297438,
    "bse: not a deal filing"
@@ -9356,12 +9360,20 @@
    1796297422,
    "filtered (none)"
   ],
+  "eqs:10979b44-3473-40c2-9ac5-2ebea06e0a99": [
+   1797535533,
+   "filtered (none)"
+  ],
   "eqs:10dc2ac6-c6a6-4745-bffa-d428a5365241": [
    1796639350,
    "filtered (none)"
   ],
   "eqs:11c27402-d56e-45c7-aa57-8e2ff660c0de": [
    1796297422,
+   "filtered (none)"
+  ],
+  "eqs:136b5917-1766-451a-8057-5a73d2bfdce6": [
+   1797535533,
    "filtered (none)"
   ],
   "eqs:13d4d238-1323-4782-8991-6fae281a73c5": [
@@ -9376,6 +9388,10 @@
    1796767793,
    "filtered (none)"
   ],
+  "eqs:14eac06b-f79f-4dbb-b03b-e8f640303284": [
+   1797535533,
+   "filtered (none)"
+  ],
   "eqs:14eef776-6ea3-445e-a17c-0cc01e83c7be": [
    1795724943,
    "filtered (none)"
@@ -9387,6 +9403,10 @@
   "eqs:179276c6-857e-410e-8457-50f0b2bcb589": [
    1797493360,
    "filtered (medium)"
+  ],
+  "eqs:17fbf2a7-c828-4e0f-ae53-471d0b0e58c0": [
+   1797535533,
+   "filtered (none)"
   ],
   "eqs:1824a9e2-9640-4031-a55a-a08218632357": [
    1796639350,
@@ -9534,6 +9554,10 @@
   ],
   "eqs:2e200da0-52ab-4995-9d5a-d8ac82712377": [
    1796639350,
+   "filtered (none)"
+  ],
+  "eqs:2e8a4008-d4d2-4c12-bda0-21a47163d188": [
+   1797535533,
    "filtered (none)"
   ],
   "eqs:2ed427fe-c616-4587-b502-316b5d0c250e": [
@@ -9970,6 +9994,10 @@
   ],
   "eqs:7ab109f7-6458-4b20-af51-631c886179c4": [
    1796368989,
+   "filtered (none)"
+  ],
+  "eqs:7b01ef5b-b712-44f7-ac29-58f82ba1972d": [
+   1797535533,
    "filtered (none)"
   ],
   "eqs:7b128830-1e74-4c49-ab24-e78962a61cae": [
@@ -10492,6 +10520,10 @@
    1797303194,
    "filtered (none)"
   ],
+  "eqs:c07e2b40-df39-40ff-84ae-e71b3251f3b5": [
+   1797535533,
+   "filtered (none)"
+  ],
   "eqs:c0ba3260-c73f-43f8-a92d-623dae2aefcc": [
    1796368989,
    "filtered (none)"
@@ -10530,6 +10562,10 @@
   ],
   "eqs:c8c7329c-9a4e-41c5-afa9-6bd5fdde6921": [
    1795724943,
+   "filtered (none)"
+  ],
+  "eqs:ca0133a9-8ebb-4085-b94b-bbb19cb4c867": [
+   1797535533,
    "filtered (none)"
   ],
   "eqs:ca01a3b9-e1fd-419e-83ac-24ed65ca0d9c": [
@@ -10646,6 +10682,10 @@
   ],
   "eqs:d82b0310-5e49-4448-8e41-c9b7c263f74e": [
    1797415783,
+   "filtered (none)"
+  ],
+  "eqs:d8790a98-d77c-4e1d-8d04-2b19ffe5e1ef": [
+   1797535533,
    "filtered (none)"
   ],
   "eqs:d956588f-d14d-488e-98f5-442a08f5a3ae": [
@@ -10830,6 +10870,10 @@
   ],
   "eqs:f387861f-1c13-4b1b-a6ad-e655ba69602a": [
    1796077306,
+   "filtered (none)"
+  ],
+  "eqs:f44ff83f-50fe-4970-9e39-c34dbea8b0d8": [
+   1797535533,
    "filtered (none)"
   ],
   "eqs:f45df639-93b8-4356-a39e-495793b958e3": [
@@ -12232,6 +12276,10 @@
    1796369001,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/agent-phl-joins-kw-main-line-302971077.html": [
+   1797535540,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/aimco-and-ardian-partner-to-invest-in-ewe-one-of-germany-s-leading-integrated-energy-utilities-820767613.html": [
    1796687987,
    "filtered (none)"
@@ -12395,6 +12443,10 @@
   "prnewswire:https://www.prnewswire.com/news-releases/bell-canada-announces-sale-of-minority-ownership-stake-in-northwestel-to-sixty-north-unity-financed-in-partnership-with-canada-growth-fund-876080822.html": [
    1796960446,
    "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-behrens-metalware-by-friedman-industries-302970804.html": [
+   1797535543,
+   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-middleby-outdoor-by-turnspire-capital-partners-302966703.html": [
    1797303202,
@@ -12562,6 +12614,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/dataspring-acquires-baton-health-uniting-the-nations-largest-clinician-dataset-with-continuous-primary-source-verification-302966066.html": [
    1797303205,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/deloitte-acquires-thinktiv-expanding-product-and-commercial-due-diligence-and-growth-focused-strategy-capabilities-302970917.html": [
+   1797535541,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/dotwork-acquires-launchnotes-to-make-enterprise-decisions-stick-302961107.html": [
@@ -12844,6 +12900,10 @@
    1796123291,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/hyde-park-capital-advises-clearobject-on-the-sale-of-its-engineering-services-business-unit-to-sodiuswillert-302971162.html": [
+   1797535540,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/hyperscale-data-reminds-stockholders-to-tender-shares-in-exchange-offer-ahead-of-december-18-2026-deadline-302968339.html": [
    1797375308,
    "filtered (none)"
@@ -12911,6 +12971,10 @@
   "prnewswire:https://www.prnewswire.com/news-releases/landmark-structures-to-combine-with-global-storage-solutions-provider-cst-industries-via-acquisition-302956859.html": [
    1796369000,
    "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/langan-acquires-airport-design-consultants-inc-302970400.html": [
+   1797535542,
+   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/letter-ai-acquires-the-enablement-squad-investing-in-the-future-of-enablement-302954776.html": [
    1796297432,
@@ -13088,6 +13152,10 @@
    1796077318,
    "filtered (none)"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/p5-infra-acquires-hudson-tank-terminal-302971149.html": [
+   1797535540,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html": [
    1797518437,
    "classified:none"
@@ -13115,6 +13183,14 @@
   "prnewswire:https://www.prnewswire.com/news-releases/performance-brokerage-services-advises-on-the-sale-of-liberty-trail-rv-in-sulphur-springs-texas-to-rocky-ridge-dealer-group-302959362.html": [
    1796687990,
    "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/perkis-cpa-pc-and-kustal--kustal-cpa-pc-merge-to-form-perkis--kustal-cpa-pllc-302970458.html": [
+   1797535542,
+   "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/phe-inc-expands-sexual-wellness-portfolio-with-acquisition-of-ohmibod-302970918.html": [
+   1797535542,
+   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-oregons-largest-volume-buickgmc-and-kia-dealerships-302966961.html": [
    1797303200,
@@ -13376,6 +13452,10 @@
    1797518434,
    "filtered (none)"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/top-international-gmbh-se-convierte-en-accionista-de-vch-hotels-deutschland-gmbh-302971135.html": [
+   1797535540,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/top-international-gmbh-ubernimmt-geschaftsanteile-von-vch-hotels-deutschland-gmbh-302970727.html": [
    1797518439,
    "filtered (none)"
@@ -13404,6 +13484,10 @@
    1797303201,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/urgentiq-acquires-cowork-health-to-expand-its-occupational-medicine-offering-302970896.html": [
+   1797535543,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/usa-home-improvement-joins-all-glass--windows-302968566.html": [
    1797450994,
    "filtered (none)"
@@ -13422,6 +13506,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/vensure-employer-solutions-completes-115th-acquisition-following-latest-deal-closings-adding-more-than-100-000-worksite-employees-302970133.html": [
    1797518435,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/veridian-healthcare-acquires-healthsmart-international-302971023.html": [
+   1797535541,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/vinfast-announces-acquisition-of-manufacturing-facility-in-mexico-from-mercedes-benz-and-nissan-302952828.html": [
@@ -13614,6 +13702,10 @@
   ],
   "sec:0001040130-26-000079": [
    1795815834,
+   "filtered (none)"
+  ],
+  "sec:0001041803-26-000049": [
+   1797535524,
    "filtered (none)"
   ],
   "sec:0001048695-26-000080": [
@@ -14416,6 +14508,10 @@
    1797470547,
    "filtered (none)"
   ],
+  "sec:0001140361-26-048516": [
+   1797535524,
+   "filtered (none)"
+  ],
   "sec:0001144215-26-000067": [
    1796960394,
    "filtered (none)"
@@ -15158,6 +15254,14 @@
   ],
   "sec:0001193125-26-500457": [
    1797518425,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-500550": [
+   1797535524,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-500934": [
+   1797535524,
    "filtered (none)"
   ],
   "sec:0001210708-26-000124": [
@@ -15912,6 +16016,10 @@
    1797303190,
    "filtered (none)"
   ],
+  "sec:0001490906-26-000047": [
+   1797535524,
+   "filtered (none)"
+  ],
   "sec:0001492298-26-000035": [
    1796853087,
    "filtered (none)"
@@ -16336,6 +16444,10 @@
    1797470547,
    "filtered (none)"
   ],
+  "sec:0001628280-26-079993": [
+   1797535524,
+   "filtered (none)"
+  ],
   "sec:0001632790-26-000128": [
    1797019821,
    "filtered (none)"
@@ -16382,6 +16494,10 @@
   ],
   "sec:0001683168-26-009590": [
    1797470547,
+   "filtered (none)"
+  ],
+  "sec:0001683168-26-009606": [
+   1797535524,
    "filtered (none)"
   ],
   "sec:0001692951-26-000238": [
