@@ -3299,6 +3299,10 @@
    1796897899,
    "bse: not a deal filing"
   ],
+  "bse:1f23bf04-aff0-41fc-ab41-472d64d9f1c1": [
+   1797623507,
+   "bse: not a deal filing"
+  ],
   "bse:1f4bec23-1f98-4fe9-9ed5-b9a5546a4523": [
    1796726964,
    "bse: not a deal filing"
@@ -3761,6 +3765,10 @@
   ],
   "bse:2e8dc342-765c-4860-bb36-aac32a6d2249": [
    1796369007,
+   "bse: not a deal filing"
+  ],
+  "bse:2e907c38-ad98-4379-a48c-22c7d13e02cc": [
+   1797623507,
    "bse: not a deal filing"
   ],
   "bse:2e920195-f5f1-41a3-9702-511dc1cd5c7d": [
@@ -4725,6 +4733,10 @@
   ],
   "bse:4f030e7c-8d3d-41c0-8f80-7b93eb103f3a": [
    1796478741,
+   "bse: not a deal filing"
+  ],
+  "bse:4f4472e3-6c87-4a93-9026-a57fc451716d": [
+   1797623507,
    "bse: not a deal filing"
   ],
   "bse:4f4c8204-1526-4a3d-a257-8d1aa93aa0f4": [
@@ -9603,6 +9615,10 @@
    1797582001,
    "bse: not a deal filing"
   ],
+  "bse:f6c2735c-2928-41e7-8cd3-aced075165e2": [
+   1797623507,
+   "bse: not a deal filing"
+  ],
   "bse:f6d78993-f267-4287-96b4-67fd30c83ee6": [
    1796297438,
    "bse: not a deal filing"
@@ -10043,6 +10059,10 @@
    1797450982,
    "filtered (none)"
   ],
+  "eqs:1f248269-87e9-416d-b8bd-f9de15866162": [
+   1797623498,
+   "filtered (none)"
+  ],
   "eqs:20959739-8063-47f1-b3e6-c09e948b82dd": [
    1796368989,
    "filtered (none)"
@@ -10135,6 +10155,10 @@
    1796368990,
    "filtered (none)"
   ],
+  "eqs:2a19c1e0-e53a-44cc-b2dd-a8bfe4456614": [
+   1797623498,
+   "filtered (none)"
+  ],
   "eqs:2a86c2ad-e6ef-4dbe-a4dc-d9ab2fe5baf8": [
    1796507416,
    "filtered (none)"
@@ -10189,6 +10213,10 @@
   ],
   "eqs:32b7ff36-55fe-4f45-9bde-d1f4acde6101": [
    1796077306,
+   "filtered (none)"
+  ],
+  "eqs:335d30d8-fd69-4f6c-ac71-44b53b152488": [
+   1797623498,
    "filtered (none)"
   ],
   "eqs:337d4e5f-b39b-48ee-a6d8-0c930b9a274a": [
@@ -10715,6 +10743,14 @@
    1796585500,
    "filtered (none)"
   ],
+  "eqs:83f5f296-d3d0-4ce6-8aea-a12705f8358a": [
+   1797623498,
+   "filtered (none)"
+  ],
+  "eqs:841167a6-f3fa-4647-a03b-dad9e839da2e": [
+   1797623498,
+   "filtered (none)"
+  ],
   "eqs:84b9c4d7-c6d0-4530-896d-e26ed9ad7107": [
    1796123284,
    "filtered (none)"
@@ -10881,6 +10917,10 @@
   ],
   "eqs:958512e6-725f-4900-9df4-33315e5eeecc": [
    1796687980,
+   "filtered (none)"
+  ],
+  "eqs:95a9c6b1-6caf-4bce-9844-366bf8a12feb": [
+   1797623498,
    "filtered (none)"
   ],
   "eqs:95cd3642-42bf-47ac-bece-0bcf8e8a7b35": [
@@ -11127,6 +11167,10 @@
    1797450982,
    "filtered (none)"
   ],
+  "eqs:b9accae2-5a67-4b35-8617-775c6d92cd86": [
+   1797623498,
+   "filtered (none)"
+  ],
   "eqs:ba02fcd3-6ceb-46bd-9d2d-05cb261b55d0": [
    1797493360,
    "filtered (none)"
@@ -11221,6 +11265,10 @@
   ],
   "eqs:c7e7a4ff-1238-41ad-b82b-c06088c9d798": [
    1796960397,
+   "filtered (none)"
+  ],
+  "eqs:c99fc062-663a-4a4b-b47a-c82363d4aa6c": [
+   1797623498,
    "filtered (none)"
   ],
   "eqs:ca0133a9-8ebb-4085-b94b-bbb19cb4c867": [
@@ -13343,6 +13391,10 @@
    1796401241,
    "filtered (none)"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/eigenq-announces-martin-zinny-as-post-closing-chief-financial-officer-ahead-of-anticipated-nasdaq-listing-302971989.html": [
+   1797623505,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/eigs-midocean-energy-acquires-strategic-shareholding-in-santos-expanding-long-term-australian-lng-position-302954604.html": [
    1796202126,
    "classified:none"
@@ -13419,6 +13471,10 @@
    1796853103,
    "classified:possible_offer"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/fl-networks-tops-competing-axtel-offer-with-mxn-4-65-per-cpo-302971924.html": [
+   1797623505,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/flo-health-acquires-elektra-health-as-the-company-expands-into-telemedicine-302956352.html": [
    1796369004,
    "classified:none"
@@ -13430,6 +13486,10 @@
   "prnewswire:https://www.prnewswire.com/news-releases/flo-networks-increases-tender-offer-price-for-axtel-to-mxn-4-25-per-cpo-839090810.html": [
    1797375311,
    "classified:possible_offer"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/flo-networks-supera-la-oferta-competidora-por-axtel-con-mxn-4-65-por-cpo-811962140.html": [
+   1797623505,
+   "filtered (none)"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/flow-service-partners-appoints-steve-harriott-as-chief-executive-officer-302949820.html": [
    1796123290,
@@ -13630,6 +13690,10 @@
   "prnewswire:https://www.prnewswire.com/news-releases/iwi-life-and-medella-springs-merge-to-form-richwood-life-sciences-bringing-clinically-studied-natural-products-to-doctors-pharmacists-and-consumers-302955814.html": [
    1796297430,
    "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/jencap-group-to-acquire-tysers-live-302971758.html": [
+   1797623505,
+   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/jf-lehman--company-completes-acquisition-of-bnl-industries-302964944.html": [
    1797303205,
@@ -13959,6 +14023,10 @@
    1796687991,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/renew-wound-care-and-encore-wound-care-merge-to-form-renewcore-health-302971865.html": [
+   1797623505,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/reservoir-media-to-be-acquired-by-wesbild-and-richmond-hill-for-1-2-billion-302968719.html": [
    1797450995,
    "classified:possible_offer"
@@ -14261,6 +14329,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/westbridge-completes-sale-of-red-willow-solar-and-battery-storage-project-302971295.html": [
    1797548408,
+   "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/westbridge-confirms-c15-255-million-received-on-closing-of-red-willow-sale-302971919.html": [
+   1797623505,
    "filtered (none)"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/westside-neighborhood-school-transforms-former-playa-vista-office-building-into-132-000-square-foot-educational-campus-302958252.html": [
@@ -15085,6 +15157,42 @@
   ],
   "sec:0001133228-26-015260": [
    1797548393,
+   "filtered (none)"
+  ],
+  "sec:0001133228-26-015312": [
+   1797623489,
+   "filtered (none)"
+  ],
+  "sec:0001133228-26-015314": [
+   1797623489,
+   "filtered (none)"
+  ],
+  "sec:0001133228-26-015316": [
+   1797623489,
+   "filtered (none)"
+  ],
+  "sec:0001133228-26-015321": [
+   1797623489,
+   "filtered (none)"
+  ],
+  "sec:0001133228-26-015323": [
+   1797623489,
+   "filtered (none)"
+  ],
+  "sec:0001133228-26-015325": [
+   1797623489,
+   "filtered (none)"
+  ],
+  "sec:0001133228-26-015327": [
+   1797623489,
+   "filtered (none)"
+  ],
+  "sec:0001133228-26-015329": [
+   1797623489,
+   "filtered (none)"
+  ],
+  "sec:0001133228-26-015332": [
+   1797623489,
    "filtered (none)"
   ],
   "sec:0001140361-26-046003": [
@@ -17203,6 +17311,10 @@
    1797606677,
    "filtered (none)"
   ],
+  "sec:0001493152-26-057310": [
+   1797623489,
+   "filtered (none)"
+  ],
   "sec:0001493712-26-000016": [
    1796202114,
    "filtered (none)"
@@ -17373,6 +17485,10 @@
   ],
   "sec:0001628280-26-080237": [
    1797606677,
+   "filtered (none)"
+  ],
+  "sec:0001628280-26-080282": [
+   1797623489,
    "filtered (none)"
   ],
   "sec:0001632790-26-000128": [
