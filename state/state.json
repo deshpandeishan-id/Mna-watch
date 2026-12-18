@@ -9616,6 +9616,10 @@
    1796426889,
    "filtered (none)"
   ],
+  "eqs:37cbea49-fbcc-44a3-adc7-daeb5c8eba32": [
+   1797559761,
+   "filtered (none)"
+  ],
   "eqs:38f0265a-bd2f-43f1-b659-81b9c4cbbe84": [
    1796401231,
    "filtered (none)"
@@ -10252,6 +10256,10 @@
    1797415783,
    "filtered (none)"
   ],
+  "eqs:9d2e0148-e716-4d9b-8600-604932c40f64": [
+   1797559761,
+   "filtered (none)"
+  ],
   "eqs:9d5e6055-63be-4986-9de4-971c1e32262f": [
    1795783694,
    "filtered (none)"
@@ -10730,6 +10738,10 @@
   ],
   "eqs:e3a67b3c-f8fa-459c-a487-1806ea9f0f19": [
    1796077306,
+   "filtered (none)"
+  ],
+  "eqs:e4b8bfb3-9fec-4f57-9dc3-8bd27e257e1f": [
+   1797559761,
    "filtered (none)"
   ],
   "eqs:e5e780f8-c20b-48b8-9583-a6af6775a05b": [
@@ -11668,6 +11680,46 @@
    1797518426,
    "filtered (none)"
   ],
+  "euronext:12931488 at https://live.euronext.com": [
+   1797559759,
+   "filtered (none)"
+  ],
+  "euronext:12931489 at https://live.euronext.com": [
+   1797559759,
+   "filtered (none)"
+  ],
+  "euronext:12931490 at https://live.euronext.com": [
+   1797559759,
+   "filtered (none)"
+  ],
+  "euronext:12931491 at https://live.euronext.com": [
+   1797559759,
+   "filtered (none)"
+  ],
+  "euronext:12931492 at https://live.euronext.com": [
+   1797559759,
+   "filtered (none)"
+  ],
+  "euronext:12931493 at https://live.euronext.com": [
+   1797559759,
+   "filtered (none)"
+  ],
+  "euronext:12931494 at https://live.euronext.com": [
+   1797559759,
+   "filtered (none)"
+  ],
+  "euronext:12931495 at https://live.euronext.com": [
+   1797559759,
+   "filtered (none)"
+  ],
+  "euronext:12931496 at https://live.euronext.com": [
+   1797559759,
+   "filtered (none)"
+  ],
+  "euronext:12931501 at https://live.euronext.com": [
+   1797559759,
+   "filtered (none)"
+  ],
   "globenewswire:https://www.globenewswire.com/news-release/2026/11/26/3410688/0/en/form-8-5-ept-ri-cab-payments-holdings-plc.html": [
    1795749218,
    "filtered (none)"
@@ -12134,6 +12186,86 @@
   ],
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3420222/0/en/avere-therapeutics-completes-closing-of-merger-with-nextcure-inc-and-previously-announced-private-placements-totaling-820-million.html": [
    1797019825,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423514/0/en/form-8-3-dcc-energy-plc.html": [
+   1797559770,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423539/0/en/presidio-expands-enterprise-cybersecurity-capabilities-with-acquisition-of-eversec.html": [
+   1797559770,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423541/21670/en/butcherjoseph-co-promotes-trey-dodd-to-vice-president.html": [
+   1797559770,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423565/0/en/spx-technologies-announces-acquisition-of-aries-industries.html": [
+   1797559770,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423577/0/en/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations.html": [
+   1797559770,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423597/0/en/form-8-3-elixirr-international-plc.html": [
+   1797559768,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423598/0/en/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion.html": [
+   1797559768,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423600/0/en/form-8-3-gresham-house-energy-storage-fund-plc.html": [
+   1797559767,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423694/0/en/national-advertising-division-recommends-base44-modify-ai-app-builder-claims-to-better-reflect-platform-capabilities.html": [
+   1797559766,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423702/0/en/mlg-capital-announces-acquisition-of-franklin-distribution-center-in-indianapolis-msa.html": [
+   1797559767,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423703/0/en/suresh-hathiramani-joins-seda-expanding-its-capital-markets-and-securities-derivatives-practices.html": [
+   1797559767,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423714/0/en/lightspeed-dms-acquires-winboats-strengthening-its-leadership-in-the-marine-industry.html": [
+   1797559766,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423753/0/en/otterlyai-joins-team-blue-to-help-businesses-be-discovered-in-the-age-of-ai.html": [
+   1797559765,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423929/0/en/ims-legal-strategies-appoints-jason-paru-as-chief-financial-officer-to-advance-growth-and-operational-excellence.html": [
+   1797559765,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424022/0/en/thomasville-bancshares-inc-announces-acquisition-of-cypress-capital.html": [
+   1797559765,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424039/0/en/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics.html": [
+   1797559764,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424044/0/en/cpp-announces-acquisition-and-rehabilitation-of-three-affordable-senior-housing-communities-in-hollister-california.html": [
+   1797559763,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424076/0/en/host-hotels-resorts-and-white-lodging-announce-joint-venture-investments-in-two-charlotte-hotels.html": [
+   1797559763,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424099/0/en/storagevault-to-acquire-58-million-of-storage-assets-fixed-interest-rate-on-212-million-of-debt-and-grants-stock-options.html": [
+   1797559763,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424153/0/en/prologium-and-tdac-provide-update-on-proposed-business-combination.html": [
+   1797559762,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/abode-parent-llc-announces-consent-solicitations-relating-to-the-adt-security-corporations-4-125-first-priority-senior-secured-notes-due-2029--4-875-first-priority-senior-secured-notes-due-2032--5-875-first-priority-senior-se-302952978.html": [
@@ -12766,6 +12898,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/harvest-partners-completes-acquisition-of-parallel-advisors-302954440.html": [
    1796202130,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/hasa-inc-acquires-recreational-water-mini-bulk-business-in-north-texas-from-pvs-chemicals-302971358.html": [
+   1797559777,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/healthnet-systems-consulting-joins-pixel-health-302961249.html": [
