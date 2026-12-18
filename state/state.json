@@ -5559,10 +5559,6 @@
    1797518441,
    "bse: not a deal filing"
   ],
-  "bse:6b5f5d49-a3db-4541-b9d2-f694ef766e9f": [
-   1795815851,
-   "bse: not a deal filing"
-  ],
   "bse:6b657e82-5f19-4efd-8d89-8e8d2fb90dac": [
    1796478742,
    "bse: not a deal filing"
@@ -6013,10 +6009,6 @@
   ],
   "bse:78cf994e-5fba-4f35-bab3-a600efe95f18": [
    1796557331,
-   "bse: not a deal filing"
-  ],
-  "bse:78d023ad-edf0-41c4-835d-94170701d33c": [
-   1795815851,
    "bse: not a deal filing"
   ],
   "bse:78d85bf0-5106-413b-8d93-050be9acd519": [
@@ -7053,10 +7045,6 @@
   ],
   "bse:9d3ab48d-0375-4653-8032-c6422c0c4d8a": [
    1797178896,
-   "bse: not a deal filing"
-  ],
-  "bse:9d7175c3-5b85-4d7f-a665-1e275250d174": [
-   1795815851,
    "bse: not a deal filing"
   ],
   "bse:9d8715b6-025a-4af9-8e8b-7fda0b4ff332": [
@@ -8361,10 +8349,6 @@
   ],
   "bse:c90bb707-ba03-4680-aa68-1c7a0acd18df": [
    1797071649,
-   "bse: not a deal filing"
-  ],
-  "bse:c97e821a-84ad-41fd-ad83-eb6756df3e8c": [
-   1795815851,
    "bse: not a deal filing"
   ],
   "bse:c98a187d-bbe6-4256-b58f-39281fe9d3aa": [
@@ -10115,10 +10099,6 @@
    1796123284,
    "filtered (none)"
   ],
-  "eqs:25dea9b1-1929-4a00-8348-fde7837ce772": [
-   1795815837,
-   "filtered (none)"
-  ],
   "eqs:263f1c98-829a-4cc2-b3d5-9475276fd0b2": [
    1796897889,
    "filtered (none)"
@@ -10177,6 +10157,10 @@
   ],
   "eqs:2ceaa18c-a91b-4fde-bf80-cbf6b87d225f": [
    1796767793,
+   "filtered (none)"
+  ],
+  "eqs:2d07012b-0083-4c3a-9e6d-e0524c9c08e9": [
+   1797636704,
    "filtered (none)"
   ],
   "eqs:2d2e0008-6f73-406e-8533-3c424beeed90": [
@@ -10283,10 +10267,6 @@
    1796557323,
    "filtered (none)"
   ],
-  "eqs:3bda638d-65d2-4664-bf01-8fb94a80db63": [
-   1795815837,
-   "filtered (none)"
-  ],
   "eqs:3f72f3fe-a7af-464a-8c12-cbb1b50990f5": [
    1796798879,
    "filtered (none)"
@@ -10297,10 +10277,6 @@
   ],
   "eqs:3fb36d1c-2859-4afb-ad56-88f7bb625bd5": [
    1797230471,
-   "filtered (none)"
-  ],
-  "eqs:3fc9322d-2899-46f9-80f8-401d80d26152": [
-   1795815837,
    "filtered (none)"
   ],
   "eqs:4022c3d6-ddd0-403a-b861-a5cc61aa6c18": [
@@ -10329,10 +10305,6 @@
   ],
   "eqs:422dc07c-c5e8-4cb0-ae05-42a6c26e5a61": [
    1796426889,
-   "filtered (none)"
-  ],
-  "eqs:43cf92dc-c2b4-4967-8094-81274b4b20c9": [
-   1795815837,
    "filtered (none)"
   ],
   "eqs:43f001e1-e01f-4356-a6cc-f9a71d4a4845": [
@@ -10465,6 +10437,10 @@
   ],
   "eqs:5ab21c7d-ecbd-422d-af04-b5e7b41733ab": [
    1796960397,
+   "filtered (none)"
+  ],
+  "eqs:5c1818c8-1dfa-46bd-bdcf-8d805f9765a3": [
+   1797636704,
    "filtered (none)"
   ],
   "eqs:5d4b7fb6-aa18-439f-a0ec-287418c13a61": [
@@ -10605,10 +10581,6 @@
   ],
   "eqs:71f85143-5002-4594-bc54-ade2ba567e7f": [
    1797581993,
-   "filtered (none)"
-  ],
-  "eqs:71fcd745-f7c3-4be7-823e-d2773fb01b1d": [
-   1795815837,
    "filtered (none)"
   ],
   "eqs:729891c5-7a8f-468b-8326-bed2cfc9855f": [
@@ -10951,10 +10923,6 @@
    1797581993,
    "filtered (none)"
   ],
-  "eqs:99c99ff8-3053-4517-9023-8dae3328a311": [
-   1795815837,
-   "filtered (none)"
-  ],
   "eqs:9c12097c-a42f-42f3-a27f-ac0b5b06d731": [
    1796401231,
    "filtered (none)"
@@ -10977,10 +10945,6 @@
   ],
   "eqs:9f477a08-33d6-41b7-8c0c-64fa17cfd322": [
    1797493360,
-   "filtered (none)"
-  ],
-  "eqs:9f7f85a3-f8e2-4a17-8e69-33058dc7d90e": [
-   1795815837,
    "filtered (none)"
   ],
   "eqs:a047b4e9-d7a8-4db3-b584-de9ae8dbdaeb": [
@@ -11009,10 +10973,6 @@
   ],
   "eqs:a256b147-06b7-4417-842a-727d28b90a06": [
    1796853090,
-   "filtered (none)"
-  ],
-  "eqs:a2b07978-beaa-46d0-8344-468b47184d35": [
-   1795815837,
    "filtered (none)"
   ],
   "eqs:a3831342-3441-43d4-b7f6-ba54bb492c62": [
@@ -11087,16 +11047,16 @@
    1796897889,
    "filtered (medium)"
   ],
+  "eqs:af5aa1b7-db84-4815-a8af-1fd1b4c47591": [
+   1797636704,
+   "filtered (none)"
+  ],
   "eqs:afd9bef1-c984-4121-bdc2-2101eb26ecce": [
    1796687980,
    "filtered (none)"
   ],
   "eqs:afe092ce-bd73-4104-b609-e6e1ba7d4aa5": [
    1796297422,
-   "filtered (none)"
-  ],
-  "eqs:b03df8c7-a9d5-4f09-ae37-e0181ec65c7e": [
-   1795815837,
    "filtered (none)"
   ],
   "eqs:b0da2eab-7f0b-408c-b8b1-9a157b9ad84b": [
@@ -11277,10 +11237,6 @@
   ],
   "eqs:cb050d23-b6c4-4cb2-ab65-d3b28ac757fd": [
    1797303194,
-   "filtered (none)"
-  ],
-  "eqs:cc6a0351-d7c2-4207-a95a-8d311ec4787e": [
-   1795815837,
    "filtered (none)"
   ],
   "eqs:cc93171a-251b-4aa6-872c-cf88d2fdaa9b": [
@@ -11465,10 +11421,6 @@
   ],
   "eqs:e4b8bfb3-9fec-4f57-9dc3-8bd27e257e1f": [
    1797559761,
-   "filtered (none)"
-  ],
-  "eqs:e607157e-a971-4808-8b74-78c134cf9a9f": [
-   1795815837,
    "filtered (none)"
   ],
   "eqs:e6b1aff0-5975-452d-b189-8ee2d5c6a09c": [
@@ -11661,46 +11613,6 @@
   ],
   "euronext:12926599 at https://live.euronext.com": [
    1795836929,
-   "filtered (none)"
-  ],
-  "euronext:12926600 at https://live.euronext.com": [
-   1795815835,
-   "filtered (none)"
-  ],
-  "euronext:12926601 at https://live.euronext.com": [
-   1795815835,
-   "filtered (none)"
-  ],
-  "euronext:12926602 at https://live.euronext.com": [
-   1795815835,
-   "filtered (none)"
-  ],
-  "euronext:12926603 at https://live.euronext.com": [
-   1795815835,
-   "filtered (none)"
-  ],
-  "euronext:12926604 at https://live.euronext.com": [
-   1795815835,
-   "filtered (none)"
-  ],
-  "euronext:12926605 at https://live.euronext.com": [
-   1795815835,
-   "filtered (none)"
-  ],
-  "euronext:12926606 at https://live.euronext.com": [
-   1795815835,
-   "filtered (none)"
-  ],
-  "euronext:12926607 at https://live.euronext.com": [
-   1795815835,
-   "filtered (none)"
-  ],
-  "euronext:12926612 at https://live.euronext.com": [
-   1795815835,
-   "filtered (none)"
-  ],
-  "euronext:12926613 at https://live.euronext.com": [
-   1795815835,
    "filtered (none)"
   ],
   "euronext:12926804 at https://live.euronext.com": [
@@ -13451,10 +13363,6 @@
    1797606688,
    "filtered (none)"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/ff-eai-robotics-ecosystem-ffr-announces-parent-company-faraday-future-ffai-ownership-of-approximately-41-million-in-ffr-equity-302951563.html": [
-   1795815844,
-   "filtered (none)"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sign-an-agreement-for-the-acquisition-of-the-assets-of-first-federal-bank-of-wisconsin-302971466.html": [
    1797606687,
    "classified:none"
@@ -13801,10 +13709,6 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/matholding-signs-agreement-with-orbia-to-acquire-netafim-the-global-precision-irrigation-leader-302958155.html": [
    1796426898,
-   "classified:none"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/mda-space-completes-acquisition-of-blue-canyon-technologies-302951817.html": [
-   1795815844,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/mds-of-michigan-acquired-by-dxp-enterprises-nasdaq-dxpe-302960542.html": [
@@ -14395,6 +14299,10 @@
    1797470547,
    "filtered (none)"
   ],
+  "sec:0000764065-26-000129": [
+   1797636694,
+   "filtered (none)"
+  ],
   "sec:0000821026-26-000163": [
    1797470547,
    "filtered (none)"
@@ -14491,6 +14399,10 @@
    1796960394,
    "filtered (none)"
   ],
+  "sec:0001006837-26-000147": [
+   1797636694,
+   "filtered (none)"
+  ],
   "sec:0001015328-26-000033": [
    1796426887,
    "filtered (none)"
@@ -14505,10 +14417,6 @@
   ],
   "sec:0001023731-26-000190": [
    1797375298,
-   "filtered (none)"
-  ],
-  "sec:0001040130-26-000079": [
-   1795815834,
    "filtered (none)"
   ],
   "sec:0001041803-26-000049": [
@@ -14539,6 +14447,10 @@
    1797375298,
    "filtered (none)"
   ],
+  "sec:0001079973-26-001639": [
+   1797636694,
+   "filtered (none)"
+  ],
   "sec:0001096906-26-002004": [
    1797470547,
    "filtered (none)"
@@ -14549,14 +14461,6 @@
   ],
   "sec:0001104631-26-000035": [
    1796767789,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-132343": [
-   1795815834,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-132500": [
-   1795815834,
    "filtered (none)"
   ],
   "sec:0001104659-26-132515": [
@@ -15083,6 +14987,18 @@
    1797606677,
    "filtered (none)"
   ],
+  "sec:0001104659-26-139107": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-139151": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-139212": [
+   1797636694,
+   "filtered (none)"
+  ],
   "sec:0001133228-26-014822": [
    1796368985,
    "filtered (none)"
@@ -15391,6 +15307,14 @@
    1797548393,
    "filtered (none)"
   ],
+  "sec:0001140361-26-048860": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001140361-26-048881": [
+   1797636694,
+   "filtered (none)"
+  ],
   "sec:0001144215-26-000067": [
    1796960394,
    "filtered (none)"
@@ -15453,14 +15377,6 @@
   ],
   "sec:0001185185-26-006115": [
    1797548393,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-479977": [
-   1795815834,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-480288": [
-   1795815834,
    "filtered (none)"
   ],
   "sec:0001193125-26-481016": [
@@ -16203,36 +16119,28 @@
    1797606677,
    "filtered (none)"
   ],
+  "sec:0001193125-26-503386": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-503413": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-503436": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-503450": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-503454": [
+   1797636694,
+   "filtered (none)"
+  ],
   "sec:0001210708-26-000124": [
    1797303190,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-124399": [
-   1795815834,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-124571": [
-   1795815834,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-124579": [
-   1795815834,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-124580": [
-   1795815834,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-124582": [
-   1795815834,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-124588": [
-   1795815834,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-124589": [
-   1795815834,
    "filtered (none)"
   ],
   "sec:0001213900-26-124598": [
@@ -16779,16 +16687,32 @@
    1797606677,
    "filtered (none)"
   ],
+  "sec:0001213900-26-130921": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-130937": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-130962": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-130970": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-130989": [
+   1797636694,
+   "filtered (none)"
+  ],
   "sec:0001214659-26-015582": [
    1797548393,
    "filtered (none)"
   ],
   "sec:0001277902-26-000107": [
    1796077296,
-   "filtered (none)"
-  ],
-  "sec:0001279569-26-001098": [
-   1795815834,
    "filtered (none)"
   ],
   "sec:0001280058-26-000035": [
@@ -16857,6 +16781,10 @@
   ],
   "sec:0001398344-26-021757": [
    1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001398344-26-022006": [
+   1797636694,
    "filtered (none)"
   ],
   "sec:0001405495-26-000082": [
@@ -16979,6 +16907,14 @@
    1797548393,
    "filtered (none)"
   ],
+  "sec:0001437749-26-040305": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001437749-26-040321": [
+   1797636694,
+   "filtered (none)"
+  ],
   "sec:0001476765-26-000096": [
    1796960394,
    "filtered (none)"
@@ -17011,6 +16947,10 @@
    1797303190,
    "filtered (none)"
   ],
+  "sec:0001477932-26-007634": [
+   1797636694,
+   "filtered (none)"
+  ],
   "sec:0001482541-26-000103": [
    1797548393,
    "filtered (none)"
@@ -17021,14 +16961,6 @@
   ],
   "sec:0001492298-26-000035": [
    1796853087,
-   "filtered (none)"
-  ],
-  "sec:0001493152-26-054492": [
-   1795815834,
-   "filtered (none)"
-  ],
-  "sec:0001493152-26-054494": [
-   1795815834,
    "filtered (none)"
   ],
   "sec:0001493152-26-054508": [
@@ -17315,6 +17247,26 @@
    1797623489,
    "filtered (none)"
   ],
+  "sec:0001493152-26-057454": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-057459": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-057489": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-057491": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-057499": [
+   1797636694,
+   "filtered (none)"
+  ],
   "sec:0001493712-26-000016": [
    1796202114,
    "filtered (none)"
@@ -17333,6 +17285,14 @@
   ],
   "sec:0001530950-26-000118": [
    1797303190,
+   "filtered (none)"
+  ],
+  "sec:0001530950-26-000124": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001552781-26-000580": [
+   1797636694,
    "filtered (none)"
   ],
   "sec:0001570585-26-000167": [
@@ -17491,6 +17451,22 @@
    1797623489,
    "filtered (none)"
   ],
+  "sec:0001628280-26-080408": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001628280-26-080453": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001628280-26-080461": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001628280-26-080488": [
+   1797636694,
+   "filtered (none)"
+  ],
   "sec:0001632790-26-000128": [
    1797019821,
    "filtered (none)"
@@ -17513,10 +17489,6 @@
   ],
   "sec:0001682220-26-000091": [
    1797548393,
-   "filtered (none)"
-  ],
-  "sec:0001683168-26-009159": [
-   1795815834,
    "filtered (none)"
   ],
   "sec:0001683168-26-009189": [
@@ -17549,6 +17521,18 @@
   ],
   "sec:0001683168-26-009615": [
    1797548393,
+   "filtered (none)"
+  ],
+  "sec:0001683168-26-009673": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001683168-26-009674": [
+   1797636694,
+   "filtered (none)"
+  ],
+  "sec:0001683168-26-009678": [
+   1797636694,
    "filtered (none)"
   ],
   "sec:0001692951-26-000238": [
@@ -17611,20 +17595,12 @@
    1796297418,
    "filtered (none)"
   ],
-  "sec:0001731122-26-001493": [
-   1795815834,
-   "filtered (none)"
-  ],
-  "sec:0001731122-26-001495": [
-   1795815834,
-   "filtered (none)"
-  ],
-  "sec:0001731122-26-001497": [
-   1795815834,
-   "filtered (none)"
-  ],
   "sec:0001731122-26-001505": [
    1796077296,
+   "filtered (none)"
+  ],
+  "sec:0001731122-26-001536": [
+   1797636694,
    "filtered (none)"
   ],
   "sec:0001753926-26-002347": [
@@ -17767,8 +17743,8 @@
    1796202114,
    "filtered (none)"
   ],
-  "sec:0002071876-26-000268": [
-   1795815834,
+  "sec:0002035428-26-000080": [
+   1797636694,
    "filtered (none)"
   ],
   "sec:0002071876-26-000270": [
