@@ -3923,6 +3923,10 @@
    1796897899,
    "bse: not a deal filing"
   ],
+  "bse:34829bad-fb75-4068-acf8-ca4508bb50ec": [
+   1797648004,
+   "bse: not a deal filing"
+  ],
   "bse:34be5699-dfbc-455f-8b53-11ab3105926b": [
    1795868550,
    "bse: not a deal filing"
@@ -4185,6 +4189,10 @@
   ],
   "bse:3d218267-982f-44a8-acb8-08e54cfa48b1": [
    1795868550,
+   "bse: not a deal filing"
+  ],
+  "bse:3d27d242-257b-46e4-85eb-6eeb650b007a": [
+   1797648004,
    "bse: not a deal filing"
   ],
   "bse:3d2a04c1-9829-4326-9b9e-df2a23c714f8": [
@@ -4781,6 +4789,10 @@
   ],
   "bse:50543701-74bb-4e14-a100-26f6444e69e2": [
    1796478742,
+   "bse: not a deal filing"
+  ],
+  "bse:50654c87-cce5-4c9b-8fef-9dc753c3db80": [
+   1797648004,
    "bse: not a deal filing"
   ],
   "bse:507db6dc-49a4-4722-9bf1-cb1b48e5c5ba": [
@@ -12390,6 +12402,46 @@
   "euronext:12931790 at https://live.euronext.com": [
    1797606678,
    "filtered (none)"
+  ],
+  "euronext:12931816 at https://live.euronext.com": [
+   1797647994,
+   "filtered (none)"
+  ],
+  "euronext:12931817 at https://live.euronext.com": [
+   1797647994,
+   "filtered (none)"
+  ],
+  "euronext:12931818 at https://live.euronext.com": [
+   1797647994,
+   "filtered (none)"
+  ],
+  "euronext:12931819 at https://live.euronext.com": [
+   1797647994,
+   "filtered (none)"
+  ],
+  "euronext:12931821 at https://live.euronext.com": [
+   1797647994,
+   "filtered (none)"
+  ],
+  "euronext:12931822 at https://live.euronext.com": [
+   1797647994,
+   "filtered (medium)"
+  ],
+  "euronext:12931824 at https://live.euronext.com": [
+   1797647994,
+   "filtered (none)"
+  ],
+  "euronext:12931828 at https://live.euronext.com": [
+   1797647994,
+   "filtered (none)"
+  ],
+  "euronext:12931829 at https://live.euronext.com": [
+   1797647994,
+   "filtered (none)"
+  ],
+  "euronext:12931830 at https://live.euronext.com": [
+   1797647994,
+   "filtered (medium)"
   ],
   "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411089/0/en/improved-terms-for-nueva-celti-option-agreement.html": [
    1795897804,
