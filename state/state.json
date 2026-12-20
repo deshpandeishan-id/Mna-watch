@@ -1393,6 +1393,13 @@
    "ts": 1793358161,
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/53B979CE_6DAF_41B6_B50F_7B66CA8F2529_160141.pdf"
   },
+  "minal industries|firm": {
+   "acquirer": "",
+   "source": "bse",
+   "title": "Minal Industries Ltd: Minal Industries Ltd - 522235 - Board Meeting Intimation for Meeting Scheduled To Be Held On 24Th December, 2026",
+   "ts": 1797745613,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/804b0167-0160-48bd-b523-6916135101c7.pdf"
+  },
   "minaxi textiles|possible_offer": {
    "acquirer": "",
    "source": "bse",
@@ -2393,10 +2400,6 @@
   ],
   "bse:022d98c2-53d1-46b6-a543-f9b074338447": [
    1796123301,
-   "bse: not a deal filing"
-  ],
-  "bse:023d3669-718e-4cdc-8438-1e2166ba6ae8": [
-   1795897811,
    "bse: not a deal filing"
   ],
   "bse:02635815-8386-4c20-9041-d8b84cc1c39a": [
@@ -6507,6 +6510,10 @@
    1796369007,
    "bse: not a deal filing"
   ],
+  "bse:804af942-9294-4e4a-a76c-28d07c07f380": [
+   1797745613,
+   "bse: not a deal filing"
+  ],
   "bse:80797cb7-7ffd-46e6-825a-b8a35b2d2332": [
    1797071649,
    "bse: not a deal filing"
@@ -8119,6 +8126,10 @@
    1796369007,
    "bse: not a deal filing"
   ],
+  "bse:b3d796d2-19b6-4a34-8cd2-221ed179defc": [
+   1797745613,
+   "bse: not a deal filing"
+  ],
   "bse:b3e6f52a-8ccc-4851-8eb7-4c4ee01157b4": [
    1797071649,
    "bse: not a deal filing"
@@ -8161,6 +8172,10 @@
   ],
   "bse:b536e087-efda-41f2-a8f6-ccf7b55315c2": [
    1797606693,
+   "bse: not a deal filing"
+  ],
+  "bse:b5434916-e7d5-4af3-89af-48980b5b87af": [
+   1797745613,
    "bse: not a deal filing"
   ],
   "bse:b58c6fba-950b-4b62-82c6-62b4fe626629": [
@@ -8561,6 +8576,10 @@
   ],
   "bse:c20caa6b-8f26-4e7d-accd-1a99097a8f55": [
    1796369007,
+   "bse: not a deal filing"
+  ],
+  "bse:c2499f23-e804-491b-9a0b-c7f644b8a99d": [
+   1797745613,
    "bse: not a deal filing"
   ],
   "bse:c24d2f52-0ff0-4f5d-9c6b-0fe0e47ea051": [
@@ -9087,6 +9106,10 @@
    1796297438,
    "bse: not a deal filing"
   ],
+  "bse:d2cbae48-7b69-4e72-810b-0c097931b5db": [
+   1797745613,
+   "bse: not a deal filing"
+  ],
   "bse:d2f13029-f049-43bb-a1b9-64ce9872ff2f": [
    1797518441,
    "bse: not a deal filing"
@@ -9297,6 +9320,10 @@
   ],
   "bse:d8b0e242-c4f3-4393-bf3a-8d2e121e3141": [
    1797518441,
+   "bse: not a deal filing"
+  ],
+  "bse:d8dfd59b-36e5-4521-bfac-65ff7de16c9b": [
+   1797745613,
    "bse: not a deal filing"
   ],
   "bse:d8eb971f-0cc7-4130-bac7-d57f8e656fa1": [
@@ -10207,6 +10234,10 @@
    1796029042,
    "bse: not a deal filing"
   ],
+  "bse:f78a930a-b254-41d4-89db-4aa9444766e3": [
+   1797745613,
+   "classified:definitive_agreement"
+  ],
   "bse:f7a770f7-82e8-4240-8bab-1b4db1e3d4a9": [
    1797582001,
    "bse: not a deal filing"
@@ -10237,6 +10268,10 @@
   ],
   "bse:f87db0ad-24f8-4853-a80a-4731e1c32bac": [
    1797582001,
+   "bse: not a deal filing"
+  ],
+  "bse:f8841d77-f2f8-4cab-a172-707e473a0663": [
+   1797745613,
    "bse: not a deal filing"
   ],
   "bse:f88ff734-ccd2-4833-bbd7-99d9db6501b8": [
@@ -11675,6 +11710,10 @@
    1796297422,
    "filtered (none)"
   ],
+  "eqs:afe53c94-e888-46b6-80d6-9d8c265f9f35": [
+   1797745605,
+   "filtered (none)"
+  ],
   "eqs:b0da2eab-7f0b-408c-b8b1-9a157b9ad84b": [
    1796123284,
    "filtered (none)"
@@ -13038,78 +13077,6 @@
   "euronext:12931830 at https://live.euronext.com": [
    1797647994,
    "filtered (medium)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411089/0/en/improved-terms-for-nueva-celti-option-agreement.html": [
-   1795897804,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411105/0/en/form-8-5-ept-ri-cab-payments-holdings-plc.html": [
-   1795897804,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411106/0/en/form-8-5-ept-ri-kore-potash-plc.html": [
-   1795897804,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411107/0/en/form-8-5-ept-ri.html": [
-   1795897804,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411108/0/en/form-8-5-ept-ri-titon-holdings-plc.html": [
-   1795897804,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411120/0/en/viomi-technology-completes-acquisition-of-brondell-inc.html": [
-   1795897804,
-   "classified:none"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411129/0/en/man-group-plc-form-8-3-vesuvius-plc.html": [
-   1795897803,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411130/0/en/man-group-plc-form-8-3-rotork-plc.html": [
-   1795897803,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411133/0/en/dimensional-fund-advisors-ltd-form-8-3-bodycote-plc-ordinary-shares.html": [
-   1795897803,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411135/0/en/dimensional-fund-advisors-ltd-form-8-3-gamma-communications-plc-ordinary-shares.html": [
-   1795897803,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411147/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html": [
-   1795897803,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411149/0/en/man-group-plc-form-8-3-gamma-communications-plc.html": [
-   1795897803,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411157/0/en/dimensional-fund-advisors-ltd-form-8-3-rhi-magnesita-nv-ordinary-shares.html": [
-   1795897803,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411190/0/en/form-8-3-advanced-medical-solutions-group-plc-octopus-investments.html": [
-   1795897803,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411204/0/en/sienna-completes-acquisition-in-ontario.html": [
-   1795897803,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411212/0/en/form-8-3-gresham-house-energy-storage-fund-plc.html": [
-   1795897803,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411301/0/en/seda-strengthens-its-capital-markets-and-financing-instruments-practices-with-the-addition-of-brendan-scarf.html": [
-   1795897803,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/11/27/3411329/0/en/davidson-kempner-capital-management-lp-form-8-3-easyjet-plc.html": [
-   1795897803,
-   "filtered (none)"
   ],
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415398/0/en/form-8-5-ept-ri-pharos-energy-plc.html": [
    1796585506,
