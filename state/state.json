@@ -868,6 +868,13 @@
    "ts": 1797375311,
    "url": "https://www.prnewswire.com/news-releases/flo-networks-increases-tender-offer-price-for-axtel-to-mxn-4-25-per-cpo-839090810.html"
   },
+  "flo networks issues statement regarding axtel tender offers|possible_offer": {
+   "acquirer": "",
+   "source": "prnewswire",
+   "title": "Flō Networks Issues Statement Regarding Axtel Tender Offers",
+   "ts": 1797975306,
+   "url": "https://www.prnewswire.com/news-releases/fl-networks-issues-statement-regarding-axtel-tender-offers-302973940.html"
+  },
   "flo networks launches public tender offers for axtel at mxn 4 00 per cpo|possible_offer": {
    "acquirer": "",
    "source": "prnewswire",
@@ -4525,6 +4532,10 @@
   ],
   "bse:3ee85977-d57c-4753-bcb7-9094ba5037e0": [
    1796726964,
+   "bse: not a deal filing"
+  ],
+  "bse:3f29512f-2359-4e63-af2e-e5de740dfb91": [
+   1797975309,
    "bse: not a deal filing"
   ],
   "bse:3f4d8694-f1b1-4992-afe8-235af1a65dfb": [
@@ -9883,6 +9894,10 @@
    1796401243,
    "bse: not a deal filing"
   ],
+  "bse:db56118c-ac23-457f-81c0-d84181d3b9b5": [
+   1797975309,
+   "bse: not a deal filing"
+  ],
   "bse:db59b35a-db27-4854-b8d3-82fb0d09114d": [
    1797691378,
    "bse: not a deal filing"
@@ -11527,6 +11542,10 @@
    1796401231,
    "filtered (none)"
   ],
+  "eqs:36291664-55aa-4947-9afc-ff68e10749c2": [
+   1797975299,
+   "filtered (none)"
+  ],
   "eqs:36c6a1e9-866e-4225-9761-e152886a06c7": [
    1797928953,
    "filtered (none)"
@@ -11695,6 +11714,10 @@
    1796960397,
    "filtered (none)"
   ],
+  "eqs:4d54b85a-e179-4207-9769-bfc4a0941590": [
+   1797975299,
+   "filtered (none)"
+  ],
   "eqs:4d7df7d6-82a3-4472-841b-138476c1d196": [
    1796401231,
    "filtered (none)"
@@ -11709,6 +11732,10 @@
   ],
   "eqs:504503cc-6d82-4f41-8cfa-52e4ad72f1a6": [
    1796960397,
+   "filtered (none)"
+  ],
+  "eqs:51aae447-bac0-4dba-85fa-ef3ce23b4877": [
+   1797975299,
    "filtered (none)"
   ],
   "eqs:5371c814-86a8-402e-b749-47ca9101e196": [
@@ -11893,6 +11920,10 @@
   ],
   "eqs:6ac08f36-a25d-4843-892a-2fdc7b1112d8": [
    1797518427,
+   "filtered (none)"
+  ],
+  "eqs:6bda98a9-a21e-48bd-8ff7-fc8765acf7a0": [
+   1797975299,
    "filtered (none)"
   ],
   "eqs:6c4df6cc-7591-474f-9406-f2203e99726e": [
@@ -12291,6 +12322,10 @@
    1797518427,
    "filtered (none)"
   ],
+  "eqs:982daf6c-ca22-490b-93b9-c64911c2cfc6": [
+   1797975299,
+   "filtered (none)"
+  ],
   "eqs:9878e354-7443-4e1b-b017-6cdd0c9bda79": [
    1797928953,
    "filtered (none)"
@@ -12327,6 +12362,10 @@
    1797415783,
    "filtered (none)"
   ],
+  "eqs:9d1a19f1-d6f3-48eb-8d5f-2d859468a5a0": [
+   1797975299,
+   "filtered (none)"
+  ],
   "eqs:9d2e0148-e716-4d9b-8600-604932c40f64": [
    1797559761,
    "filtered (none)"
@@ -12337,6 +12376,10 @@
   ],
   "eqs:9f477a08-33d6-41b7-8c0c-64fa17cfd322": [
    1797493360,
+   "filtered (none)"
+  ],
+  "eqs:9f889c82-a18d-4d66-96b5-e1ddb850c40f": [
+   1797975299,
    "filtered (none)"
   ],
   "eqs:a047b4e9-d7a8-4db3-b584-de9ae8dbdaeb": [
@@ -12609,6 +12652,10 @@
   ],
   "eqs:c18ab371-62fe-4ada-a9fc-19e4de54ccae": [
    1797846489,
+   "filtered (none)"
+  ],
+  "eqs:c1f9b26c-ab48-47d2-9092-9bdea92d4479": [
+   1797975299,
    "filtered (none)"
   ],
   "eqs:c3c84f27-4489-405d-b511-888b58ddb7ad": [
@@ -13947,6 +13994,46 @@
    1797956117,
    "filtered (none)"
   ],
+  "euronext:12932460 at https://live.euronext.com": [
+   1797975297,
+   "filtered (none)"
+  ],
+  "euronext:12932467 at https://live.euronext.com": [
+   1797975297,
+   "filtered (none)"
+  ],
+  "euronext:12932469 at https://live.euronext.com": [
+   1797975297,
+   "filtered (none)"
+  ],
+  "euronext:12932470 at https://live.euronext.com": [
+   1797975297,
+   "filtered (none)"
+  ],
+  "euronext:12932473 at https://live.euronext.com": [
+   1797975297,
+   "filtered (none)"
+  ],
+  "euronext:12932474 at https://live.euronext.com": [
+   1797975297,
+   "filtered (none)"
+  ],
+  "euronext:12932475 at https://live.euronext.com": [
+   1797975297,
+   "filtered (none)"
+  ],
+  "euronext:12932476 at https://live.euronext.com": [
+   1797975297,
+   "filtered (none)"
+  ],
+  "euronext:12932477 at https://live.euronext.com": [
+   1797975297,
+   "filtered (none)"
+  ],
+  "euronext:12932478 at https://live.euronext.com": [
+   1797975297,
+   "filtered (none)"
+  ],
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415398/0/en/form-8-5-ept-ri-pharos-energy-plc.html": [
    1796585506,
    "filtered (none)"
@@ -14563,6 +14650,10 @@
    1796767858,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/belay-investment-group-and-birtcher-anderson--davis-acquire-roosevelt-park-industrial-center-in-clearwater-florida-302973968.html": [
+   1797975306,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/bell-canada-announces-sale-of-minority-ownership-stake-in-northwestel-to-sixty-north-unity-financed-in-partnership-with-canada-growth-fund-302962857.html": [
    1796960446,
    "filtered (none)"
@@ -14883,6 +14974,10 @@
    1797375312,
    "classified:possible_offer"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/fl-networks-issues-statement-regarding-axtel-tender-offers-302973940.html": [
+   1797975306,
+   "classified:possible_offer"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/fl-networks-launches-public-tender-offers-for-axtel-at-mxn-4-00-per-cpo-302961407.html": [
    1796853103,
    "classified:possible_offer"
@@ -15161,6 +15256,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/langan-acquires-airport-design-consultants-inc-302970400.html": [
    1797535542,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/ldr-partners-acquires-rosa-operating-nationwide-manufacturer-of-tektube-boiler-and-heat-exchanger-tubing-302973764.html": [
+   1797975307,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/letter-ai-acquires-the-enablement-squad-investing-in-the-future-of-enablement-302954776.html": [
@@ -15503,6 +15602,10 @@
    1796767852,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/secomea-accueille-eurazeo-en-tant-que-nouveau-partenaire-de-croissance-302973979.html": [
+   1797975305,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/secomea-da-la-bienvenida-a-eurazeo-como-nuevo-socio-para-su-crecimiento-302973713.html": [
    1797956126,
    "filtered (none)"
@@ -15699,6 +15802,10 @@
    1797375308,
    "filtered (none)"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/trm-equity-acquires-upg-electrical-business-302973854.html": [
+   1797975307,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/tru-arrow-chase-properties-partners-acquires-light-industrial-building-in-tampa-market-302960976.html": [
    1796767825,
    "classified:none"
@@ -15839,6 +15946,14 @@
    1797470547,
    "filtered (none)"
   ],
+  "sec:0000090168-26-000035": [
+   1797975296,
+   "filtered (none)"
+  ],
+  "sec:0000090168-26-000037": [
+   1797975296,
+   "filtered (none)"
+  ],
   "sec:0000100493-26-000092": [
    1797470547,
    "filtered (none)"
@@ -15945,6 +16060,10 @@
   ],
   "sec:0000950103-26-019584": [
    1797904349,
+   "filtered (none)"
+  ],
+  "sec:0000950103-26-019676": [
+   1797975296,
    "filtered (none)"
   ],
   "sec:0000950142-26-003242": [
@@ -16631,6 +16750,22 @@
    1797956116,
    "filtered (none)"
   ],
+  "sec:0001104659-26-140016": [
+   1797975296,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-140087": [
+   1797975296,
+   "filtered (none)"
+  ],
+  "sec:0001104659-26-140092": [
+   1797975296,
+   "filtered (none)"
+  ],
+  "sec:0001108426-26-000074": [
+   1797975296,
+   "filtered (none)"
+  ],
   "sec:0001133228-26-014822": [
    1796368985,
    "filtered (none)"
@@ -16741,6 +16876,10 @@
   ],
   "sec:0001133228-26-015332": [
    1797623489,
+   "filtered (none)"
+  ],
+  "sec:0001133228-26-015593": [
+   1797975296,
    "filtered (none)"
   ],
   "sec:0001140361-26-046395": [
@@ -17867,6 +18006,22 @@
    1797956116,
    "filtered (none)"
   ],
+  "sec:0001193125-26-506831": [
+   1797975296,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-506834": [
+   1797975296,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-506851": [
+   1797975296,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-506866": [
+   1797975296,
+   "filtered (none)"
+  ],
   "sec:0001210708-26-000124": [
    1797303190,
    "filtered (none)"
@@ -18435,6 +18590,26 @@
    1797956116,
    "filtered (none)"
   ],
+  "sec:0001213900-26-131788": [
+   1797975296,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-131912": [
+   1797975296,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-131933": [
+   1797975296,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-131943": [
+   1797975296,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-131954": [
+   1797975296,
+   "filtered (none)"
+  ],
   "sec:0001214659-26-015582": [
    1797548393,
    "filtered (none)"
@@ -18631,6 +18806,10 @@
    1797956116,
    "filtered (none)"
   ],
+  "sec:0001437749-26-040586": [
+   1797975296,
+   "filtered (none)"
+  ],
   "sec:0001476765-26-000096": [
    1796960394,
    "filtered (none)"
@@ -18673,6 +18852,10 @@
   ],
   "sec:0001477932-26-007673": [
    1797956116,
+   "filtered (none)"
+  ],
+  "sec:0001482430-26-000053": [
+   1797975296,
    "filtered (none)"
   ],
   "sec:0001482541-26-000103": [
@@ -19027,6 +19210,18 @@
    1797956116,
    "filtered (none)"
   ],
+  "sec:0001493152-26-057836": [
+   1797975296,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-057884": [
+   1797975296,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-057889": [
+   1797975296,
+   "filtered (none)"
+  ],
   "sec:0001493712-26-000016": [
    1796202114,
    "filtered (none)"
@@ -19259,6 +19454,14 @@
    1797956116,
    "filtered (none)"
   ],
+  "sec:0001628280-26-080816": [
+   1797975296,
+   "filtered (none)"
+  ],
+  "sec:0001628280-26-080918": [
+   1797975296,
+   "filtered (none)"
+  ],
   "sec:0001632790-26-000128": [
    1797019821,
    "filtered (none)"
@@ -19329,6 +19532,10 @@
   ],
   "sec:0001683168-26-009720": [
    1797956116,
+   "filtered (none)"
+  ],
+  "sec:0001683168-26-009738": [
+   1797975296,
    "filtered (none)"
   ],
   "sec:0001692951-26-000238": [
@@ -19471,6 +19678,10 @@
    1797470547,
    "filtered (none)"
   ],
+  "sec:0001829126-26-013724": [
+   1797975296,
+   "filtered (none)"
+  ],
   "sec:0001836875-26-000100": [
    1796897879,
    "filtered (none)"
@@ -19481,6 +19692,10 @@
   ],
   "sec:0001845123-26-000009": [
    1797881742,
+   "filtered (none)"
+  ],
+  "sec:0001857154-26-000060": [
+   1797975296,
    "filtered (none)"
   ],
   "sec:0001860742-26-000117": [
@@ -19549,6 +19764,10 @@
   ],
   "sec:0002029118-26-000145": [
    1796202114,
+   "filtered (none)"
+  ],
+  "sec:0002031750-26-000095": [
+   1797975296,
    "filtered (none)"
   ],
   "sec:0002035428-26-000080": [
