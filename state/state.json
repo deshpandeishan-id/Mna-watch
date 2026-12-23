@@ -9327,6 +9327,10 @@
    1796445687,
    "bse: not a deal filing"
   ],
+  "bse:c0d1bc55-512f-4322-8281-d69868a77484": [
+   1798059430,
+   "bse: not a deal filing"
+  ],
   "bse:c0d21846-4002-4e01-a144-2b26ec7c90c6": [
    1796297438,
    "bse: not a deal filing"
@@ -10203,6 +10207,10 @@
    1796960480,
    "bse: not a deal filing"
   ],
+  "bse:daa326c1-6a47-4f75-9255-2e98ca802fca": [
+   1798059430,
+   "bse: not a deal filing"
+  ],
   "bse:dab4b752-9112-47bf-a887-7dc0d54a4811": [
    1798012682,
    "bse: not a deal filing"
@@ -10817,6 +10825,10 @@
   ],
   "bse:ebff6e32-c9f5-43f9-a2ea-ba176fce8b5c": [
    1796297438,
+   "bse: not a deal filing"
+  ],
+  "bse:ec34e100-b1cd-49cd-9df5-227aa1ae7092": [
+   1798059430,
    "bse: not a deal filing"
   ],
   "bse:ec5896c7-d49d-4f03-8d64-9d3b6597be67": [
@@ -11743,6 +11755,10 @@
    1796687980,
    "filtered (none)"
   ],
+  "eqs:18db99ff-d117-401f-8fe5-a06fede11f6e": [
+   1798059421,
+   "filtered (none)"
+  ],
   "eqs:198f1fe6-38c3-49d3-a32b-d0b100d2ec2d": [
    1797415783,
    "filtered (none)"
@@ -11947,6 +11963,10 @@
    1797548402,
    "filtered (none)"
   ],
+  "eqs:33f50513-9efa-408e-a283-f3f68c5fd225": [
+   1798059421,
+   "filtered (none)"
+  ],
   "eqs:33fbd727-6e78-465a-a2b1-2170ad7fdc47": [
    1797493360,
    "filtered (none)"
@@ -12015,6 +12035,10 @@
    1796426889,
    "filtered (none)"
   ],
+  "eqs:38fc3999-142a-48ba-ad3d-1be08a65822f": [
+   1798059421,
+   "filtered (none)"
+  ],
   "eqs:3910ea17-ef18-4650-aba4-13232aeabe99": [
    1796368989,
    "filtered (none)"
@@ -12073,6 +12097,10 @@
   ],
   "eqs:43a9d071-19a4-4831-a214-3b193d56339e": [
    1797846489,
+   "filtered (none)"
+  ],
+  "eqs:451ffe78-af4d-430a-89c9-41b9219d51ca": [
+   1798059421,
    "filtered (none)"
   ],
   "eqs:45998500-7906-4d97-8701-8a6ae2ad9091": [
@@ -12227,6 +12255,10 @@
    1796960397,
    "filtered (none)"
   ],
+  "eqs:5b04c39e-2d99-4461-9162-6ce3a359252b": [
+   1798059421,
+   "filtered (none)"
+  ],
   "eqs:5bf6a3ce-9d59-4d23-a55d-080db0d20c59": [
    1797881745,
    "filtered (none)"
@@ -12377,6 +12409,10 @@
   ],
   "eqs:6e55557a-43f5-4522-97e9-5fc165b7951f": [
    1797765283,
+   "filtered (none)"
+  ],
+  "eqs:6ef74c8a-16a3-4549-af15-8825e97f98fe": [
+   1798059421,
    "filtered (none)"
   ],
   "eqs:6efaae42-8495-4fd3-ac6f-107cd9f99311": [
@@ -13107,8 +13143,16 @@
    1796767793,
    "filtered (none)"
   ],
+  "eqs:c697d12a-8c15-482d-bbcf-929e3ed1c891": [
+   1798059421,
+   "filtered (none)"
+  ],
   "eqs:c6b506fc-0407-4664-8431-457a3c23bf2f": [
    1797019824,
+   "filtered (none)"
+  ],
+  "eqs:c7cd195a-f0c8-413e-b328-0562f06c9df9": [
+   1798059421,
    "filtered (none)"
   ],
   "eqs:c7e7a4ff-1238-41ad-b82b-c06088c9d798": [
@@ -13297,6 +13341,10 @@
   ],
   "eqs:e2353b8b-345d-420e-84fd-fb40a0351bc0": [
    1796853090,
+   "filtered (none)"
+  ],
+  "eqs:e25a879f-54f4-4d48-bda0-adcdc9eea751": [
+   1798059421,
    "filtered (none)"
   ],
   "eqs:e26347cc-9c11-4832-90aa-32d2cb4a0292": [
@@ -15079,6 +15127,10 @@
    1796687990,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aircraft-specialties-services-302974433.html": [
+   1798059428,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/arg-acquires-cresting-wave-to-connect-technology-leaders-with-emerging-innovators-302959948.html": [
    1796767838,
    "filtered (none)"
@@ -16591,6 +16643,10 @@
    1798040478,
    "filtered (none)"
   ],
+  "sec:0000950103-26-019726": [
+   1798059411,
+   "filtered (none)"
+  ],
   "sec:0000950142-26-003242": [
    1796853087,
    "filtered (none)"
@@ -17275,6 +17331,10 @@
    1798040478,
    "filtered (none)"
   ],
+  "sec:0001104659-26-140472": [
+   1798059411,
+   "filtered (none)"
+  ],
   "sec:0001108426-26-000074": [
    1797975296,
    "filtered (none)"
@@ -17602,6 +17662,10 @@
   "sec:0001140361-26-049366": [
    1798040478,
    "classified:possible_offer"
+  ],
+  "sec:0001140361-26-049431": [
+   1798059411,
+   "filtered (none)"
   ],
   "sec:0001144215-26-000067": [
    1796960394,
@@ -18529,6 +18593,14 @@
   ],
   "sec:0001193125-26-507513": [
    1798040478,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-507894": [
+   1798059411,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-508360": [
+   1798059411,
    "filtered (none)"
   ],
   "sec:0001210708-26-000124": [
@@ -19759,6 +19831,10 @@
    1798040478,
    "filtered (none)"
   ],
+  "sec:0001493152-26-058087": [
+   1798059411,
+   "filtered (none)"
+  ],
   "sec:0001511737-26-000082": [
    1796297418,
    "filtered (none)"
@@ -20047,6 +20123,10 @@
    1797975296,
    "filtered (none)"
   ],
+  "sec:0001683168-26-009760": [
+   1798059411,
+   "filtered (none)"
+  ],
   "sec:0001692951-26-000238": [
    1796853087,
    "filtered (none)"
@@ -20181,6 +20261,10 @@
   ],
   "sec:0001829126-26-013724": [
    1797975296,
+   "filtered (none)"
+  ],
+  "sec:0001829126-26-013760": [
+   1798059411,
    "filtered (none)"
   ],
   "sec:0001831481-26-000132": [
