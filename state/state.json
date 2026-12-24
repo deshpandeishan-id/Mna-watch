@@ -665,6 +665,13 @@
    "ts": 1796687991,
    "url": "https://www.prnewswire.com/news-releases/cms-energy-announces-launch-of-tender-offer-for-any-and-all-of-its-outstanding-3-45-senior-notes-due-2027--302959290.html"
   },
+  "commerce to be acquired by haveli investments for 4 15 per share in cash|possible_offer": {
+   "acquirer": "",
+   "source": "globenewswire",
+   "title": "Commerce to be Acquired by Haveli Investments for $4.15 per Share in Cash",
+   "ts": 1798144804,
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3427161/0/en/commerce-to-be-acquired-by-haveli-investments-for-4-15-per-share-in-cash.html"
+  },
   "communique relatif au depot dun projet doffre publique dachat simplifiee|possible_offer": {
    "acquirer": "",
    "source": "globenewswire",
@@ -2309,6 +2316,13 @@
    "title": "Umiya Buildcon Ltd: Umiya Buildcon Ltd - 532376 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
    "ts": 1793080757,
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/FA9803EB_BB0D_4B5A_A90D_D2F8DFFA0A03_105344.pdf"
+  },
+  "updated possible offer|possible_offer": {
+   "acquirer": "",
+   "source": "globenewswire",
+   "title": "Updated Possible Offer",
+   "ts": 1798144797,
+   "url": "https://www.globenewswire.com/news-release/2026/12/24/3427201/0/en/updated-possible-offer.html"
   },
   "vaswani industries|possible_offer": {
    "acquirer": "",
@@ -4738,6 +4752,10 @@
   ],
   "bse:3ea36904-bd09-4774-bad8-7c65930cb930": [
    1797493371,
+   "bse: not a deal filing"
+  ],
+  "bse:3ea7f3e2-8fbd-4e2f-b48c-aa6616d49ed3": [
+   1798144829,
    "bse: not a deal filing"
   ],
   "bse:3ed1b679-7399-443b-980a-035cd1defaa9": [
@@ -8480,6 +8498,10 @@
    1796401243,
    "bse: not a deal filing"
   ],
+  "bse:a2f0c3a0-665a-4198-a30c-f96254e8850a": [
+   1798144829,
+   "bse: not a deal filing"
+  ],
   "bse:a323caa6-b877-46fe-bd6a-405be8b1fd9f": [
    1797415794,
    "bse: not a deal filing"
@@ -10950,6 +10972,10 @@
   ],
   "bse:e4874b87-0512-42e0-8c90-413e2f471656": [
    1797518441,
+   "bse: not a deal filing"
+  ],
+  "bse:e48d0c64-e4dc-4b31-987b-3bee42c60225": [
+   1798144829,
    "bse: not a deal filing"
   ],
   "bse:e4915518-a5db-46d3-a2de-be85c6abbde1": [
@@ -14880,6 +14906,46 @@
    1798012600,
    "filtered (none)"
   ],
+  "euronext:12932645 at https://live.euronext.com": [
+   1798144792,
+   "filtered (none)"
+  ],
+  "euronext:12932646 at https://live.euronext.com": [
+   1798144792,
+   "filtered (none)"
+  ],
+  "euronext:12932647 at https://live.euronext.com": [
+   1798144792,
+   "filtered (none)"
+  ],
+  "euronext:12932648 at https://live.euronext.com": [
+   1798144792,
+   "filtered (none)"
+  ],
+  "euronext:12932649 at https://live.euronext.com": [
+   1798144792,
+   "filtered (none)"
+  ],
+  "euronext:12932653 at https://live.euronext.com": [
+   1798144792,
+   "filtered (none)"
+  ],
+  "euronext:12932654 at https://live.euronext.com": [
+   1798144792,
+   "filtered (none)"
+  ],
+  "euronext:12932657 at https://live.euronext.com": [
+   1798144792,
+   "filtered (none)"
+  ],
+  "euronext:12932658 at https://live.euronext.com": [
+   1798144792,
+   "filtered (none)"
+  ],
+  "euronext:12932659 at https://live.euronext.com": [
+   1798144792,
+   "filtered (none)"
+  ],
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415398/0/en/form-8-5-ept-ri-pharos-energy-plc.html": [
    1796585506,
    "filtered (none)"
@@ -15356,6 +15422,86 @@
    1798012609,
    "classified:none"
   ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/23/3427083/0/en/riverstreet-receives-court-approval-for-sale-of-assets-to-novacap-portfolio-company-all-west-fiber-positioning-company-for-long-term-growth-under-new-ownership.html": [
+   1798144807,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/23/3427122/0/en/itg-inc-closes-acquisition-of-certain-assets-of-dotcom-llc.html": [
+   1798144807,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/23/3427123/0/en/oak-hill-bio-debuts-as-publicly-traded-company-focused-on-clinical-development-of-aso-therapy-for-angelman-syndrome.html": [
+   1798144807,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/23/3427145/0/en/international-battery-company-inc-and-silver-pegasus-acquisition-corp-announce-600-million-business-combination-to-accelerate-turnkey-gigafactory-solutions-and-advanced-battery-tec.html": [
+   1798144806,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/23/3427161/0/en/commerce-to-be-acquired-by-haveli-investments-for-4-15-per-share-in-cash.html": [
+   1798144804,
+   "classified:possible_offer"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/23/3427175/0/en/montage-international-announces-plans-to-expand-its-portfolio-with-acquisition-of-luxury-wellness-brand-sensei.html": [
+   1798144802,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/24/3427179/0/en/essilorluxottica-signs-an-agreement-to-acquire-new-look-vision-group-in-north-america.html": [
+   1798144800,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/24/3427179/0/fr/essilorluxottica-signe-un-accord-en-vue-d-acqu%C3%A9rir-le-groupe-vision-new-look-en-am%C3%A9rique-du-nord.html": [
+   1798144800,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/24/3427179/0/it/essilorluxottica-firma-un-accordo-per-l-acquisizione-di-new-look-vision-group-in-nord-america.html": [
+   1798144801,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/24/3427192/0/en/nebari-partners-llc-acquires-securities-of-sranan-gold-corp.html": [
+   1798144798,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/24/3427201/0/en/updated-possible-offer.html": [
+   1798144797,
+   "classified:possible_offer"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/24/3427209/0/en/form-8-3-aptitude-software-group-plc-23-12-2026-cgaml.html": [
+   1798144796,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/24/3427212/0/en/man-group-plc-form-8-3-vesuvius-plc.html": [
+   1798144796,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/24/3427213/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html": [
+   1798144796,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/24/3427214/0/en/man-group-plc-form-8-3-gamma-communications-plc.html": [
+   1798144796,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/24/3427222/0/en/form-8-5-ept-ri-kore-potash-plc.html": [
+   1798144796,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/24/3427223/0/en/form-8-5-ept-ri-pharos-energy-plc.html": [
+   1798144796,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/24/3427253/0/en/alpha-modus-holdings-inc-proposes-acquisition-of-51-controlling-stake-in-cyclex-to-accelerate-global-rwa-issuance-and-compliant-liquidity-infrastructure.html": [
+   1798144796,
+   "classified:none"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/24/3427260/0/en/form-8-3-dcc-energy-plc.html": [
+   1798144794,
+   "filtered (none)"
+  ],
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval.html": [
+   1798144794,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/24-seven-acquires-staffing-firm-ursus-302972155.html": [
    1797956130,
    "classified:none"
@@ -15486,6 +15632,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-penn-yan-aero-302959306.html": [
    1796687990,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aerotec-engines-ltd-302974855.html": [
+   1798144827,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aircraft-specialties-services-302974433.html": [
@@ -15634,6 +15784,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/cenexel-expands-south-florida-footprint-with-acquisition-of-optimusu-establishing-cenexel-miami-302971146.html": [
    1797606688,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html": [
+   1798144814,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/centroid-to-sell-taylormade-to-group-led-by-cynosure--checketts-sports-capital-entrada-legacy-partners-main-street-advisors-and-bolt-ventures-302973045.html": [
@@ -16354,6 +16508,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/qic-realizes-its-investment-in-renewa-as-la-caisse-acquires-the-stake-302970026.html": [
    1797518439,
+   "classified:none"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/quarterhill-completes-acquisition-of-conduent-tolling-solutions-business-302974895.html": [
+   1798144820,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/quest-global-acquires-torino-design-an-italy-based-mobility-design-and-engineering-company-302961864.html": [
