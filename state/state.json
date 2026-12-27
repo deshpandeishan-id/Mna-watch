@@ -4209,6 +4209,10 @@
    1797415794,
    "bse: not a deal filing"
   ],
+  "bse:2d26c462-82a1-40c2-8c5f-e9206d7cda96": [
+   1798402064,
+   "bse: not a deal filing"
+  ],
   "bse:2d67b732-b51b-4c7e-ae4a-95cbdc6e4f41": [
    1797606693,
    "bse: not a deal filing"
@@ -8513,6 +8517,10 @@
    1796897899,
    "bse: not a deal filing"
   ],
+  "bse:9b6917e0-3424-431b-8dc7-8066aab78534": [
+   1798402064,
+   "bse: not a deal filing"
+  ],
   "bse:9b98a7e6-517a-4590-9ed9-58d61d06a7b1": [
    1798293154,
    "bse: not a deal filing"
@@ -12093,6 +12101,10 @@
    1797928963,
    "bse: not a deal filing"
   ],
+  "bse:f66409c4-862d-4b74-920f-bfb7a63b46bc": [
+   1798402064,
+   "bse: not a deal filing"
+  ],
   "bse:f69fa281-1224-40c5-8f9a-6c82f2f9946c": [
    1798184074,
    "bse: not a deal filing"
@@ -12969,10 +12981,6 @@
    1796960397,
    "filtered (none)"
   ],
-  "eqs:49437d5d-4afc-4505-899d-d33ed248e8d3": [
-   1796585500,
-   "filtered (none)"
-  ],
   "eqs:4955a82a-45cf-480e-9d44-debbc7bb98b7": [
    1797415783,
    "filtered (none)"
@@ -13375,10 +13383,6 @@
   ],
   "eqs:82c61256-7f99-4d75-9378-d58330beef65": [
    1796960397,
-   "filtered (none)"
-  ],
-  "eqs:835d2d37-f658-4854-89ba-e1ce85b9c05c": [
-   1796585500,
    "filtered (none)"
   ],
   "eqs:83f5f296-d3d0-4ce6-8aea-a12705f8358a": [
@@ -15131,86 +15135,6 @@
   ],
   "euronext:12932659 at https://live.euronext.com": [
    1798144792,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415398/0/en/form-8-5-ept-ri-pharos-energy-plc.html": [
-   1796585506,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415408/0/en/dimensional-fund-advisors-ltd-form-8-3-bodycote-plc-ordinary-shares.html": [
-   1796585506,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415409/0/en/dimensional-fund-advisors-ltd-form-8-3-prologis-inc-ordinary-shares.html": [
-   1796585506,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415410/0/en/dimensional-fund-advisors-ltd-form-8-3-vesuvius-plc-ordinary-shares.html": [
-   1796585506,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415411/0/en/form-8-3-advanced-medical-solutions-group-plc-03-12-2026-cgwl.html": [
-   1796585506,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415428/0/en/man-group-plc-form-8-3-vesuvius-plc.html": [
-   1796585506,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415429/0/en/man-group-plc-form-8-3-spire-healthcare-group-plc.html": [
-   1796585506,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415430/0/en/man-group-plc-form-8-3-rotork-plc.html": [
-   1796585506,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415431/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html": [
-   1796585506,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415433/0/en/man-group-plc-form-8-3-gamma-communications-plc.html": [
-   1796585506,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415462/0/en/form-8-3-advanced-medical-solutions-group-plc-octopus-investments.html": [
-   1796585506,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415502/0/en/darkiris-completes-mobile-game-asset-acquisition-and-founder-investment-advancing-dual-business-strategy-in-gaming-and-ai-driven-film-production.html": [
-   1796585506,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415510/0/en/trust-stamp-announces-a-strategic-partnership-with-merqury-cybersecurity-to-offer-hardware-based-quantum-key-technologies-as-well-as-jointly-developing-software-based-post-quantum-.html": [
-   1796585506,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415532/0/en/chemomab-therapeutics-announces-shareholder-approval-of-merger-with-scipher-medicine.html": [
-   1796585506,
-   "classified:none"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415548/0/en/bogota-savings-bank-and-gsl-savings-bank-announce-receipt-of-regulatory-approvals-and-targeted-closing-date-of-pending-merger.html": [
-   1796585505,
-   "classified:none"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415618/0/fr/eurobio-scientific-ouverture-de-l-offre-publique-de-retrait-jusqu-au-18-d%C3%A9cembre.html": [
-   1796585503,
-   "classified:possible_offer"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415702/0/en/buyer-group-international-signs-loi-to-acquire-100-interest-in-historic-robinson-copper-mine-in-arizona-expanding-domestic-copper-portfolio.html": [
-   1796585502,
-   "classified:none"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415808/0/en/fg-communities-completes-acquisition-of-two-communities-in-winston-salem-nc.html": [
-   1796585502,
-   "classified:none"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/04/3415830/0/en/sgry-sln-ccc-and-pag-shareholders-amparo-law-firm-pllc-is-investigating-whether-four-pending-sales-deliver-the-best-value-for-shareholders.html": [
-   1796585500,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/06/3415977/0/en/next-point-llc-expands-sector-specific-m-a-advisory-and-business-owner-education-initiatives-for-2027.html": [
-   1796585500,
    "filtered (none)"
   ],
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/08/3417102/0/en/constellation-software-s-cultura-technologies-to-acquire-agriculture-and-weather-risk-management-intelligence-businesses.html": [
