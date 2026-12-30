@@ -2991,6 +2991,10 @@
    1797071649,
    "bse: not a deal filing"
   ],
+  "bse:0b1bd18b-e07d-41a7-9e73-d7d8e00de0c7": [
+   1798598951,
+   "bse: not a deal filing"
+  ],
   "bse:0b1ddc77-df76-4a8a-87da-32b9784eb62d": [
    1797493371,
    "bse: not a deal filing"
@@ -4125,6 +4129,10 @@
   ],
   "bse:2712a3ce-a281-4de3-99e9-b4918ed20e46": [
    1797846497,
+   "bse: not a deal filing"
+  ],
+  "bse:273c87e8-4973-4572-81d9-96ea84f9be85": [
+   1798598951,
    "bse: not a deal filing"
   ],
   "bse:274d073a-c8f8-4b00-b589-235ae5b9630e": [
@@ -5791,6 +5799,10 @@
    1797582001,
    "bse: not a deal filing"
   ],
+  "bse:5026480f-87a7-4833-ba3d-a99b39cde00d": [
+   1798598951,
+   "bse: not a deal filing"
+  ],
   "bse:502de91f-70ae-4489-b186-27a4364acf20": [
    1797518441,
    "bse: not a deal filing"
@@ -6429,6 +6441,10 @@
   ],
   "bse:6010f33b-a258-4c21-b99e-27bbb71ff612": [
    1797691378,
+   "bse: not a deal filing"
+  ],
+  "bse:6024072f-b40c-42c5-8803-5d430bc382bc": [
+   1798598951,
    "bse: not a deal filing"
   ],
   "bse:602cc05c-9f24-4676-b47c-95ad9155f726": [
@@ -9729,6 +9745,10 @@
   ],
   "bse:ac3b0504-f93c-4ed9-81ef-7111f5699c50": [
    1798040500,
+   "bse: not a deal filing"
+  ],
+  "bse:ac4a46a0-0eb5-4281-85f6-6ccc2e8faf42": [
+   1798598951,
    "bse: not a deal filing"
   ],
   "bse:ac6dfed8-3d3e-4e6b-a198-34c6c7cfdd04": [
@@ -13443,6 +13463,10 @@
    1797881745,
    "filtered (none)"
   ],
+  "eqs:11d853c3-17f9-4952-88c2-6923a0562a5c": [
+   1798598943,
+   "filtered (none)"
+  ],
   "eqs:1211d4ab-70f7-40d4-a05c-b60ca95f347f": [
    1797881745,
    "filtered (none)"
@@ -14313,6 +14337,10 @@
   ],
   "eqs:95cd3642-42bf-47ac-bece-0bcf8e8a7b35": [
    1797415783,
+   "filtered (none)"
+  ],
+  "eqs:964c570c-cd32-429c-95aa-45a9ba84ee8b": [
+   1798598943,
    "filtered (none)"
   ],
   "eqs:97af2a54-61d6-4d0d-9eae-460f19f87270": [
@@ -15873,6 +15901,46 @@
   ],
   "euronext:12933027 at https://live.euronext.com": [
    1798530332,
+   "filtered (none)"
+  ],
+  "euronext:12933068 at https://live.euronext.com": [
+   1798598941,
+   "filtered (none)"
+  ],
+  "euronext:12933069 at https://live.euronext.com": [
+   1798598941,
+   "filtered (none)"
+  ],
+  "euronext:12933070 at https://live.euronext.com": [
+   1798598941,
+   "filtered (none)"
+  ],
+  "euronext:12933071 at https://live.euronext.com": [
+   1798598941,
+   "filtered (none)"
+  ],
+  "euronext:12933072 at https://live.euronext.com": [
+   1798598941,
+   "filtered (none)"
+  ],
+  "euronext:12933073 at https://live.euronext.com": [
+   1798598941,
+   "filtered (none)"
+  ],
+  "euronext:12933074 at https://live.euronext.com": [
+   1798598941,
+   "filtered (none)"
+  ],
+  "euronext:12933075 at https://live.euronext.com": [
+   1798598941,
+   "filtered (none)"
+  ],
+  "euronext:12933076 at https://live.euronext.com": [
+   1798598941,
+   "filtered (none)"
+  ],
+  "euronext:12933077 at https://live.euronext.com": [
+   1798598941,
    "filtered (none)"
   ],
   "euronext:12933089 at https://live.euronext.com": [
@@ -17805,6 +17873,10 @@
   ],
   "sec:0001079973-26-001664": [
    1798582351,
+   "filtered (none)"
+  ],
+  "sec:0001079973-26-001666": [
+   1798598940,
    "filtered (none)"
   ],
   "sec:0001084765-26-000087": [
@@ -20057,6 +20129,18 @@
   ],
   "sec:0001213900-26-133497": [
    1798582351,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-133622": [
+   1798598940,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-133627": [
+   1798598940,
+   "filtered (none)"
+  ],
+  "sec:0001213900-26-133629": [
+   1798598940,
    "filtered (none)"
   ],
   "sec:0001214659-26-015582": [
