@@ -3578,6 +3578,10 @@
    1797956132,
    "bse: not a deal filing"
   ],
+  "bse:173b63a0-7213-40c0-a099-cebbac0ec365": [
+   1798688310,
+   "bse: not a deal filing"
+  ],
   "bse:17402c41-6d72-43d6-89e9-97a413d3a75e": [
    1798184074,
    "bse: not a deal filing"
@@ -7402,6 +7406,10 @@
    1797518441,
    "bse: not a deal filing"
   ],
+  "bse:71025e2c-8ed1-480e-8dd5-6c0d80e0108b": [
+   1798688310,
+   "bse: not a deal filing"
+  ],
   "bse:7114e6e1-58e7-4b0f-9014-93fd69ac0212": [
    1798267710,
    "bse: not a deal filing"
@@ -7536,6 +7544,10 @@
   ],
   "bse:744fb970-bdee-446e-8435-ed163d1cb306": [
    1798560064,
+   "bse: not a deal filing"
+  ],
+  "bse:7450cfb3-f853-4015-9479-0bd074cfaded": [
+   1798688310,
    "bse: not a deal filing"
   ],
   "bse:7479936e-fc3a-46b6-8ff5-05df94542df2": [
@@ -10954,6 +10966,10 @@
    1798211552,
    "bse: not a deal filing"
   ],
+  "bse:c09b6893-f2b6-44e9-b567-d6cd566f1b59": [
+   1798688310,
+   "bse: not a deal filing"
+  ],
   "bse:c0c10edc-8b67-48c5-8fec-24d8f3ab5b2e": [
    1798097951,
    "bse: not a deal filing"
@@ -12022,6 +12038,10 @@
    1798530359,
    "bse: not a deal filing"
   ],
+  "bse:d74ce552-a642-4e0a-982d-b6114479c650": [
+   1798688310,
+   "bse: not a deal filing"
+  ],
   "bse:d7856ca0-e017-44a5-b4f3-5e06e97ed21e": [
    1798211552,
    "bse: not a deal filing"
@@ -12389,6 +12409,10 @@
   "bse:e021aa00-8b32-4302-aacf-ab80ce94444c": [
    1797582001,
    "bse update (not alerted)"
+  ],
+  "bse:e02cbb0a-f6c0-4e68-b4fa-b64cbc3beec9": [
+   1798688310,
+   "bse: not a deal filing"
   ],
   "bse:e02e8e35-148b-4879-a54a-cf019b9b5174": [
    1798184074,
@@ -13622,6 +13646,10 @@
    1797691378,
    "bse: not a deal filing"
   ],
+  "bse:fbe3d836-765d-464f-a5a9-5919fa712fee": [
+   1798688310,
+   "bse: not a deal filing"
+  ],
   "bse:fbffbf4a-da60-486c-98ab-16e23cf141ae": [
    1797606693,
    "bse: not a deal filing"
@@ -13740,6 +13768,10 @@
   ],
   "bse:fedff00c-2997-49bc-b488-1b00261aca83": [
    1796897899,
+   "bse: not a deal filing"
+  ],
+  "bse:ff15310c-f59b-435e-9877-40e6bcda8b42": [
+   1798688310,
    "bse: not a deal filing"
   ],
   "bse:ff194a6b-ce87-4f26-8707-8b332ddf4eb1": [
@@ -14322,6 +14354,10 @@
    1798124875,
    "filtered (none)"
   ],
+  "eqs:584dc9df-461b-4d92-a9d5-c28a034b25bc": [
+   1798688302,
+   "filtered (none)"
+  ],
   "eqs:58933949-47f7-43cb-a0f3-9cbda1fca60d": [
    1798625162,
    "filtered (none)"
@@ -14626,6 +14662,10 @@
    1797623498,
    "filtered (none)"
   ],
+  "eqs:84bc25a9-99f0-46e2-bc45-5c8987202473": [
+   1798688302,
+   "filtered (none)"
+  ],
   "eqs:84c3751f-eec7-487c-9eef-23f1ae1d1547": [
    1797606680,
    "filtered (none)"
@@ -14896,6 +14936,10 @@
   ],
   "eqs:add43914-ccaa-4842-a910-852e8e0db891": [
    1798040488,
+   "filtered (none)"
+  ],
+  "eqs:aeb18f23-d99f-460a-b358-61c10726cd63": [
+   1798688302,
    "filtered (none)"
   ],
   "eqs:aedf96af-fccd-45c1-a565-b6033d68ed98": [
@@ -17102,6 +17146,10 @@
    1797881758,
    "classified:none"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-302976697.html": [
+   1798688309,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/boxwood-partners-advises-hyve-brand-concierge-on-its-sale-to-concord-a-portfolio-company-of-riverarch-equity-partners-302972837.html": [
    1797881755,
    "filtered (none)"
@@ -17960,6 +18008,10 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/trimble-accelerates-growth-as-a-global-construction-technology-leader-with-2-2-billion-sale-of-transportation--logistics-segment-302968375.html": [
    1797375308,
+   "filtered (none)"
+  ],
+  "prnewswire:https://www.prnewswire.com/news-releases/trinzic-and-caris-life-sciences-set-to-join-sp-smallcap-600-302976693.html": [
+   1798688309,
    "filtered (none)"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/trm-equity-acquires-upg-electrical-business-302973854.html": [
