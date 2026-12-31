@@ -5254,6 +5254,10 @@
    1797493371,
    "bse: not a deal filing"
   ],
+  "bse:3fffcdaf-269b-4af9-88a1-03b9695b1949": [
+   1798743712,
+   "bse: not a deal filing"
+  ],
   "bse:4000158a-5c33-402c-a913-0112678edd61": [
    1798560064,
    "bse: not a deal filing"
@@ -8048,6 +8052,10 @@
   ],
   "bse:7f4171d0-49a2-4ce7-8fd0-9a1a20995202": [
    1797493371,
+   "bse: not a deal filing"
+  ],
+  "bse:7f5a1dda-3c03-4684-a36b-dfa102f21dbf": [
+   1798743712,
    "bse: not a deal filing"
   ],
   "bse:7f6fa2d1-1394-4ae0-ab7e-1bb6f40b83fd": [
@@ -14202,6 +14210,10 @@
    1797846489,
    "filtered (none)"
   ],
+  "eqs:43f843d1-5299-42e9-8858-40afe15ba691": [
+   1798743704,
+   "filtered (none)"
+  ],
   "eqs:451ffe78-af4d-430a-89c9-41b9219d51ca": [
    1798059421,
    "filtered (none)"
@@ -14266,6 +14278,10 @@
    1798474578,
    "filtered (none)"
   ],
+  "eqs:4c579f50-0955-479d-840f-330f0bf57f7d": [
+   1798743704,
+   "filtered (none)"
+  ],
   "eqs:4ce6c02e-d67e-43f2-b882-4355c7b5cf7a": [
    1797881745,
    "filtered (none)"
@@ -14304,6 +14320,10 @@
   ],
   "eqs:5371c814-86a8-402e-b749-47ca9101e196": [
    1797928953,
+   "filtered (none)"
+  ],
+  "eqs:53af4fc0-c516-4a9f-a4dc-7f08c486cd88": [
+   1798743704,
    "filtered (none)"
   ],
   "eqs:53dc9b46-0b14-427a-908a-3561b664b553": [
@@ -14530,6 +14550,10 @@
    1798530333,
    "filtered (none)"
   ],
+  "eqs:75a8cd84-6254-43d3-94f9-b00c64f9123d": [
+   1798743704,
+   "filtered (none)"
+  ],
   "eqs:77099b13-5dc3-481c-aa33-baab90149580": [
    1797375301,
    "filtered (medium)"
@@ -14548,6 +14572,10 @@
   ],
   "eqs:79723bff-b57e-4e50-8194-e428b56f7783": [
    1797493360,
+   "filtered (none)"
+  ],
+  "eqs:7a2a2f8d-7b2f-4331-bced-9e58a3abefe4": [
+   1798743704,
    "filtered (none)"
   ],
   "eqs:7a9f4df3-f6c3-4551-a459-618814b87c1f": [
@@ -14569,6 +14597,10 @@
   "eqs:7cc451d2-676f-4ffc-96e8-cfa39c7e595a": [
    1796960397,
    "filtered (medium)"
+  ],
+  "eqs:7db7db13-ec0d-4d2a-b34d-9d67822e83e2": [
+   1798743704,
+   "filtered (none)"
   ],
   "eqs:7e48ea85-5e09-4427-8075-8266f8e6c3b6": [
    1798040488,
@@ -14612,6 +14644,10 @@
   ],
   "eqs:82c61256-7f99-4d75-9378-d58330beef65": [
    1796960397,
+   "filtered (none)"
+  ],
+  "eqs:83cb982e-757e-4214-a59d-53a474fa5d5d": [
+   1798743704,
    "filtered (none)"
   ],
   "eqs:83f5f296-d3d0-4ce6-8aea-a12705f8358a": [
@@ -14830,8 +14866,16 @@
    1798012602,
    "filtered (none)"
   ],
+  "eqs:a55e3d29-ad49-4ae8-b5a1-58e1b45c5d6e": [
+   1798743704,
+   "filtered (none)"
+  ],
   "eqs:a6838419-f5ee-4d07-a4c6-db01c81f05c9": [
    1798504839,
+   "filtered (none)"
+  ],
+  "eqs:a6c6a1df-e7a5-4815-97ca-aad3016d086e": [
+   1798743704,
    "filtered (none)"
   ],
   "eqs:a6c91534-14af-4303-8e0d-9e74e5c3c3e2": [
@@ -15186,6 +15230,10 @@
    1797470551,
    "filtered (none)"
   ],
+  "eqs:dfd2ba71-c149-470d-a432-3cdcec14a44a": [
+   1798743704,
+   "filtered (none)"
+  ],
   "eqs:e1dd2b7d-84d2-4016-b321-212df3226467": [
    1797928953,
    "filtered (none)"
@@ -15282,6 +15330,10 @@
    1797303194,
    "filtered (none)"
   ],
+  "eqs:f1ec0dfc-b35b-41c0-8bd5-dc18d698a372": [
+   1798743704,
+   "filtered (none)"
+  ],
   "eqs:f21ef17d-bf2e-44da-a03c-83a1b940e6b5": [
    1798040488,
    "filtered (none)"
@@ -15292,6 +15344,10 @@
   ],
   "eqs:f28526ba-4355-4f90-99dc-e0776ba39538": [
    1797846489,
+   "filtered (none)"
+  ],
+  "eqs:f28892b7-ac43-416b-860d-2b042e40306c": [
+   1798743704,
    "filtered (none)"
   ],
   "eqs:f4247555-93c3-4d1b-b975-74ec96ccf4d3": [
@@ -17494,6 +17550,10 @@
    1797019855,
    "filtered (none)"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/kodiak-sells-its-road-stabilizer-business-to-strengthen-its-specialty-chemical-expertise-302976810.html": [
+   1798743711,
+   "filtered (none)"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/la-banque-royale-du-canada-finalise-lacquisition-de-yarra-capital-management-302970417.html": [
    1797493367,
    "filtered (none)"
@@ -18754,6 +18814,10 @@
    1798671537,
    "filtered (none)"
   ],
+  "sec:0001104659-26-141866": [
+   1798743695,
+   "filtered (none)"
+  ],
   "sec:0001108426-26-000074": [
    1797975296,
    "filtered (none)"
@@ -19830,6 +19894,22 @@
    1798671537,
    "filtered (none)"
   ],
+  "sec:0001193125-26-515804": [
+   1798743695,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-515882": [
+   1798743695,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-515925": [
+   1798743695,
+   "filtered (none)"
+  ],
+  "sec:0001193125-26-515930": [
+   1798743695,
+   "filtered (none)"
+  ],
   "sec:0001193805-26-001684": [
    1798474575,
    "classified:possible_offer"
@@ -20470,6 +20550,10 @@
    1798582351,
    "filtered (none)"
   ],
+  "sec:0001342916-26-000077": [
+   1798743695,
+   "filtered (none)"
+  ],
   "sec:0001345126-26-000082": [
    1797990326,
    "filtered (none)"
@@ -20496,6 +20580,10 @@
   ],
   "sec:0001398344-26-022520": [
    1798671537,
+   "filtered (none)"
+  ],
+  "sec:0001398344-26-022592": [
+   1798743695,
    "filtered (none)"
   ],
   "sec:0001413447-26-000066": [
@@ -21050,6 +21138,18 @@
    1798671537,
    "filtered (none)"
   ],
+  "sec:0001493152-26-058971": [
+   1798743695,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-058972": [
+   1798743695,
+   "filtered (none)"
+  ],
+  "sec:0001493152-26-058977": [
+   1798743695,
+   "filtered (none)"
+  ],
   "sec:0001504461-26-000023": [
    1798652398,
    "filtered (none)"
@@ -21286,6 +21386,10 @@
    1797470547,
    "filtered (none)"
   ],
+  "sec:0001677703-26-000172": [
+   1798743695,
+   "filtered (none)"
+  ],
   "sec:0001682220-26-000091": [
    1797548393,
    "filtered (none)"
@@ -21456,6 +21560,10 @@
   ],
   "sec:0001845123-26-000009": [
    1797881742,
+   "filtered (none)"
+  ],
+  "sec:0001849820-26-000191": [
+   1798743695,
    "filtered (none)"
   ],
   "sec:0001857154-26-000060": [
