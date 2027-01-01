@@ -3466,10 +3466,6 @@
    1797956132,
    "bse: not a deal filing"
   ],
-  "bse:133e8746-a4f5-4ee6-8d10-843c46c86692": [
-   1797019883,
-   "bse: not a deal filing"
-  ],
   "bse:13525687-276b-4430-be12-6fc26ba11fb7": [
    1798040501,
    "bse: not a deal filing"
@@ -10578,10 +10574,6 @@
    1798293154,
    "bse: not a deal filing"
   ],
-  "bse:abf7c451-3ba9-483b-89d4-0dc655c9a09f": [
-   1797019883,
-   "bse: not a deal filing"
-  ],
   "bse:ac02ec5f-cf98-484f-aa05-2f1f96ecea67": [
    1798437383,
    "bse: not a deal filing"
@@ -14686,10 +14678,6 @@
    1798652401,
    "filtered (none)"
   ],
-  "eqs:07194c54-2415-4b8e-9c08-1787ac165a5b": [
-   1797019824,
-   "filtered (none)"
-  ],
   "eqs:072dc948-fe7b-479b-b2e7-e4192955f3be": [
    1797415783,
    "filtered (none)"
@@ -14994,10 +14982,6 @@
    1797606680,
    "filtered (none)"
   ],
-  "eqs:4051b277-1e09-482f-a8f4-e3b0f4b4e254": [
-   1797019824,
-   "filtered (none)"
-  ],
   "eqs:411f24af-3dcd-41c0-b7d2-f8ece57d6ce2": [
    1797518427,
    "filtered (none)"
@@ -15176,6 +15160,10 @@
   ],
   "eqs:5d4b7fb6-aa18-439f-a0ec-287418c13a61": [
    1797518427,
+   "filtered (none)"
+  ],
+  "eqs:5de14e98-a79d-4a27-b4ca-14867ba2c138": [
+   1798841703,
    "filtered (none)"
   ],
   "eqs:5e91e6e7-0680-4e8b-bb82-f625ae9a278c": [
@@ -15622,10 +15610,6 @@
    1797581993,
    "filtered (none)"
   ],
-  "eqs:a4a8e115-7f2f-4c15-aa9e-3baf2b617bfd": [
-   1797019824,
-   "filtered (none)"
-  ],
   "eqs:a533cef7-3834-4240-b0e3-c03eb8854bc9": [
    1798012602,
    "filtered (none)"
@@ -15738,10 +15722,6 @@
    1797928953,
    "filtered (none)"
   ],
-  "eqs:b8c012ad-15a3-4a5a-a140-d85cce639664": [
-   1797019824,
-   "filtered (none)"
-  ],
   "eqs:b97abb43-59ec-45a4-b643-af7f4a397df6": [
    1797450982,
    "filtered (none)"
@@ -15844,10 +15824,6 @@
   ],
   "eqs:c697d12a-8c15-482d-bbcf-929e3ed1c891": [
    1798059421,
-   "filtered (none)"
-  ],
-  "eqs:c6b506fc-0407-4664-8431-457a3c23bf2f": [
-   1797019824,
    "filtered (none)"
   ],
   "eqs:c7cd195a-f0c8-413e-b328-0562f06c9df9": [
@@ -16188,46 +16164,6 @@
   ],
   "eqs:ff510521-604b-4ec1-99d7-3c9934941f71": [
    1797956120,
-   "filtered (none)"
-  ],
-  "euronext:12930042 at https://live.euronext.com": [
-   1797019823,
-   "filtered (none)"
-  ],
-  "euronext:12930043 at https://live.euronext.com": [
-   1797019823,
-   "filtered (none)"
-  ],
-  "euronext:12930044 at https://live.euronext.com": [
-   1797019823,
-   "filtered (none)"
-  ],
-  "euronext:12930045 at https://live.euronext.com": [
-   1797019823,
-   "filtered (none)"
-  ],
-  "euronext:12930046 at https://live.euronext.com": [
-   1797019823,
-   "filtered (none)"
-  ],
-  "euronext:12930047 at https://live.euronext.com": [
-   1797019823,
-   "filtered (none)"
-  ],
-  "euronext:12930049 at https://live.euronext.com": [
-   1797019823,
-   "filtered (none)"
-  ],
-  "euronext:12930050 at https://live.euronext.com": [
-   1797019823,
-   "filtered (none)"
-  ],
-  "euronext:12930054 at https://live.euronext.com": [
-   1797019823,
-   "filtered (none)"
-  ],
-  "euronext:12930055 at https://live.euronext.com": [
-   1797019823,
    "filtered (none)"
   ],
   "euronext:12930420 at https://live.euronext.com": [
@@ -17202,82 +17138,6 @@
    1798763356,
    "filtered (none)"
   ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419725/0/en/united-flow-technologies-expands-upper-midwest-presence-with-addition-of-great-northern-environmental.html": [
-   1797019828,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419759/0/fr/space42-et-viasat-annoncent-la-constitution-d-equatys.html": [
-   1797019828,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419765/0/en/form-8-3-advanced-medical-solutions-group-plc-10-12-2026-cgwl.html": [
-   1797019828,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419769/0/en/form-8-5-ept-ri-cab-payments-holdings-plc.html": [
-   1797019828,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419790/0/en/form-8-3-gresham-house-energy-storage-fund-plc.html": [
-   1797019828,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419800/0/en/strawberry-fields-reit-announces-acquisition-of-skilled-nursing-facility-in-indiana.html": [
-   1797019828,
-   "classified:none"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419801/0/en/man-group-plc-form-8-3-vesuvius-plc.html": [
-   1797019828,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419802/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html": [
-   1797019828,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419805/0/en/artiva-biotherapeutics-and-pinnacle-medicines-announce-merger-agreement-to-advance-a-pipeline-of-oral-macrocyclic-peptide-medicines-for-chronic-diseases.html": [
-   1797019828,
-   "classified:possible_offer"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419887/0/en/dimensional-fund-advisors-ltd-form-8-3-irish-residential-properties-reit-plc-ordinary-shares.html": [
-   1797019827,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419888/0/en/dimensional-fund-advisors-ltd-form-8-3-bodycote-plc-ordinary-shares.html": [
-   1797019827,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419889/0/en/dimensional-fund-advisors-ltd-form-8-3-melrose-industries-plc-ordinary-shares.html": [
-   1797019827,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419890/0/en/dimensional-fund-advisors-ltd-form-8-3-prologis-inc-ordinary-shares.html": [
-   1797019827,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419891/0/en/dimensional-fund-advisors-ltd-form-8-3-vesuvius-plc-ordinary-shares.html": [
-   1797019827,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419929/33473/en/iss-recommends-shareholders-vote-for-the-proposed-acquisition-of-varonis-by-proofpoint.html": [
-   1797019827,
-   "classified:none"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3419948/0/en/blp-acquires-long-term-fully-leased-acquisition-in-broward-county-fl.html": [
-   1797019827,
-   "classified:none"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3420043/0/en/form-8-3-dcc-energy-plc.html": [
-   1797019826,
-   "filtered (none)"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3420200/0/en/bird-completes-acquisition-of-kel-gor.html": [
-   1797019826,
-   "classified:none"
-  ],
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/11/3420222/0/en/avere-therapeutics-completes-closing-of-merger-with-nextcure-inc-and-previously-announced-private-placements-totaling-820-million.html": [
-   1797019825,
-   "classified:none"
-  ],
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423514/0/en/form-8-3-dcc-energy-plc.html": [
    1797559770,
    "filtered (none)"
@@ -17706,10 +17566,6 @@
    1797548409,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/arthur-j-gallagher--co-acquires-robins-row-insurance-holdings-302962420.html": [
-   1797019881,
-   "classified:none"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/assa-abloys-sale-of-pki-business-unit-to-vista-equity-partners-completed-302976093.html": [
    1798582361,
    "filtered (none)"
@@ -17954,10 +17810,6 @@
    1797518440,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/exchange-traded-concepts-to-close-and-liquidate-deep-acquirers-small-and-micro-deep-value-etf-nyse-deep-302964705.html": [
-   1797019829,
-   "filtered (none)"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/ff-decides-not-to-exercise-right-of-first-refusal-on-taylormade-302971662.html": [
    1797606688,
    "filtered (none)"
@@ -18018,16 +17870,8 @@
    1797303201,
    "classified:none"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/from-fiber-to-nursing-beds-five-companies-sign-deals-worth-billions-in-three-days-302964762.html": [
-   1797019829,
-   "filtered (none)"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/ga-group-announces-acquisition-of-nardella--taylor-field-examinations-302968834.html": [
    1797450992,
-   "classified:none"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/genierx-completes-acquisition-of-omnicare-302964095.html": [
-   1797019862,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/gi-partners-to-sell-aras-to-renesas-for-2-25-billion-302971420.html": [
@@ -18049,10 +17893,6 @@
   "prnewswire:https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html": [
    1797450992,
    "filtered (none)"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/grupo-ilao-acquires-seven-leading-insurance-brokers-in-mexico-becoming-a-top-10-broker-in-the-country-302963982.html": [
-   1797019848,
-   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/guidewire-completes-acquisition-of-hyperexponential-302968948.html": [
    1797415790,
@@ -18090,20 +17930,8 @@
    1797071647,
    "filtered (none)"
   ],
-  "prnewswire:https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-a-cahill-gordon--reindel-oznamuji-zamr-spojit-se-302964455.html": [
-   1797019881,
-   "filtered (none)"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-et-cahill-gordon--reindel-annoncent-leur-intention-de-regrouper-leurs-activites-302964715.html": [
-   1797019829,
-   "filtered (none)"
-  ],
   "prnewswire:https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-und-cahill-gordon--reindel-geben-ihre-absicht-bekannt-sich-zusammenzuschlieWen-302965983.html": [
    1797071647,
-   "filtered (none)"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-y-cahill-gordon--reindel-anuncian-su-intencion-de-fusionarse-302964563.html": [
-   1797019855,
    "filtered (none)"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/hometown-financial-group-and-primary-bank-announce-mailing-of-election-materials-to-and-election-deadline-for-primary-bank-shareholders-302974068.html": [
@@ -18173,10 +18001,6 @@
   "prnewswire:https://www.prnewswire.com/news-releases/k-12-merger-provides-districts-with-a-seamless-connection-between-classroom-practice-and-college-readiness-302972360.html": [
    1797881756,
    "classified:none"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/kancelarie-hogan-lovells-cadwalader-i-cahill-gordon--reindel-informuj-o-zamiarze-poczenia-302964560.html": [
-   1797019855,
-   "filtered (none)"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/kodiak-sells-its-road-stabilizer-business-to-strengthen-its-specialty-chemical-expertise-302976810.html": [
    1798743711,
@@ -18253,18 +18077,6 @@
   "prnewswire:https://www.prnewswire.com/news-releases/ninety-acquires-adva-solutions-to-scale-ai-adoption-for-small-and-mid-sized-businesses-302970255.html": [
    1797518436,
    "classified:none"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html": [
-   1797019835,
-   "filtered (none)"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-302964306.html": [
-   1797019875,
-   "classified:possible_offer"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-885310828.html": [
-   1797019868,
-   "classified:possible_offer"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html": [
    1797606691,
@@ -18386,16 +18198,16 @@
    1797881755,
    "classified:possible_offer"
   ],
+  "prnewswire:https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html": [
+   1798841716,
+   "classified:none"
+  ],
   "prnewswire:https://www.prnewswire.com/news-releases/rymar-acquires-rubaroc-and-builds-on-four-decades-of-rubber-surfacing-innovation-302968174.html": [
    1797375309,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/sakar-international-expands-global-brand-portfolio-with-acquisition-of-homedics-house-of-marley-motordayz-revamp-and-more-302966741.html": [
    1797303202,
-   "classified:none"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/scarborough-company-acquired-by-jeremy-hans-of-etl-fund-as-founder-retires-after-48-years-302964635.html": [
-   1797019835,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/secomea-accueille-eurazeo-en-tant-que-nouveau-partenaire-de-croissance-302973979.html": [
@@ -18484,10 +18296,6 @@
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html": [
    1797606687,
-   "classified:none"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html": [
-   1797019855,
    "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/sunbelt-solomon-acquires-iom-components-adding-systems-integration-and-engineered-power-distribution-capabilities-302973013.html": [
@@ -18653,10 +18461,6 @@
   "prnewswire:https://www.prnewswire.com/news-releases/westbridge-confirms-c15-255-million-received-on-closing-of-red-willow-sale-302971919.html": [
    1797623505,
    "filtered (none)"
-  ],
-  "prnewswire:https://www.prnewswire.com/news-releases/wj-group-acquires-stormtec-and-takes-the-stormtec-name-across-canada-302964092.html": [
-   1797019842,
-   "classified:none"
   ],
   "prnewswire:https://www.prnewswire.com/news-releases/woodward-park-partners-advises-blackeagle-energy-services-a-desco-corporation-affiliate-in-its-sale-to-norris-energy-group-302973106.html": [
    1797904359,
@@ -18908,18 +18712,6 @@
   ],
   "sec:0001096906-26-002098": [
    1798671537,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-136435": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-136456": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001104659-26-136484": [
-   1797019821,
    "filtered (none)"
   ],
   "sec:0001104659-26-136758": [
@@ -19686,50 +19478,6 @@
    1798763355,
    "filtered (none)"
   ],
-  "sec:0001193125-26-493606": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-493784": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-493831": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-493832": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-493835": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-493836": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-493840": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-493841": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-493843": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-493852": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001193125-26-493922": [
-   1797019821,
-   "filtered (none)"
-  ],
   "sec:0001193125-26-494390": [
    1797071631,
    "filtered (none)"
@@ -20482,26 +20230,6 @@
    1797303190,
    "filtered (none)"
   ],
-  "sec:0001213900-26-128593": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-128612": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-128633": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-128661": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001213900-26-128671": [
-   1797019821,
-   "filtered (none)"
-  ],
   "sec:0001213900-26-128910": [
    1797071631,
    "filtered (none)"
@@ -21146,16 +20874,8 @@
    1798743695,
    "filtered (none)"
   ],
-  "sec:0001413447-26-000066": [
-   1797019821,
-   "filtered (none)"
-  ],
   "sec:0001421517-26-000096": [
    1798671537,
-   "filtered (none)"
-  ],
-  "sec:0001437749-26-039426": [
-   1797019821,
    "filtered (none)"
   ],
   "sec:0001437749-26-039516": [
@@ -21332,18 +21052,6 @@
   ],
   "sec:0001490906-26-000047": [
    1797535524,
-   "filtered (none)"
-  ],
-  "sec:0001493152-26-056261": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001493152-26-056271": [
-   1797019821,
-   "filtered (none)"
-  ],
-  "sec:0001493152-26-056284": [
-   1797019821,
    "filtered (none)"
   ],
   "sec:0001493152-26-056428": [
@@ -21786,20 +21494,12 @@
    1798504837,
    "filtered (none)"
   ],
-  "sec:0001609711-26-000141": [
-   1797019821,
-   "filtered (none)"
-  ],
   "sec:0001612720-26-000066": [
    1797548393,
    "filtered (none)"
   ],
   "sec:0001616533-26-000067": [
    1797904349,
-   "filtered (none)"
-  ],
-  "sec:0001628280-26-078520": [
-   1797019821,
    "filtered (none)"
   ],
   "sec:0001628280-26-078656": [
@@ -21940,10 +21640,6 @@
   ],
   "sec:0001628280-26-081611": [
    1798763355,
-   "filtered (none)"
-  ],
-  "sec:0001632790-26-000128": [
-   1797019821,
    "filtered (none)"
   ],
   "sec:0001654954-26-010714": [
@@ -22236,10 +21932,6 @@
   ],
   "sec:0002071844-26-002105": [
    1798075200,
-   "filtered (none)"
-  ],
-  "sec:0002071876-26-000272": [
-   1797019821,
    "filtered (none)"
   ],
   "sec:0002071876-26-000274": [
